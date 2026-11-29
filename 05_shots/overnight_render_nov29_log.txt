@@ -1,0 +1,7 @@
+
+==== STARTED Sun 11/29/2026  0:13:49.02 ====
+[Sun 11/29/2026  0:13:49.02]  SH_17 tween v05: attempt 1 started
+[Sun 11/29/2026  1:02:53.27]  SH_17 tween v05: COMPLETE
+[Sun 11/29/2026  1:02:53.27]  SH_8 v12: attempt 1 started
+[Sun 11/29/2026  4:07:39.65]  SH_8 v12: COMPLETE
+==== FINISHED Sun 11/29/2026  4:07:39.65  (shots not finished: 0) ====
