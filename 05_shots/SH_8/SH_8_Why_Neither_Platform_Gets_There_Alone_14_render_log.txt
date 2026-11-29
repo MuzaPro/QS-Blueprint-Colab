@@ -1,0 +1,28 @@
+ 
+================================================================ 
+ SESSION STARTED: Sun 11/29/2026  17:02:01.98                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_8\SH_8_Why_Neither_Platform_Gets_There_Alone_14.blend                                      
+ Frames:     200 to 424                      
+ Render window: 90s  |  Cooldown: 30s  |  Samples: 256  Res: 100 (empty = .blend) 
+================================================================ 
+ Frame list: 260 330 386 398 410 
+[17:02:02.10]  Rendering frame 260 ... 
+[17:02:23.76]  Frame 260 OK - 21.6s  |  avg 21.6s/frame  |  1/5 done 
+[17:02:23.84]  Rendering frame 330 ... 
+[17:02:46.68]  Frame 330 OK - 22.8s  |  avg 22.2s/frame  |  2/5 done 
+[17:02:46.74]  Rendering frame 386 ... 
+[17:03:11.30]  Frame 386 OK - 24.5s  |  avg 23.0s/frame  |  3/5 done 
+[17:03:11.30]  Batch 1 complete. 3/5 done. Avg 23.0s/frame. Est ~0h14m left. Cooling 30s. 
+[17:03:11.30]  Cooldown complete. Resuming. 
+[17:03:41.21]  Rendering frame 398 ... 
+[17:04:24.43]  Frame 398 OK - 43.2s  |  avg 28.0s/frame  |  4/5 done 
+[17:04:24.43]  Batch 2 complete. 4/5 done. Avg 28.0s/frame. Est ~0h12m left. Cooling 30s. 
+[17:04:24.43]  Cooldown complete. Resuming. 
+[17:04:54.19]  Rendering frame 410 ... 
+[17:05:38.60]  Frame 410 OK - 44.3s  |  avg 31.3s/frame  |  5/5 done 
+[17:05:38.60]  Batch 3 complete. 5/5 done. Avg 31.3s/frame. Est ~0h7m left. Cooling 30s. 
+[17:05:38.60]  Cooldown complete. Resuming. 
+[17:06:08.22]  RENDER COMPLETE - 5 frames done. Avg 31.3s/frame. Total render time 0h2m36s. 
+================================================================ 
+ 

@@ -1,0 +1,165 @@
+ 
+================================================================ 
+ SESSION STARTED: Sun 11/29/2026  17:45:16.25                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_8\SH_8_Why_Neither_Platform_Gets_There_Alone_15.blend                                      
+ Frames:     200 to 424                      
+ Render window: 90s  |  Cooldown: 30s  |  Samples: 256  Res: 100 (empty = .blend) 
+================================================================ 
+ Frame list: 372 388 398 406 414 
+[17:45:16.51]  Rendering frame 372 ... 
+[17:45:41.42]  Frame 372 OK - 24.9s  |  avg 24.9s/frame  |  1/5 done 
+[17:45:41.44]  Rendering frame 388 ... 
+[17:46:07.65]  Frame 388 OK - 26.2s  |  avg 25.5s/frame  |  2/5 done 
+[17:46:07.68]  Rendering frame 398 ... 
+[17:46:35.13]  Frame 398 OK - 27.4s  |  avg 26.1s/frame  |  3/5 done 
+[17:46:35.14]  Batch 1 complete. 3/5 done. Avg 26.1s/frame. Est ~0h11m left. Cooling 30s. 
+[17:46:35.14]  Cooldown complete. Resuming. 
+[17:47:05.18]  Rendering frame 406 ... 
+ 
+================================================================ 
+ SESSION STARTED: Sun 11/29/2026  17:48:19.76                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_8\SH_8_Why_Neither_Platform_Gets_There_Alone_15.blend                                      
+ Frames:     200 to 424                      
+ Render window: 90s  |  Cooldown: 30s  |  Samples: 256  Res: 100 (empty = .blend) 
+================================================================ 
+ Frame list: 372 388 398 406 414 
+[17:48:20.05]  Rendering frame 372 ... 
+[17:48:47.77]  Frame 372 OK - 27.7s  |  avg 27.7s/frame  |  1/5 done 
+[17:48:47.80]  Rendering frame 388 ... 
+[17:49:17.05]  Frame 388 OK - 29.2s  |  avg 28.4s/frame  |  2/5 done 
+[17:49:17.09]  Rendering frame 398 ... 
+[17:50:12.10]  Frame 398 OK - 55.0s  |  avg 37.3s/frame  |  3/5 done 
+[17:50:12.11]  Batch 1 complete. 3/5 done. Avg 37.3s/frame. Est ~0h16m left. Cooling 30s. 
+[17:50:12.11]  Cooldown complete. Resuming. 
+[17:50:42.22]  Rendering frame 406 ... 
+[17:51:24.68]  Frame 406 OK - 42.4s  |  avg 38.6s/frame  |  4/5 done 
+[17:51:24.70]  Rendering frame 414 ... 
+[17:51:47.43]  Frame 414 OK - 22.7s  |  avg 35.4s/frame  |  5/5 done 
+[17:51:47.44]  Batch 2 complete. 5/5 done. Avg 35.4s/frame. Est ~0h5m left. Cooling 30s. 
+[17:51:47.44]  Cooldown complete. Resuming. 
+[17:52:17.13]  RENDER COMPLETE - 5 frames done. Avg 35.4s/frame. Total render time 0h2m57s. 
+================================================================ 
+ 
+ 
+================================================================ 
+ SESSION STARTED: Sun 11/29/2026  17:54:16.84                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_8\SH_8_Why_Neither_Platform_Gets_There_Alone_15.blend                                      
+ Frames:     200 to 424                      
+ Render window: 90s  |  Cooldown: 30s  |  Samples: 256  Res: 100 (empty = .blend) 
+================================================================ 
+ Frame list: 372 388 398 406 414 
+[17:54:17.12]  Rendering frame 372 ... 
+[17:55:06.00]  Frame 372 OK - 48.8s  |  avg 48.8s/frame  |  1/5 done 
+[17:55:06.00]  Batch 1 complete. 1/5 done. Avg 48.8s/frame. Est ~0h42m left. Cooling 30s. 
+[17:55:06.00]  Cooldown complete. Resuming. 
+[17:55:36.20]  Rendering frame 388 ... 
+[17:56:23.61]  Frame 388 OK - 47.3s  |  avg 48.1s/frame  |  2/5 done 
+[17:56:23.62]  Batch 2 complete. 2/5 done. Avg 48.1s/frame. Est ~0h28m left. Cooling 30s. 
+[17:56:23.62]  Cooldown complete. Resuming. 
+[17:56:53.21]  Rendering frame 398 ... 
+[17:57:22.23]  Frame 398 OK - 29.0s  |  avg 41.7s/frame  |  3/5 done 
+[17:57:22.24]  Rendering frame 406 ... 
+[17:58:06.55]  Frame 406 OK - 44.3s  |  avg 42.3s/frame  |  4/5 done 
+[17:58:06.55]  Batch 3 complete. 4/5 done. Avg 42.3s/frame. Est ~0h12m left. Cooling 30s. 
+[17:58:06.55]  Cooldown complete. Resuming. 
+[17:58:36.15]  Rendering frame 414 ... 
+[17:59:20.45]  Frame 414 OK - 44.2s  |  avg 42.7s/frame  |  5/5 done 
+[17:59:20.46]  Batch 4 complete. 5/5 done. Avg 42.7s/frame. Est ~0h7m left. Cooling 30s. 
+[17:59:20.46]  Cooldown complete. Resuming. 
+[17:59:50.23]  RENDER COMPLETE - 5 frames done. Avg 42.7s/frame. Total render time 0h3m33s. 
+================================================================ 
+ 
+ 
+================================================================ 
+ SESSION STARTED: Sun 11/29/2026  18:26:40.94                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_8\SH_8_Why_Neither_Platform_Gets_There_Alone_15.blend                                      
+ Frames:     200 to 424                      
+ Render window: 90s  |  Cooldown: 30s  |  Samples: 256  Res: 100 (empty = .blend) 
+================================================================ 
+[18:26:41.00]  Rendering frame 200 ... 
+[18:27:07.26]  Frame 200 OK - 26.2s  |  avg 26.2s/frame  |  1/225 done 
+[18:27:07.27]  Rendering frame 201 ... 
+[18:27:32.92]  Frame 201 OK - 25.6s  |  avg 25.9s/frame  |  2/225 done 
+[18:27:32.94]  Rendering frame 202 ... 
+[18:27:58.58]  Frame 202 OK - 25.6s  |  avg 25.8s/frame  |  3/225 done 
+[18:27:58.58]  Batch 1 complete. 3/225 done. Avg 25.8s/frame. Est ~1h35m left. Cooling 30s. 
+[18:27:58.58]  Cooldown complete. Resuming. 
+[18:28:28.13]  Rendering frame 203 ... 
+[18:28:53.71]  Frame 203 OK - 25.5s  |  avg 25.7s/frame  |  4/225 done 
+[18:28:53.72]  Rendering frame 204 ... 
+[18:29:19.80]  Frame 204 OK - 26.0s  |  avg 25.8s/frame  |  5/225 done 
+[18:29:19.81]  Rendering frame 205 ... 
+[18:30:04.11]  Frame 205 OK - 44.2s  |  avg 28.9s/frame  |  6/225 done 
+[18:30:04.12]  Batch 2 complete. 6/225 done. Avg 28.9s/frame. Est ~1h45m left. Cooling 30s. 
+[18:30:04.12]  Cooldown complete. Resuming. 
+[18:30:34.20]  Rendering frame 206 ... 
+[18:31:21.55]  Frame 206 OK - 47.3s  |  avg 31.5s/frame  |  7/225 done 
+[18:31:21.55]  Batch 3 complete. 7/225 done. Avg 31.5s/frame. Est ~1h54m left. Cooling 30s. 
+[18:31:21.55]  Cooldown complete. Resuming. 
+[18:31:51.17]  Rendering frame 207 ... 
+[18:32:38.10]  Frame 207 OK - 46.9s  |  avg 33.4s/frame  |  8/225 done 
+[18:32:38.10]  Batch 4 complete. 8/225 done. Avg 33.4s/frame. Est ~2h1m left. Cooling 30s. 
+[18:32:38.10]  Cooldown complete. Resuming. 
+[18:33:08.13]  Rendering frame 208 ... 
+[18:33:55.32]  Frame 208 OK - 47.1s  |  avg 34.9s/frame  |  9/225 done 
+[18:33:55.32]  Batch 5 complete. 9/225 done. Avg 34.9s/frame. Est ~2h5m left. Cooling 30s. 
+[18:33:55.32]  Cooldown complete. Resuming. 
+[18:34:25.22]  Rendering frame 209 ... 
+[18:35:12.51]  Frame 209 OK - 47.2s  |  avg 36.2s/frame  |  10/225 done 
+[18:35:12.51]  Batch 6 complete. 10/225 done. Avg 36.2s/frame. Est ~2h9m left. Cooling 30s. 
+[18:35:12.51]  Cooldown complete. Resuming. 
+[18:35:42.21]  Rendering frame 210 ... 
+[18:36:29.20]  Frame 210 OK - 46.9s  |  avg 37.1s/frame  |  11/225 done 
+[18:36:29.20]  Batch 7 complete. 11/225 done. Avg 37.1s/frame. Est ~2h12m left. Cooling 30s. 
+[18:36:29.20]  Cooldown complete. Resuming. 
+[18:36:59.21]  Rendering frame 211 ... 
+[18:37:46.17]  Frame 211 OK - 46.9s  |  avg 38.0s/frame  |  12/225 done 
+[18:37:46.17]  Batch 8 complete. 12/225 done. Avg 38.0s/frame. Est ~2h14m left. Cooling 30s. 
+[18:37:46.17]  Cooldown complete. Resuming. 
+[18:38:16.23]  Rendering frame 212 ... 
+[18:39:03.16]  Frame 212 OK - 46.9s  |  avg 38.6s/frame  |  13/225 done 
+[18:39:03.16]  Batch 9 complete. 13/225 done. Avg 38.6s/frame. Est ~2h16m left. Cooling 30s. 
+[18:39:03.16]  Cooldown complete. Resuming. 
+[18:39:33.13]  Rendering frame 213 ... 
+[18:40:19.88]  Frame 213 OK - 46.7s  |  avg 39.2s/frame  |  14/225 done 
+[18:40:19.88]  Batch 10 complete. 14/225 done. Avg 39.2s/frame. Est ~2h18m left. Cooling 30s. 
+[18:40:19.88]  Cooldown complete. Resuming. 
+[18:40:49.19]  Rendering frame 214 ... 
+[18:41:35.36]  Frame 214 OK - 46.1s  |  avg 39.7s/frame  |  15/225 done 
+[18:41:35.36]  Batch 11 complete. 15/225 done. Avg 39.7s/frame. Est ~2h19m left. Cooling 30s. 
+[18:41:35.36]  Cooldown complete. Resuming. 
+[18:42:05.16]  Rendering frame 215 ... 
+[18:42:51.34]  Frame 215 OK - 46.1s  |  avg 40.1s/frame  |  16/225 done 
+[18:42:51.35]  Batch 12 complete. 16/225 done. Avg 40.1s/frame. Est ~2h19m left. Cooling 30s. 
+[18:42:51.35]  Cooldown complete. Resuming. 
+[18:43:21.23]  Rendering frame 216 ... 
+[18:44:07.07]  Frame 216 OK - 45.8s  |  avg 40.4s/frame  |  17/225 done 
+[18:44:07.07]  Batch 13 complete. 17/225 done. Avg 40.4s/frame. Est ~2h20m left. Cooling 30s. 
+[18:44:07.07]  Cooldown complete. Resuming. 
+[18:44:37.21]  Rendering frame 217 ... 
+[18:45:22.54]  Frame 217 OK - 45.3s  |  avg 40.7s/frame  |  18/225 done 
+[18:45:22.54]  Batch 14 complete. 18/225 done. Avg 40.7s/frame. Est ~2h20m left. Cooling 30s. 
+[18:45:22.54]  Cooldown complete. Resuming. 
+[18:45:52.14]  Rendering frame 218 ... 
+[18:46:37.22]  Frame 218 OK - 45.0s  |  avg 40.9s/frame  |  19/225 done 
+[18:46:37.22]  Batch 15 complete. 19/225 done. Avg 40.9s/frame. Est ~2h20m left. Cooling 30s. 
+[18:46:37.22]  Cooldown complete. Resuming. 
+[18:47:07.21]  Rendering frame 219 ... 
+[18:47:52.13]  Frame 219 OK - 44.9s  |  avg 41.1s/frame  |  20/225 done 
+[18:47:52.13]  Batch 16 complete. 20/225 done. Avg 41.1s/frame. Est ~2h20m left. Cooling 30s. 
+[18:47:52.13]  Cooldown complete. Resuming. 
+[18:48:22.22]  Rendering frame 220 ... 
+[18:49:07.14]  Frame 220 OK - 44.9s  |  avg 41.3s/frame  |  21/225 done 
+[18:49:07.15]  Batch 17 complete. 21/225 done. Avg 41.3s/frame. Est ~2h20m left. Cooling 30s. 
+[18:49:07.15]  Cooldown complete. Resuming. 
+[18:49:37.15]  Rendering frame 221 ... 
+[18:50:21.97]  Frame 221 OK - 44.8s  |  avg 41.4s/frame  |  22/225 done 
+[18:50:21.97]  Batch 18 complete. 22/225 done. Avg 41.4s/frame. Est ~2h20m left. Cooling 30s. 
+[18:50:21.97]  Cooldown complete. Resuming. 
+[18:50:51.18]  Rendering frame 222 ... 
+[18:51:17.23]  Frame 222 OK - 26.0s  |  avg 40.8s/frame  |  23/225 done 
+[18:51:17.24]  Rendering frame 223 ... 
