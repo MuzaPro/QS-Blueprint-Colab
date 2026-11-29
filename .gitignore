@@ -13,3 +13,7 @@ node_modules/
 13_heavy_files/
 01_admin/meetings/recordings
 01_admin/meetings/video_meetings/
+
+# Python caches
+__pycache__/
+*.pyc
