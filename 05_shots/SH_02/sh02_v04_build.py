@@ -332,6 +332,7 @@ atoms.data.materials.append(q.mat)
 
 # ------------------------------------------------------------------ tweezers (hero patch)
 W0, ZR, HL, BR = 0.042, 0.90, 14.5, 0.42
+MESH_R = 0.252     # bounding cylinder: the beam is ~0 beyond 0.25. Wider = same image, much slower (each surface re-enters the haze volume)
 q = NT("sh02_tweezers")
 geo = q.n("ShaderNodeNewGeometry")
 e = geo.outputs["Incoming"]
@@ -368,7 +369,7 @@ q.put(ad.inputs[0], q.n("ShaderNodeBsdfTransparent").outputs[0])
 q.put(ad.inputs[1], em.outputs[0])
 q.out(ad.outputs[0])
 q.mat.cycles.emission_sampling = "NONE"
-beams = joined("sh02_tweezers", lambda bm: bmesh.ops.create_cone(bm, cap_ends=True, segments=16, radius1=BR, radius2=BR, depth=2 * HL)["verts"])
+beams = joined("sh02_tweezers", lambda bm: bmesh.ops.create_cone(bm, cap_ends=True, segments=16, radius1=MESH_R, radius2=MESH_R, depth=2 * HL)["verts"])
 beams.data.materials.append(q.mat)
 for f, h in ((1, False), (106, True)):
     beams.hide_render = h

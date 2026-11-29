@@ -43,4 +43,10 @@ Crisp is reserved for the diagram. Other controls, besides `haze` and `quantum`:
 
 ## Rendering
 
-Double-click `render_SH_02_v04.bat` (frames 1–250), or `05_shots/overnight-render-nov25.bat` for SH_02 and the rest of SH_15. Finished frames are skipped, so you can close the window and start again.
+Double-click `render_SH_02_v04.bat` (it rests after every frame to keep the GPU cooler: `COOLDOWN_SEC`, now 15 s), or `05_shots/overnight-render-nov25.bat` for SH_02 and the rest of SH_15. Finished frames are skipped, so you can close the window and start again.
+
+### Current render (Nov 26 morning)
+
+The bat renders frames 9–250 at **100 % resolution and 32 samples** into `08_renders/Final_draft/sh_02_v04_100pct/`, resting 15 s after every frame. Change `RES_PCT` and `SAMPLES` near the top of the bat; the .blend itself still says 64 samples. Frames 1–8 are in `sh_02_v04_75pct/` (75 %) and `sh_02_v04/` (100 %, 64 samples).
+
+Last night's frames are kept for comparison but superseded: 100 % Cycles in `sh_02_v04/` (1–32, 116–125) and EEVEE placeholders in `sh_02_v04_eevee/` (33–115).

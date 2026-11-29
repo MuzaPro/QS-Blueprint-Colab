@@ -50,10 +50,10 @@ Built by `sh02_v04_build.py` (v03: `sh02_v03_build.py`) from v02. **Don't re-run
 - v02's timeline markers switched the camera back to the old one; the build unbinds them.
 - `sh02_atoms`, `sh02_tweezers`: one mesh each, sites stored in attributes (`site`, `err_id`, `rnd`). Analytic line-of-sight shaders, so the circle always faces the camera. `transparent_max_bounces` must stay high (128).
 - `sh02_patch_*` share one plane and one material. Pass index 1 = hero. Below about 15 px between atoms the icons become plain dots, or they shimmer.
-- `trap_cloud_haze` is the slow part (frames 1–112). Full strength in v04 (`haze` = 1), as in v02.
+- **Render cost (Nov 26):** frames 14–32 took 100–106 s each at full GPU load (80 °C). The haze volume is re-entered at every transparent beam surface, so haze × beam surfaces is the cost (haze off: −50 %; beams off: −60 %). The tweezers' bounding cylinders were shrunk from radius 0.42 to 0.252 (`MESH_R`), measured identical to the seed-noise level and 20–35 % faster. Don't widen them again. The haze material's volume step rate has no effect in Blender 5.2. Full-strength haze (`haze` = 1) stays: the user wants it.
 - Tweezers start long (`beam_len`) so frame 1 continues SH_1.
 - Previews: `previews/SH_02_v04_preview.mp4` (16 samples; frames 136–250 are v03 renders, the diagram is unchanged), `SH_02_v04_still_0084.png`, `SH_02_v03_into_chasm_card_preview.mp4` (handover to the 12c movie).
-- Render: `render_SH_02_v04.bat` (1–250, to `08_renders/Final_draft/sh_02_v04/`; same logic as SH_15's script). `../overnight-render-nov25.bat` runs it, then SH_15 v22. `render_SH_02.bat` still renders v02.
+- Render: `render_SH_02_v04.bat` (rests 45 s after every frame, user's choice Nov 26, because of GPU heat; 1–250, to `08_renders/Final_draft/sh_02_v04/`; same logic as SH_15's script). `../overnight-render-nov25.bat` runs it, then SH_15 v22. `render_SH_02.bat` still renders v02.
 - **Open (user, Nov 26, sleeping on it):** "maybe a faint circle will be good to keep, something in between". Test: `SH_02_Tweezers_to_logic_v04_faint_circle_TEST.blend` (`circ` in its build script; 0.14 faint, 0.30 soft, 0.62 strong). It writes to its own output folder. Client comparison page: `08_renders/client_review/QS_atom_styles_nov25/index.html` (self-contained).
 
 ---
@@ -159,3 +159,17 @@ Built by `sh02_logic_wireframe_build.py` (re-runnable; it replaces the `logic_wi
 `08_renders/Final_draft/sh_02_tweezers_v02/` and `.../sh_02_logic_v02/` (32-bit EXR). It skips frames
 that already exist, so re-running resumes. The older renders in `sh_02_tweezers/` and `sh_02_logic/` are
 kept for comparison. Low-res previews are in `previews/`.
+
+## Render state (Nov 26 morning)
+
+- **Current render (user's choice, Nov 26, 9:05):** frames 9–250 in Cycles at **100 % resolution and 32 samples** → `08_renders/Final_draft/sh_02_v04_100pct/`, with a **15 s rest** after every frame. Frame 9 took 36.5 s. The .blend still says 64 samples; the bat's `RES_PCT` and `SAMPLES` are passed to `render_gpu_setup.py` (`--res-pct`, `--samples`), which overrides them at render time.
+- Frames 1–8 of this pass aren't in that folder. They exist at 75 % / 32 samples in `sh_02_v04_75pct/` (a short first attempt that morning; frame 84 tested at 17.6 s) and at 100 % / 64 samples in `sh_02_v04/` from the night.
+- Launch the bat by double-clicking it or with PowerShell `Start-Process`. Launched from an agent's bash (`cmd //c start`), `timeout` fails and the rests are silently skipped; that happened on Nov 26 night for frames 116–125.
+- **Older, superseded:** see below. The overnight run was stopped and SH_02 skipped ("something's wrong with the render", user). The cause wasn't investigated; the user chose the lower settings instead.
+
+### Nov 26 night (superseded)
+
+- **Cycles at 100 %:** frames 1–32 and 116–125 in `08_renders/Final_draft/sh_02_v04/`.
+- **EEVEE placeholders for 33–115** (the hazy, expensive part; user's request because the GPU sat at 80 °C): `SH_02_Tweezers_to_logic_v04_EEVEE_placeholder.blend` → `08_renders/Final_draft/sh_02_v04_eevee/`, made with `sh02_v04_eevee_placeholder_setup.py`, rendered with `sh02_v04_eevee_placeholder_render.py` (5 s rest per frame, ~8 s a frame).
+- EEVEE can't match this shot exactly: the beams must be **blended** (dithered makes the additive beams vanish), blended surfaces write no depth, so EEVEE's depth of field blurs the whole frame. The placeholder file therefore has **no depth of field**: sharper and without bokeh in the hazy part. The diagram part looks the same.
+- To finish properly: set `START_FRAME=1` again and render 33–115 in Cycles. A cheaper option measured on frame 32: Cycles at 16 samples ≈ 22 s, nearly identical to 64 samples at this size.

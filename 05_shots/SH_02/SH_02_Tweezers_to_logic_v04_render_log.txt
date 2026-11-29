@@ -1,0 +1,1135 @@
+ 
+================================================================ 
+ SESSION STARTED: Thu 11/26/2026   0:37:26.22                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_02\SH_02_Tweezers_to_logic_v04.blend                                      
+ Frames:     1 to 250                      
+ Batch size: 4  |  Cooldown: 60s       
+================================================================ 
+[ 0:37:26.46]  Rendering frame 14 ... 
+[ 0:38:49.67]  Frame 14 OK - 83.2s  |  avg 83.2s/frame  |  1/250 done 
+[ 0:38:49.68]  Rendering frame 15 ... 
+[ 0:40:22.33]  Frame 15 OK - 92.6s  |  avg 87.9s/frame  |  2/250 done 
+[ 0:40:22.33]  Rendering frame 16 ... 
+[ 0:42:00.75]  Frame 16 OK - 98.4s  |  avg 91.4s/frame  |  3/250 done 
+[ 0:42:00.76]  Rendering frame 17 ... 
+[ 0:43:40.12]  Frame 17 OK - 99.3s  |  avg 93.3s/frame  |  4/250 done 
+[ 0:43:40.15]  Batch 1 complete. 4/250 done. Avg 93.3s/frame. Est ~6h2m left. Cooling 60s. 
+[ 0:43:40.15]  Cooldown complete. Resuming. 
+[ 0:44:40.22]  Rendering frame 18 ... 
+[ 0:46:24.73]  Frame 18 OK - 104.5s  |  avg 95.6s/frame  |  5/250 done 
+[ 0:46:24.74]  Rendering frame 19 ... 
+[ 0:48:05.58]  Frame 19 OK - 100.8s  |  avg 96.4s/frame  |  6/250 done 
+[ 0:48:05.59]  Rendering frame 20 ... 
+[ 0:49:50.43]  Frame 20 OK - 104.8s  |  avg 97.6s/frame  |  7/250 done 
+[ 0:49:50.43]  Rendering frame 21 ... 
+[ 0:51:32.90]  Frame 21 OK - 102.4s  |  avg 98.2s/frame  |  8/250 done 
+[ 0:51:32.90]  Batch 2 complete. 8/250 done. Avg 98.2s/frame. Est ~6h15m left. Cooling 60s. 
+[ 0:51:32.90]  Cooldown complete. Resuming. 
+[ 0:52:32.18]  Rendering frame 22 ... 
+[ 0:54:13.76]  Frame 22 OK - 101.5s  |  avg 98.6s/frame  |  9/250 done 
+[ 0:54:13.78]  Rendering frame 23 ... 
+[ 0:55:56.76]  Frame 23 OK - 102.9s  |  avg 99.0s/frame  |  10/250 done 
+[ 0:55:56.77]  Rendering frame 24 ... 
+[ 0:57:40.54]  Frame 24 OK - 103.7s  |  avg 99.5s/frame  |  11/250 done 
+[ 0:57:40.54]  Rendering frame 25 ... 
+[ 0:59:24.87]  Frame 25 OK - 104.3s  |  avg 99.9s/frame  |  12/250 done 
+[ 0:59:24.87]  Batch 3 complete. 12/250 done. Avg 99.9s/frame. Est ~6h14m left. Cooling 60s. 
+[ 0:59:24.87]  Cooldown complete. Resuming. 
+[ 1:00:24.23]  Rendering frame 26 ... 
+[ 1:02:07.90]  Frame 26 OK - 103.6s  |  avg 100.1s/frame  |  13/250 done 
+[ 1:02:07.90]  Rendering frame 27 ... 
+[ 1:03:52.55]  Frame 27 OK - 104.6s  |  avg 100.5s/frame  |  14/250 done 
+[ 1:03:52.55]  Rendering frame 28 ... 
+[ 1:05:37.63]  Frame 28 OK - 105.0s  |  avg 100.8s/frame  |  15/250 done 
+[ 1:05:37.64]  Rendering frame 29 ... 
+[ 1:07:23.28]  Frame 29 OK - 105.6s  |  avg 101.1s/frame  |  16/250 done 
+[ 1:07:23.28]  Batch 4 complete. 16/250 done. Avg 101.1s/frame. Est ~6h12m left. Cooling 60s. 
+[ 1:07:23.28]  Cooldown complete. Resuming. 
+[ 1:08:23.15]  Rendering frame 30 ... 
+[ 1:10:07.72]  Frame 30 OK - 104.5s  |  avg 101.3s/frame  |  17/250 done 
+[ 1:10:07.72]  Rendering frame 31 ... 
+[ 1:11:53.42]  Frame 31 OK - 105.7s  |  avg 101.5s/frame  |  18/250 done 
+[ 1:11:53.44]  Rendering frame 32 ... 
+[ 1:13:39.96]  Frame 32 OK - 106.5s  |  avg 101.8s/frame  |  19/250 done 
+[ 1:13:39.97]  Rendering frame 33 ... 
+ 
+================================================================ 
+ SESSION STARTED: Thu 11/26/2026   1:28:17.96                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_02\SH_02_Tweezers_to_logic_v04.blend                                      
+ Frames:     1 to 250                      
+ Batch size: 1  |  Cooldown: 45s       
+================================================================ 
+[ 1:28:18.29]  Rendering frame 33 ... 
+[ 1:29:49.20]  Frame 33 OK - 90.9s  |  avg 90.9s/frame  |  1/250 done 
+[ 1:29:49.20]  Batch 1 complete. 1/250 done. Avg 90.9s/frame. Est ~5h28m left. Cooling 45s. 
+[ 1:29:49.20]  Cooldown complete. Resuming. 
+[ 1:30:34.20]  Rendering frame 34 ... 
+[ 1:31:47.02]  Frame 34 OK - 72.8s  |  avg 81.8s/frame  |  2/250 done 
+[ 1:31:47.02]  Batch 2 complete. 2/250 done. Avg 81.8s/frame. Est ~4h54m left. Cooling 45s. 
+ 
+================================================================ 
+ SESSION STARTED: Thu 11/26/2026   1:49:42.82                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_02\SH_02_Tweezers_to_logic_v04.blend                                      
+ Frames:     116 to 250                      
+ Batch size: 1  |  Cooldown: 45s       
+================================================================ 
+[ 1:49:42.88]  Rendering frame 116 ... 
+[ 1:49:50.15]  Frame 116 OK - 7.2s  |  avg 7.2s/frame  |  1/135 done 
+[ 1:49:50.15]  Batch 1 complete. 1/135 done. Avg 7.2s/frame. Est ~0h16m left. Cooling 45s. 
+[ 1:49:50.15]  Cooldown complete. Resuming. 
+[ 1:49:52.96]  Rendering frame 117 ... 
+[ 1:50:00.06]  Frame 117 OK - 7.0s  |  avg 7.1s/frame  |  2/135 done 
+[ 1:50:00.06]  Batch 2 complete. 2/135 done. Avg 7.1s/frame. Est ~0h15m left. Cooling 45s. 
+[ 1:50:00.06]  Cooldown complete. Resuming. 
+[ 1:50:02.88]  Rendering frame 118 ... 
+[ 1:50:10.02]  Frame 118 OK - 7.1s  |  avg 7.1s/frame  |  3/135 done 
+[ 1:50:10.02]  Batch 3 complete. 3/135 done. Avg 7.1s/frame. Est ~0h15m left. Cooling 45s. 
+[ 1:50:10.02]  Cooldown complete. Resuming. 
+[ 1:50:12.84]  Rendering frame 119 ... 
+[ 1:50:19.94]  Frame 119 OK - 7.1s  |  avg 7.1s/frame  |  4/135 done 
+[ 1:50:19.94]  Batch 4 complete. 4/135 done. Avg 7.1s/frame. Est ~0h15m left. Cooling 45s. 
+[ 1:50:19.94]  Cooldown complete. Resuming. 
+[ 1:50:22.77]  Rendering frame 120 ... 
+[ 1:50:29.88]  Frame 120 OK - 7.1s  |  avg 7.1s/frame  |  5/135 done 
+[ 1:50:29.88]  Batch 5 complete. 5/135 done. Avg 7.1s/frame. Est ~0h15m left. Cooling 45s. 
+[ 1:50:29.88]  Cooldown complete. Resuming. 
+[ 1:50:32.69]  Rendering frame 121 ... 
+[ 1:50:39.82]  Frame 121 OK - 7.1s  |  avg 7.1s/frame  |  6/135 done 
+[ 1:50:39.82]  Batch 6 complete. 6/135 done. Avg 7.1s/frame. Est ~0h15m left. Cooling 45s. 
+[ 1:50:39.82]  Cooldown complete. Resuming. 
+[ 1:50:42.63]  Rendering frame 122 ... 
+[ 1:50:49.68]  Frame 122 OK - 7.0s  |  avg 7.1s/frame  |  7/135 done 
+[ 1:50:49.68]  Batch 7 complete. 7/135 done. Avg 7.1s/frame. Est ~0h15m left. Cooling 45s. 
+[ 1:50:49.68]  Cooldown complete. Resuming. 
+[ 1:50:52.51]  Rendering frame 123 ... 
+[ 1:50:59.59]  Frame 123 OK - 7.0s  |  avg 7.1s/frame  |  8/135 done 
+[ 1:50:59.59]  Batch 8 complete. 8/135 done. Avg 7.1s/frame. Est ~0h15m left. Cooling 45s. 
+[ 1:50:59.59]  Cooldown complete. Resuming. 
+[ 1:51:02.39]  Rendering frame 124 ... 
+[ 1:51:09.45]  Frame 124 OK - 7.0s  |  avg 7.1s/frame  |  9/135 done 
+[ 1:51:09.45]  Batch 9 complete. 9/135 done. Avg 7.1s/frame. Est ~0h14m left. Cooling 45s. 
+[ 1:51:09.45]  Cooldown complete. Resuming. 
+[ 1:51:12.29]  Rendering frame 125 ... 
+[ 1:51:19.37]  Frame 125 OK - 7.0s  |  avg 7.1s/frame  |  10/135 done 
+[ 1:51:19.38]  Batch 10 complete. 10/135 done. Avg 7.1s/frame. Est ~0h14m left. Cooling 45s. 
+[ 1:51:19.38]  Cooldown complete. Resuming. 
+[ 1:51:22.22]  Rendering frame 126 ... 
+ 
+================================================================ 
+ SESSION STARTED: Thu 11/26/2026   8:57:02.17                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_02\SH_02_Tweezers_to_logic_v04.blend                                      
+ Frames:     1 to 250                      
+ Batch size: 1  |  Cooldown: 45s       
+================================================================ 
+[ 8:57:02.25]  Rendering frame 1 ... 
+[ 8:57:10.56]  Frame 1 OK - 8.3s  |  avg 8.3s/frame  |  1/250 done 
+[ 8:57:10.56]  Batch 1 complete. 1/250 done. Avg 8.3s/frame. Est ~0h34m left. Cooling 45s. 
+[ 8:57:10.56]  Cooldown complete. Resuming. 
+[ 8:57:55.19]  Rendering frame 2 ... 
+[ 8:58:03.46]  Frame 2 OK - 8.2s  |  avg 8.2s/frame  |  2/250 done 
+[ 8:58:03.46]  Batch 2 complete. 2/250 done. Avg 8.2s/frame. Est ~0h34m left. Cooling 45s. 
+[ 8:58:03.46]  Cooldown complete. Resuming. 
+[ 8:58:48.15]  Rendering frame 3 ... 
+[ 8:58:56.57]  Frame 3 OK - 8.4s  |  avg 8.3s/frame  |  3/250 done 
+[ 8:58:56.57]  Batch 3 complete. 3/250 done. Avg 8.3s/frame. Est ~0h34m left. Cooling 45s. 
+[ 8:58:56.57]  Cooldown complete. Resuming. 
+[ 8:59:41.20]  Rendering frame 4 ... 
+[ 8:59:59.86]  Frame 4 OK - 18.6s  |  avg 10.9s/frame  |  4/250 done 
+[ 8:59:59.86]  Batch 4 complete. 4/250 done. Avg 10.9s/frame. Est ~0h44m left. Cooling 45s. 
+[ 8:59:59.86]  Cooldown complete. Resuming. 
+[ 9:00:44.16]  Rendering frame 5 ... 
+[ 9:01:03.15]  Frame 5 OK - 18.9s  |  avg 12.5s/frame  |  5/250 done 
+[ 9:01:03.15]  Batch 5 complete. 5/250 done. Avg 12.5s/frame. Est ~0h51m left. Cooling 45s. 
+[ 9:01:03.15]  Cooldown complete. Resuming. 
+[ 9:01:48.12]  Rendering frame 6 ... 
+[ 9:02:07.47]  Frame 6 OK - 19.3s  |  avg 13.6s/frame  |  6/250 done 
+[ 9:02:07.47]  Batch 6 complete. 6/250 done. Avg 13.6s/frame. Est ~0h55m left. Cooling 45s. 
+[ 9:02:07.47]  Cooldown complete. Resuming. 
+[ 9:02:52.17]  Rendering frame 7 ... 
+[ 9:03:01.82]  Frame 7 OK - 9.6s  |  avg 13.0s/frame  |  7/250 done 
+[ 9:03:01.82]  Batch 7 complete. 7/250 done. Avg 13.0s/frame. Est ~0h52m left. Cooling 45s. 
+[ 9:03:01.82]  Cooldown complete. Resuming. 
+[ 9:03:46.13]  Rendering frame 8 ... 
+[ 9:03:56.33]  Frame 8 OK - 10.1s  |  avg 12.7s/frame  |  8/250 done 
+[ 9:03:56.33]  Batch 8 complete. 8/250 done. Avg 12.7s/frame. Est ~0h51m left. Cooling 45s. 
+ 
+================================================================ 
+ SESSION STARTED: Thu 11/26/2026   9:05:21.07                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_02\SH_02_Tweezers_to_logic_v04.blend                                      
+ Frames:     9 to 250                      
+ Batch size: 1  |  Cooldown: 15s       
+================================================================ 
+[ 9:05:21.13]  Rendering frame 9 ... 
+[ 9:05:57.67]  Frame 9 OK - 36.5s  |  avg 36.5s/frame  |  1/242 done 
+[ 9:05:57.67]  Batch 1 complete. 1/242 done. Avg 36.5s/frame. Est ~2h26m left. Cooling 15s. 
+[ 9:05:57.67]  Cooldown complete. Resuming. 
+[ 9:06:12.21]  Rendering frame 10 ... 
+[ 9:06:39.32]  Frame 10 OK - 27.1s  |  avg 31.8s/frame  |  2/242 done 
+[ 9:06:39.32]  Batch 2 complete. 2/242 done. Avg 31.8s/frame. Est ~2h7m left. Cooling 15s. 
+[ 9:06:39.32]  Cooldown complete. Resuming. 
+[ 9:06:54.20]  Rendering frame 11 ... 
+[ 9:07:14.79]  Frame 11 OK - 20.5s  |  avg 28.0s/frame  |  3/242 done 
+[ 9:07:14.79]  Batch 3 complete. 3/242 done. Avg 28.0s/frame. Est ~1h51m left. Cooling 15s. 
+[ 9:07:14.79]  Cooldown complete. Resuming. 
+[ 9:07:29.23]  Rendering frame 12 ... 
+[ 9:07:52.39]  Frame 12 OK - 23.1s  |  avg 26.8s/frame  |  4/242 done 
+[ 9:07:52.39]  Batch 4 complete. 4/242 done. Avg 26.8s/frame. Est ~1h46m left. Cooling 15s. 
+[ 9:07:52.39]  Cooldown complete. Resuming. 
+[ 9:08:07.15]  Rendering frame 13 ... 
+[ 9:08:33.36]  Frame 13 OK - 26.2s  |  avg 26.7s/frame  |  5/242 done 
+[ 9:08:33.36]  Batch 5 complete. 5/242 done. Avg 26.7s/frame. Est ~1h45m left. Cooling 15s. 
+[ 9:08:33.36]  Cooldown complete. Resuming. 
+[ 9:08:48.15]  Rendering frame 14 ... 
+[ 9:09:18.42]  Frame 14 OK - 30.2s  |  avg 27.3s/frame  |  6/242 done 
+[ 9:09:18.42]  Batch 6 complete. 6/242 done. Avg 27.3s/frame. Est ~1h47m left. Cooling 15s. 
+[ 9:09:18.42]  Cooldown complete. Resuming. 
+[ 9:09:33.17]  Rendering frame 15 ... 
+[ 9:10:07.46]  Frame 15 OK - 34.2s  |  avg 28.3s/frame  |  7/242 done 
+[ 9:10:07.46]  Batch 7 complete. 7/242 done. Avg 28.3s/frame. Est ~1h50m left. Cooling 15s. 
+[ 9:10:07.46]  Cooldown complete. Resuming. 
+[ 9:10:22.15]  Rendering frame 16 ... 
+[ 9:10:58.36]  Frame 16 OK - 36.2s  |  avg 29.2s/frame  |  8/242 done 
+[ 9:10:58.36]  Batch 8 complete. 8/242 done. Avg 29.2s/frame. Est ~1h54m left. Cooling 15s. 
+[ 9:10:58.36]  Cooldown complete. Resuming. 
+[ 9:11:13.12]  Rendering frame 17 ... 
+[ 9:11:49.79]  Frame 17 OK - 36.6s  |  avg 30.1s/frame  |  9/242 done 
+[ 9:11:49.79]  Batch 9 complete. 9/242 done. Avg 30.1s/frame. Est ~1h56m left. Cooling 15s. 
+[ 9:11:49.79]  Cooldown complete. Resuming. 
+[ 9:12:04.23]  Rendering frame 18 ... 
+[ 9:12:40.92]  Frame 18 OK - 36.6s  |  avg 30.7s/frame  |  10/242 done 
+[ 9:12:40.92]  Batch 10 complete. 10/242 done. Avg 30.7s/frame. Est ~1h58m left. Cooling 15s. 
+[ 9:12:40.92]  Cooldown complete. Resuming. 
+[ 9:12:55.14]  Rendering frame 19 ... 
+[ 9:13:32.02]  Frame 19 OK - 36.8s  |  avg 31.3s/frame  |  11/242 done 
+[ 9:13:32.02]  Batch 11 complete. 11/242 done. Avg 31.3s/frame. Est ~2h0m left. Cooling 15s. 
+[ 9:13:32.02]  Cooldown complete. Resuming. 
+[ 9:13:47.14]  Rendering frame 20 ... 
+[ 9:14:24.28]  Frame 20 OK - 37.1s  |  avg 31.8s/frame  |  12/242 done 
+[ 9:14:24.28]  Batch 12 complete. 12/242 done. Avg 31.8s/frame. Est ~2h1m left. Cooling 15s. 
+[ 9:14:24.28]  Cooldown complete. Resuming. 
+[ 9:14:39.12]  Rendering frame 21 ... 
+[ 9:15:16.40]  Frame 21 OK - 37.2s  |  avg 32.2s/frame  |  13/242 done 
+[ 9:15:16.40]  Batch 13 complete. 13/242 done. Avg 32.2s/frame. Est ~2h2m left. Cooling 15s. 
+[ 9:15:16.40]  Cooldown complete. Resuming. 
+[ 9:15:31.15]  Rendering frame 22 ... 
+[ 9:16:08.59]  Frame 22 OK - 37.4s  |  avg 32.5s/frame  |  14/242 done 
+[ 9:16:08.60]  Batch 14 complete. 14/242 done. Avg 32.5s/frame. Est ~2h3m left. Cooling 15s. 
+[ 9:16:08.60]  Cooldown complete. Resuming. 
+[ 9:16:23.14]  Rendering frame 23 ... 
+[ 9:17:00.86]  Frame 23 OK - 37.7s  |  avg 32.9s/frame  |  15/242 done 
+[ 9:17:00.86]  Batch 15 complete. 15/242 done. Avg 32.9s/frame. Est ~2h4m left. Cooling 15s. 
+[ 9:17:00.86]  Cooldown complete. Resuming. 
+[ 9:17:15.21]  Rendering frame 24 ... 
+[ 9:17:53.08]  Frame 24 OK - 37.8s  |  avg 33.2s/frame  |  16/242 done 
+[ 9:17:53.08]  Batch 16 complete. 16/242 done. Avg 33.2s/frame. Est ~2h5m left. Cooling 15s. 
+[ 9:17:53.08]  Cooldown complete. Resuming. 
+[ 9:18:08.19]  Rendering frame 25 ... 
+[ 9:18:46.08]  Frame 25 OK - 37.8s  |  avg 33.5s/frame  |  17/242 done 
+[ 9:18:46.08]  Batch 17 complete. 17/242 done. Avg 33.5s/frame. Est ~2h5m left. Cooling 15s. 
+[ 9:18:46.08]  Cooldown complete. Resuming. 
+[ 9:19:01.19]  Rendering frame 26 ... 
+[ 9:19:39.25]  Frame 26 OK - 38.0s  |  avg 33.7s/frame  |  18/242 done 
+[ 9:19:39.25]  Batch 18 complete. 18/242 done. Avg 33.7s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:19:39.25]  Cooldown complete. Resuming. 
+[ 9:19:54.20]  Rendering frame 27 ... 
+[ 9:20:32.46]  Frame 27 OK - 38.2s  |  avg 34.0s/frame  |  19/242 done 
+[ 9:20:32.46]  Batch 19 complete. 19/242 done. Avg 34.0s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:20:32.46]  Cooldown complete. Resuming. 
+[ 9:20:47.17]  Rendering frame 28 ... 
+[ 9:21:25.48]  Frame 28 OK - 38.2s  |  avg 34.2s/frame  |  20/242 done 
+[ 9:21:25.49]  Batch 20 complete. 20/242 done. Avg 34.2s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:21:25.49]  Cooldown complete. Resuming. 
+[ 9:21:40.18]  Rendering frame 29 ... 
+[ 9:22:18.58]  Frame 29 OK - 38.3s  |  avg 34.4s/frame  |  21/242 done 
+[ 9:22:18.58]  Batch 21 complete. 21/242 done. Avg 34.4s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:22:18.58]  Cooldown complete. Resuming. 
+[ 9:22:33.24]  Rendering frame 30 ... 
+[ 9:23:11.72]  Frame 30 OK - 38.4s  |  avg 34.6s/frame  |  22/242 done 
+[ 9:23:11.72]  Batch 22 complete. 22/242 done. Avg 34.6s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:23:11.72]  Cooldown complete. Resuming. 
+[ 9:23:26.16]  Rendering frame 31 ... 
+[ 9:24:04.77]  Frame 31 OK - 38.6s  |  avg 34.7s/frame  |  23/242 done 
+[ 9:24:04.77]  Batch 23 complete. 23/242 done. Avg 34.7s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:24:04.77]  Cooldown complete. Resuming. 
+[ 9:24:19.13]  Rendering frame 32 ... 
+[ 9:24:57.83]  Frame 32 OK - 38.6s  |  avg 34.9s/frame  |  24/242 done 
+[ 9:24:57.83]  Batch 24 complete. 24/242 done. Avg 34.9s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:24:57.83]  Cooldown complete. Resuming. 
+[ 9:25:12.15]  Rendering frame 33 ... 
+[ 9:25:51.01]  Frame 33 OK - 38.8s  |  avg 35.0s/frame  |  25/242 done 
+[ 9:25:51.01]  Batch 25 complete. 25/242 done. Avg 35.0s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:25:51.01]  Cooldown complete. Resuming. 
+[ 9:26:06.24]  Rendering frame 34 ... 
+[ 9:26:45.30]  Frame 34 OK - 39.0s  |  avg 35.2s/frame  |  26/242 done 
+[ 9:26:45.30]  Batch 26 complete. 26/242 done. Avg 35.2s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:26:45.30]  Cooldown complete. Resuming. 
+[ 9:27:00.20]  Rendering frame 35 ... 
+[ 9:27:39.36]  Frame 35 OK - 39.1s  |  avg 35.3s/frame  |  27/242 done 
+[ 9:27:39.36]  Batch 27 complete. 27/242 done. Avg 35.3s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:27:39.36]  Cooldown complete. Resuming. 
+[ 9:27:54.16]  Rendering frame 36 ... 
+[ 9:28:33.35]  Frame 36 OK - 39.1s  |  avg 35.5s/frame  |  28/242 done 
+[ 9:28:33.35]  Batch 28 complete. 28/242 done. Avg 35.5s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:28:33.35]  Cooldown complete. Resuming. 
+[ 9:28:48.16]  Rendering frame 37 ... 
+[ 9:29:27.46]  Frame 37 OK - 39.3s  |  avg 35.6s/frame  |  29/242 done 
+[ 9:29:27.46]  Batch 29 complete. 29/242 done. Avg 35.6s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:29:27.46]  Cooldown complete. Resuming. 
+[ 9:29:42.21]  Rendering frame 38 ... 
+[ 9:30:21.76]  Frame 38 OK - 39.5s  |  avg 35.7s/frame  |  30/242 done 
+[ 9:30:21.76]  Batch 30 complete. 30/242 done. Avg 35.7s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:30:21.76]  Cooldown complete. Resuming. 
+[ 9:30:36.23]  Rendering frame 39 ... 
+[ 9:31:15.69]  Frame 39 OK - 39.4s  |  avg 35.9s/frame  |  31/242 done 
+[ 9:31:15.69]  Batch 31 complete. 31/242 done. Avg 35.9s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:31:15.69]  Cooldown complete. Resuming. 
+[ 9:31:30.14]  Rendering frame 40 ... 
+[ 9:32:09.73]  Frame 40 OK - 39.5s  |  avg 36.0s/frame  |  32/242 done 
+[ 9:32:09.73]  Batch 32 complete. 32/242 done. Avg 36.0s/frame. Est ~2h6m left. Cooling 15s. 
+[ 9:32:09.73]  Cooldown complete. Resuming. 
+[ 9:32:24.19]  Rendering frame 41 ... 
+[ 9:33:03.66]  Frame 41 OK - 39.4s  |  avg 36.1s/frame  |  33/242 done 
+[ 9:33:03.66]  Batch 33 complete. 33/242 done. Avg 36.1s/frame. Est ~2h5m left. Cooling 15s. 
+[ 9:33:03.66]  Cooldown complete. Resuming. 
+[ 9:33:18.20]  Rendering frame 42 ... 
+[ 9:33:57.65]  Frame 42 OK - 39.4s  |  avg 36.2s/frame  |  34/242 done 
+[ 9:33:57.65]  Batch 34 complete. 34/242 done. Avg 36.2s/frame. Est ~2h5m left. Cooling 15s. 
+[ 9:33:57.65]  Cooldown complete. Resuming. 
+[ 9:34:12.23]  Rendering frame 43 ... 
+[ 9:34:51.75]  Frame 43 OK - 39.5s  |  avg 36.3s/frame  |  35/242 done 
+[ 9:34:51.76]  Batch 35 complete. 35/242 done. Avg 36.3s/frame. Est ~2h5m left. Cooling 15s. 
+[ 9:34:51.76]  Cooldown complete. Resuming. 
+[ 9:35:06.22]  Rendering frame 44 ... 
+[ 9:35:45.66]  Frame 44 OK - 39.4s  |  avg 36.4s/frame  |  36/242 done 
+[ 9:35:45.66]  Batch 36 complete. 36/242 done. Avg 36.4s/frame. Est ~2h4m left. Cooling 15s. 
+[ 9:35:45.66]  Cooldown complete. Resuming. 
+[ 9:36:00.20]  Rendering frame 45 ... 
+[ 9:36:39.72]  Frame 45 OK - 39.5s  |  avg 36.4s/frame  |  37/242 done 
+[ 9:36:39.72]  Batch 37 complete. 37/242 done. Avg 36.4s/frame. Est ~2h4m left. Cooling 15s. 
+[ 9:36:39.72]  Cooldown complete. Resuming. 
+[ 9:36:54.20]  Rendering frame 46 ... 
+[ 9:37:33.66]  Frame 46 OK - 39.4s  |  avg 36.5s/frame  |  38/242 done 
+[ 9:37:33.67]  Batch 38 complete. 38/242 done. Avg 36.5s/frame. Est ~2h4m left. Cooling 15s. 
+[ 9:37:33.67]  Cooldown complete. Resuming. 
+[ 9:37:48.12]  Rendering frame 47 ... 
+[ 9:38:27.81]  Frame 47 OK - 39.6s  |  avg 36.6s/frame  |  39/242 done 
+[ 9:38:27.81]  Batch 39 complete. 39/242 done. Avg 36.6s/frame. Est ~2h3m left. Cooling 15s. 
+[ 9:38:27.81]  Cooldown complete. Resuming. 
+[ 9:38:42.18]  Rendering frame 48 ... 
+[ 9:39:21.82]  Frame 48 OK - 39.6s  |  avg 36.7s/frame  |  40/242 done 
+[ 9:39:21.82]  Batch 40 complete. 40/242 done. Avg 36.7s/frame. Est ~2h3m left. Cooling 15s. 
+[ 9:39:21.82]  Cooldown complete. Resuming. 
+[ 9:39:36.15]  Rendering frame 49 ... 
+[ 9:40:15.83]  Frame 49 OK - 39.6s  |  avg 36.7s/frame  |  41/242 done 
+[ 9:40:15.83]  Batch 41 complete. 41/242 done. Avg 36.7s/frame. Est ~2h3m left. Cooling 15s. 
+[ 9:40:15.83]  Cooldown complete. Resuming. 
+[ 9:40:30.17]  Rendering frame 50 ... 
+[ 9:41:09.78]  Frame 50 OK - 39.6s  |  avg 36.8s/frame  |  42/242 done 
+[ 9:41:09.78]  Batch 42 complete. 42/242 done. Avg 36.8s/frame. Est ~2h2m left. Cooling 15s. 
+[ 9:41:09.78]  Cooldown complete. Resuming. 
+[ 9:41:24.21]  Rendering frame 51 ... 
+[ 9:42:03.89]  Frame 51 OK - 39.6s  |  avg 36.9s/frame  |  43/242 done 
+[ 9:42:03.89]  Batch 43 complete. 43/242 done. Avg 36.9s/frame. Est ~2h2m left. Cooling 15s. 
+[ 9:42:03.89]  Cooldown complete. Resuming. 
+[ 9:42:18.24]  Rendering frame 52 ... 
+[ 9:42:57.76]  Frame 52 OK - 39.5s  |  avg 36.9s/frame  |  44/242 done 
+[ 9:42:57.76]  Batch 44 complete. 44/242 done. Avg 36.9s/frame. Est ~2h2m left. Cooling 15s. 
+[ 9:42:57.76]  Cooldown complete. Resuming. 
+[ 9:43:12.20]  Rendering frame 53 ... 
+[ 9:43:51.89]  Frame 53 OK - 39.6s  |  avg 37.0s/frame  |  45/242 done 
+[ 9:43:51.89]  Batch 45 complete. 45/242 done. Avg 37.0s/frame. Est ~2h1m left. Cooling 15s. 
+[ 9:43:51.89]  Cooldown complete. Resuming. 
+[ 9:44:06.12]  Rendering frame 54 ... 
+[ 9:44:45.64]  Frame 54 OK - 39.5s  |  avg 37.0s/frame  |  46/242 done 
+[ 9:44:45.64]  Batch 46 complete. 46/242 done. Avg 37.0s/frame. Est ~2h1m left. Cooling 15s. 
+[ 9:44:45.64]  Cooldown complete. Resuming. 
+[ 9:45:00.22]  Rendering frame 55 ... 
+[ 9:45:39.76]  Frame 55 OK - 39.5s  |  avg 37.1s/frame  |  47/242 done 
+[ 9:45:39.78]  Batch 47 complete. 47/242 done. Avg 37.1s/frame. Est ~2h0m left. Cooling 15s. 
+[ 9:45:39.78]  Cooldown complete. Resuming. 
+[ 9:45:54.20]  Rendering frame 56 ... 
+[ 9:46:33.66]  Frame 56 OK - 39.4s  |  avg 37.1s/frame  |  48/242 done 
+[ 9:46:33.67]  Batch 48 complete. 48/242 done. Avg 37.1s/frame. Est ~2h0m left. Cooling 15s. 
+[ 9:46:33.67]  Cooldown complete. Resuming. 
+[ 9:46:48.23]  Rendering frame 57 ... 
+[ 9:47:27.72]  Frame 57 OK - 39.4s  |  avg 37.2s/frame  |  49/242 done 
+[ 9:47:27.72]  Batch 49 complete. 49/242 done. Avg 37.2s/frame. Est ~1h59m left. Cooling 15s. 
+[ 9:47:27.72]  Cooldown complete. Resuming. 
+[ 9:47:42.16]  Rendering frame 58 ... 
+[ 9:48:21.52]  Frame 58 OK - 39.3s  |  avg 37.2s/frame  |  50/242 done 
+[ 9:48:21.52]  Batch 50 complete. 50/242 done. Avg 37.2s/frame. Est ~1h59m left. Cooling 15s. 
+[ 9:48:21.52]  Cooldown complete. Resuming. 
+[ 9:48:36.20]  Rendering frame 59 ... 
+[ 9:49:15.46]  Frame 59 OK - 39.2s  |  avg 37.3s/frame  |  51/242 done 
+[ 9:49:15.46]  Batch 51 complete. 51/242 done. Avg 37.3s/frame. Est ~1h58m left. Cooling 15s. 
+[ 9:49:15.46]  Cooldown complete. Resuming. 
+[ 9:49:30.14]  Rendering frame 60 ... 
+[ 9:50:09.59]  Frame 60 OK - 39.4s  |  avg 37.3s/frame  |  52/242 done 
+[ 9:50:09.59]  Batch 52 complete. 52/242 done. Avg 37.3s/frame. Est ~1h58m left. Cooling 15s. 
+[ 9:50:09.59]  Cooldown complete. Resuming. 
+[ 9:50:24.13]  Rendering frame 61 ... 
+[ 9:51:03.30]  Frame 61 OK - 39.1s  |  avg 37.3s/frame  |  53/242 done 
+[ 9:51:03.30]  Batch 53 complete. 53/242 done. Avg 37.3s/frame. Est ~1h57m left. Cooling 15s. 
+[ 9:51:03.30]  Cooldown complete. Resuming. 
+[ 9:51:18.20]  Rendering frame 62 ... 
+[ 9:51:57.07]  Frame 62 OK - 38.8s  |  avg 37.4s/frame  |  54/242 done 
+[ 9:51:57.07]  Batch 54 complete. 54/242 done. Avg 37.4s/frame. Est ~1h57m left. Cooling 15s. 
+[ 9:51:57.07]  Cooldown complete. Resuming. 
+[ 9:52:12.19]  Rendering frame 63 ... 
+[ 9:52:50.98]  Frame 63 OK - 38.7s  |  avg 37.4s/frame  |  55/242 done 
+[ 9:52:50.98]  Batch 55 complete. 55/242 done. Avg 37.4s/frame. Est ~1h56m left. Cooling 15s. 
+[ 9:52:50.98]  Cooldown complete. Resuming. 
+[ 9:53:05.13]  Rendering frame 64 ... 
+[ 9:53:43.67]  Frame 64 OK - 38.5s  |  avg 37.4s/frame  |  56/242 done 
+[ 9:53:43.67]  Batch 56 complete. 56/242 done. Avg 37.4s/frame. Est ~1h56m left. Cooling 15s. 
+[ 9:53:43.67]  Cooldown complete. Resuming. 
+[ 9:53:58.15]  Rendering frame 65 ... 
+[ 9:54:36.48]  Frame 65 OK - 38.3s  |  avg 37.4s/frame  |  57/242 done 
+[ 9:54:36.48]  Batch 57 complete. 57/242 done. Avg 37.4s/frame. Est ~1h55m left. Cooling 15s. 
+[ 9:54:36.48]  Cooldown complete. Resuming. 
+[ 9:54:51.15]  Rendering frame 66 ... 
+[ 9:55:30.27]  Frame 66 OK - 39.1s  |  avg 37.5s/frame  |  58/242 done 
+[ 9:55:30.27]  Batch 58 complete. 58/242 done. Avg 37.5s/frame. Est ~1h55m left. Cooling 15s. 
+[ 9:55:30.27]  Cooldown complete. Resuming. 
+[ 9:55:45.19]  Rendering frame 67 ... 
+[ 9:56:24.17]  Frame 67 OK - 38.9s  |  avg 37.5s/frame  |  59/242 done 
+[ 9:56:24.17]  Batch 59 complete. 59/242 done. Avg 37.5s/frame. Est ~1h54m left. Cooling 15s. 
+[ 9:56:24.17]  Cooldown complete. Resuming. 
+[ 9:56:39.21]  Rendering frame 68 ... 
+[ 9:57:17.88]  Frame 68 OK - 38.6s  |  avg 37.5s/frame  |  60/242 done 
+[ 9:57:17.89]  Batch 60 complete. 60/242 done. Avg 37.5s/frame. Est ~1h53m left. Cooling 15s. 
+[ 9:57:17.89]  Cooldown complete. Resuming. 
+[ 9:57:32.22]  Rendering frame 69 ... 
+[ 9:58:10.58]  Frame 69 OK - 38.3s  |  avg 37.5s/frame  |  61/242 done 
+[ 9:58:10.58]  Batch 61 complete. 61/242 done. Avg 37.5s/frame. Est ~1h53m left. Cooling 15s. 
+[ 9:58:10.58]  Cooldown complete. Resuming. 
+[ 9:58:25.13]  Rendering frame 70 ... 
+[ 9:59:03.02]  Frame 70 OK - 37.8s  |  avg 37.5s/frame  |  62/242 done 
+[ 9:59:03.03]  Batch 62 complete. 62/242 done. Avg 37.5s/frame. Est ~1h52m left. Cooling 15s. 
+[ 9:59:03.03]  Cooldown complete. Resuming. 
+[ 9:59:18.17]  Rendering frame 71 ... 
+[ 9:59:56.05]  Frame 71 OK - 37.8s  |  avg 37.5s/frame  |  63/242 done 
+[ 9:59:56.05]  Batch 63 complete. 63/242 done. Avg 37.5s/frame. Est ~1h52m left. Cooling 15s. 
+[ 9:59:56.05]  Cooldown complete. Resuming. 
+[10:00:11.15]  Rendering frame 72 ... 
+[10:00:48.49]  Frame 72 OK - 37.3s  |  avg 37.5s/frame  |  64/242 done 
+[10:00:48.49]  Batch 64 complete. 64/242 done. Avg 37.5s/frame. Est ~1h51m left. Cooling 15s. 
+[10:00:48.49]  Cooldown complete. Resuming. 
+[10:01:03.17]  Rendering frame 73 ... 
+[10:01:40.21]  Frame 73 OK - 37.0s  |  avg 37.5s/frame  |  65/242 done 
+[10:01:40.21]  Batch 65 complete. 65/242 done. Avg 37.5s/frame. Est ~1h50m left. Cooling 15s. 
+[10:01:40.21]  Cooldown complete. Resuming. 
+[10:01:55.21]  Rendering frame 74 ... 
+[10:02:31.95]  Frame 74 OK - 36.7s  |  avg 37.5s/frame  |  66/242 done 
+[10:02:31.95]  Batch 66 complete. 66/242 done. Avg 37.5s/frame. Est ~1h50m left. Cooling 15s. 
+[10:02:31.95]  Cooldown complete. Resuming. 
+[10:02:46.20]  Rendering frame 75 ... 
+[10:03:22.53]  Frame 75 OK - 36.3s  |  avg 37.5s/frame  |  67/242 done 
+[10:03:22.53]  Batch 67 complete. 67/242 done. Avg 37.5s/frame. Est ~1h49m left. Cooling 15s. 
+[10:03:22.53]  Cooldown complete. Resuming. 
+[10:03:37.14]  Rendering frame 76 ... 
+[10:04:13.15]  Frame 76 OK - 36.0s  |  avg 37.5s/frame  |  68/242 done 
+[10:04:13.15]  Batch 68 complete. 68/242 done. Avg 37.5s/frame. Est ~1h48m left. Cooling 15s. 
+[10:04:13.15]  Cooldown complete. Resuming. 
+[10:04:28.19]  Rendering frame 77 ... 
+[10:05:03.82]  Frame 77 OK - 35.6s  |  avg 37.4s/frame  |  69/242 done 
+[10:05:03.83]  Batch 69 complete. 69/242 done. Avg 37.4s/frame. Est ~1h48m left. Cooling 15s. 
+[10:05:03.83]  Cooldown complete. Resuming. 
+[10:05:18.19]  Rendering frame 78 ... 
+[10:05:53.57]  Frame 78 OK - 35.3s  |  avg 37.4s/frame  |  70/242 done 
+[10:05:53.57]  Batch 70 complete. 70/242 done. Avg 37.4s/frame. Est ~1h47m left. Cooling 15s. 
+[10:05:53.57]  Cooldown complete. Resuming. 
+[10:06:08.15]  Rendering frame 79 ... 
+[10:06:43.02]  Frame 79 OK - 34.8s  |  avg 37.4s/frame  |  71/242 done 
+[10:06:43.03]  Batch 71 complete. 71/242 done. Avg 37.4s/frame. Est ~1h46m left. Cooling 15s. 
+[10:06:43.03]  Cooldown complete. Resuming. 
+[10:06:58.16]  Rendering frame 80 ... 
+[10:07:32.50]  Frame 80 OK - 34.3s  |  avg 37.3s/frame  |  72/242 done 
+[10:07:32.50]  Batch 72 complete. 72/242 done. Avg 37.3s/frame. Est ~1h45m left. Cooling 15s. 
+[10:07:32.50]  Cooldown complete. Resuming. 
+[10:07:47.21]  Rendering frame 81 ... 
+[10:08:21.27]  Frame 81 OK - 34.0s  |  avg 37.3s/frame  |  73/242 done 
+[10:08:21.27]  Batch 73 complete. 73/242 done. Avg 37.3s/frame. Est ~1h45m left. Cooling 15s. 
+[10:08:21.27]  Cooldown complete. Resuming. 
+[10:08:36.19]  Rendering frame 82 ... 
+[10:09:09.70]  Frame 82 OK - 33.5s  |  avg 37.2s/frame  |  74/242 done 
+[10:09:09.70]  Batch 74 complete. 74/242 done. Avg 37.2s/frame. Est ~1h44m left. Cooling 15s. 
+[10:09:09.70]  Cooldown complete. Resuming. 
+[10:09:24.16]  Rendering frame 83 ... 
+[10:09:57.11]  Frame 83 OK - 32.9s  |  avg 37.2s/frame  |  75/242 done 
+[10:09:57.12]  Batch 75 complete. 75/242 done. Avg 37.2s/frame. Est ~1h43m left. Cooling 15s. 
+[10:09:57.12]  Cooldown complete. Resuming. 
+[10:10:12.17]  Rendering frame 84 ... 
+[10:10:44.62]  Frame 84 OK - 32.4s  |  avg 37.1s/frame  |  76/242 done 
+[10:10:44.62]  Batch 76 complete. 76/242 done. Avg 37.1s/frame. Est ~1h42m left. Cooling 15s. 
+[10:10:44.62]  Cooldown complete. Resuming. 
+[10:10:59.19]  Rendering frame 85 ... 
+[10:11:30.95]  Frame 85 OK - 31.7s  |  avg 37.0s/frame  |  77/242 done 
+[10:11:30.95]  Batch 77 complete. 77/242 done. Avg 37.0s/frame. Est ~1h41m left. Cooling 15s. 
+[10:11:30.95]  Cooldown complete. Resuming. 
+[10:11:45.17]  Rendering frame 86 ... 
+[10:12:16.35]  Frame 86 OK - 31.1s  |  avg 37.0s/frame  |  78/242 done 
+[10:12:16.35]  Batch 78 complete. 78/242 done. Avg 37.0s/frame. Est ~1h41m left. Cooling 15s. 
+[10:12:16.35]  Cooldown complete. Resuming. 
+[10:12:31.15]  Rendering frame 87 ... 
+[10:13:02.02]  Frame 87 OK - 30.8s  |  avg 36.9s/frame  |  79/242 done 
+[10:13:02.03]  Batch 79 complete. 79/242 done. Avg 36.9s/frame. Est ~1h40m left. Cooling 15s. 
+[10:13:02.03]  Cooldown complete. Resuming. 
+[10:13:17.13]  Rendering frame 88 ... 
+[10:13:47.37]  Frame 88 OK - 30.2s  |  avg 36.8s/frame  |  80/242 done 
+[10:13:47.37]  Batch 80 complete. 80/242 done. Avg 36.8s/frame. Est ~1h39m left. Cooling 15s. 
+[10:13:47.37]  Cooldown complete. Resuming. 
+[10:14:02.17]  Rendering frame 89 ... 
+[10:14:31.74]  Frame 89 OK - 29.5s  |  avg 36.7s/frame  |  81/242 done 
+[10:14:31.74]  Batch 81 complete. 81/242 done. Avg 36.7s/frame. Est ~1h38m left. Cooling 15s. 
+[10:14:31.74]  Cooldown complete. Resuming. 
+[10:14:46.20]  Rendering frame 90 ... 
+[10:15:15.21]  Frame 90 OK - 29.0s  |  avg 36.6s/frame  |  82/242 done 
+[10:15:15.21]  Batch 82 complete. 82/242 done. Avg 36.6s/frame. Est ~1h37m left. Cooling 15s. 
+[10:15:15.21]  Cooldown complete. Resuming. 
+[10:15:30.11]  Rendering frame 91 ... 
+[10:15:58.33]  Frame 91 OK - 28.2s  |  avg 36.5s/frame  |  83/242 done 
+[10:15:58.33]  Batch 83 complete. 83/242 done. Avg 36.5s/frame. Est ~1h36m left. Cooling 15s. 
+[10:15:58.33]  Cooldown complete. Resuming. 
+[10:16:13.13]  Rendering frame 92 ... 
+[10:16:40.57]  Frame 92 OK - 27.4s  |  avg 36.4s/frame  |  84/242 done 
+[10:16:40.57]  Batch 84 complete. 84/242 done. Avg 36.4s/frame. Est ~1h35m left. Cooling 15s. 
+[10:16:40.57]  Cooldown complete. Resuming. 
+[10:16:55.16]  Rendering frame 93 ... 
+[10:17:21.63]  Frame 93 OK - 26.4s  |  avg 36.3s/frame  |  85/242 done 
+[10:17:21.63]  Batch 85 complete. 85/242 done. Avg 36.3s/frame. Est ~1h35m left. Cooling 15s. 
+[10:17:21.63]  Cooldown complete. Resuming. 
+[10:17:36.22]  Rendering frame 94 ... 
+[10:18:02.03]  Frame 94 OK - 25.8s  |  avg 36.2s/frame  |  86/242 done 
+[10:18:02.03]  Batch 86 complete. 86/242 done. Avg 36.2s/frame. Est ~1h34m left. Cooling 15s. 
+[10:18:02.03]  Cooldown complete. Resuming. 
+[10:18:17.13]  Rendering frame 95 ... 
+[10:18:41.89]  Frame 95 OK - 24.7s  |  avg 36.0s/frame  |  87/242 done 
+[10:18:41.89]  Batch 87 complete. 87/242 done. Avg 36.0s/frame. Est ~1h33m left. Cooling 15s. 
+[10:18:41.89]  Cooldown complete. Resuming. 
+[10:18:56.22]  Rendering frame 96 ... 
+[10:19:20.99]  Frame 96 OK - 24.7s  |  avg 35.9s/frame  |  88/242 done 
+[10:19:20.99]  Batch 88 complete. 88/242 done. Avg 35.9s/frame. Est ~1h32m left. Cooling 15s. 
+[10:19:21.00]  Cooldown complete. Resuming. 
+[10:19:36.15]  Rendering frame 97 ... 
+[10:19:59.83]  Frame 97 OK - 23.6s  |  avg 35.8s/frame  |  89/242 done 
+[10:19:59.83]  Batch 89 complete. 89/242 done. Avg 35.8s/frame. Est ~1h31m left. Cooling 15s. 
+[10:19:59.83]  Cooldown complete. Resuming. 
+[10:20:14.21]  Rendering frame 98 ... 
+[10:20:37.08]  Frame 98 OK - 22.8s  |  avg 35.6s/frame  |  90/242 done 
+[10:20:37.10]  Batch 90 complete. 90/242 done. Avg 35.6s/frame. Est ~1h30m left. Cooling 15s. 
+[10:20:37.10]  Cooldown complete. Resuming. 
+[10:20:52.15]  Rendering frame 99 ... 
+[10:21:13.90]  Frame 99 OK - 21.7s  |  avg 35.5s/frame  |  91/242 done 
+[10:21:13.90]  Batch 91 complete. 91/242 done. Avg 35.5s/frame. Est ~1h29m left. Cooling 15s. 
+[10:21:13.90]  Cooldown complete. Resuming. 
+[10:21:28.16]  Rendering frame 100 ... 
+[10:21:48.89]  Frame 100 OK - 20.7s  |  avg 35.3s/frame  |  92/242 done 
+[10:21:48.89]  Batch 92 complete. 92/242 done. Avg 35.3s/frame. Est ~1h28m left. Cooling 15s. 
+[10:21:48.89]  Cooldown complete. Resuming. 
+[10:22:03.14]  Rendering frame 101 ... 
+[10:22:22.80]  Frame 101 OK - 19.6s  |  avg 35.1s/frame  |  93/242 done 
+[10:22:22.80]  Batch 93 complete. 93/242 done. Avg 35.1s/frame. Est ~1h27m left. Cooling 15s. 
+[10:22:22.80]  Cooldown complete. Resuming. 
+[10:22:37.16]  Rendering frame 102 ... 
+[10:22:55.90]  Frame 102 OK - 18.7s  |  avg 35.0s/frame  |  94/242 done 
+[10:22:55.90]  Batch 94 complete. 94/242 done. Avg 35.0s/frame. Est ~1h26m left. Cooling 15s. 
+[10:22:55.90]  Cooldown complete. Resuming. 
+[10:23:10.23]  Rendering frame 103 ... 
+[10:23:27.97]  Frame 103 OK - 17.7s  |  avg 34.8s/frame  |  95/242 done 
+[10:23:27.97]  Batch 95 complete. 95/242 done. Avg 34.8s/frame. Est ~1h25m left. Cooling 15s. 
+[10:23:27.97]  Cooldown complete. Resuming. 
+[10:23:43.23]  Rendering frame 104 ... 
+[10:24:00.21]  Frame 104 OK - 16.9s  |  avg 34.6s/frame  |  96/242 done 
+[10:24:00.21]  Batch 96 complete. 96/242 done. Avg 34.6s/frame. Est ~1h24m left. Cooling 15s. 
+[10:24:00.21]  Cooldown complete. Resuming. 
+[10:24:15.20]  Rendering frame 105 ... 
+[10:24:31.31]  Frame 105 OK - 16.1s  |  avg 34.4s/frame  |  97/242 done 
+[10:24:31.31]  Batch 97 complete. 97/242 done. Avg 34.4s/frame. Est ~1h23m left. Cooling 15s. 
+[10:24:31.31]  Cooldown complete. Resuming. 
+[10:24:46.13]  Rendering frame 106 ... 
+[10:24:56.65]  Frame 106 OK - 10.5s  |  avg 34.2s/frame  |  98/242 done 
+[10:24:56.65]  Batch 98 complete. 98/242 done. Avg 34.2s/frame. Est ~1h22m left. Cooling 15s. 
+[10:24:56.65]  Cooldown complete. Resuming. 
+[10:25:11.11]  Rendering frame 107 ... 
+[10:25:19.68]  Frame 107 OK - 8.5s  |  avg 33.9s/frame  |  99/242 done 
+[10:25:19.68]  Batch 99 complete. 99/242 done. Avg 33.9s/frame. Est ~1h20m left. Cooling 15s. 
+[10:25:19.68]  Cooldown complete. Resuming. 
+[10:25:34.18]  Rendering frame 108 ... 
+[10:25:42.71]  Frame 108 OK - 8.5s  |  avg 33.7s/frame  |  100/242 done 
+[10:25:42.71]  Batch 100 complete. 100/242 done. Avg 33.7s/frame. Est ~1h19m left. Cooling 15s. 
+[10:25:42.71]  Cooldown complete. Resuming. 
+[10:25:57.15]  Rendering frame 109 ... 
+[10:26:05.62]  Frame 109 OK - 8.4s  |  avg 33.4s/frame  |  101/242 done 
+[10:26:05.62]  Batch 101 complete. 101/242 done. Avg 33.4s/frame. Est ~1h18m left. Cooling 15s. 
+[10:26:05.62]  Cooldown complete. Resuming. 
+[10:26:20.21]  Rendering frame 110 ... 
+[10:26:28.69]  Frame 110 OK - 8.4s  |  avg 33.2s/frame  |  102/242 done 
+[10:26:28.69]  Batch 102 complete. 102/242 done. Avg 33.2s/frame. Est ~1h17m left. Cooling 15s. 
+[10:26:28.70]  Cooldown complete. Resuming. 
+[10:26:43.15]  Rendering frame 111 ... 
+[10:26:51.83]  Frame 111 OK - 8.6s  |  avg 32.9s/frame  |  103/242 done 
+[10:26:51.83]  Batch 103 complete. 103/242 done. Avg 32.9s/frame. Est ~1h16m left. Cooling 15s. 
+[10:26:51.83]  Cooldown complete. Resuming. 
+[10:27:06.17]  Rendering frame 112 ... 
+[10:27:12.83]  Frame 112 OK - 6.6s  |  avg 32.7s/frame  |  104/242 done 
+[10:27:12.83]  Batch 104 complete. 104/242 done. Avg 32.7s/frame. Est ~1h15m left. Cooling 15s. 
+[10:27:12.83]  Cooldown complete. Resuming. 
+[10:27:27.17]  Rendering frame 113 ... 
+[10:27:33.84]  Frame 113 OK - 6.6s  |  avg 32.4s/frame  |  105/242 done 
+[10:27:33.84]  Batch 105 complete. 105/242 done. Avg 32.4s/frame. Est ~1h14m left. Cooling 15s. 
+[10:27:33.84]  Cooldown complete. Resuming. 
+[10:27:48.21]  Rendering frame 114 ... 
+[10:27:54.67]  Frame 114 OK - 6.4s  |  avg 32.2s/frame  |  106/242 done 
+[10:27:54.67]  Batch 106 complete. 106/242 done. Avg 32.2s/frame. Est ~1h13m left. Cooling 15s. 
+[10:27:54.67]  Cooldown complete. Resuming. 
+[10:28:09.12]  Rendering frame 115 ... 
+[10:28:15.60]  Frame 115 OK - 6.4s  |  avg 31.9s/frame  |  107/242 done 
+[10:28:15.60]  Batch 107 complete. 107/242 done. Avg 31.9s/frame. Est ~1h11m left. Cooling 15s. 
+[10:28:15.60]  Cooldown complete. Resuming. 
+[10:28:30.17]  Rendering frame 116 ... 
+[10:28:36.49]  Frame 116 OK - 6.3s  |  avg 31.7s/frame  |  108/242 done 
+[10:28:36.50]  Batch 108 complete. 108/242 done. Avg 31.7s/frame. Est ~1h10m left. Cooling 15s. 
+[10:28:36.50]  Cooldown complete. Resuming. 
+[10:28:51.18]  Rendering frame 117 ... 
+[10:28:57.43]  Frame 117 OK - 6.2s  |  avg 31.5s/frame  |  109/242 done 
+[10:28:57.43]  Batch 109 complete. 109/242 done. Avg 31.5s/frame. Est ~1h9m left. Cooling 15s. 
+[10:28:57.43]  Cooldown complete. Resuming. 
+[10:29:12.15]  Rendering frame 118 ... 
+[10:29:18.44]  Frame 118 OK - 6.2s  |  avg 31.2s/frame  |  110/242 done 
+[10:29:18.44]  Batch 110 complete. 110/242 done. Avg 31.2s/frame. Est ~1h8m left. Cooling 15s. 
+[10:29:18.44]  Cooldown complete. Resuming. 
+[10:29:33.12]  Rendering frame 119 ... 
+[10:29:39.40]  Frame 119 OK - 6.2s  |  avg 31.0s/frame  |  111/242 done 
+[10:29:39.40]  Batch 111 complete. 111/242 done. Avg 31.0s/frame. Est ~1h7m left. Cooling 15s. 
+[10:29:39.40]  Cooldown complete. Resuming. 
+[10:29:54.19]  Rendering frame 120 ... 
+[10:30:00.46]  Frame 120 OK - 6.2s  |  avg 30.8s/frame  |  112/242 done 
+[10:30:00.46]  Batch 112 complete. 112/242 done. Avg 30.8s/frame. Est ~1h6m left. Cooling 15s. 
+[10:30:00.47]  Cooldown complete. Resuming. 
+[10:30:15.19]  Rendering frame 121 ... 
+[10:30:21.46]  Frame 121 OK - 6.2s  |  avg 30.6s/frame  |  113/242 done 
+[10:30:21.46]  Batch 113 complete. 113/242 done. Avg 30.6s/frame. Est ~1h5m left. Cooling 15s. 
+[10:30:21.46]  Cooldown complete. Resuming. 
+[10:30:36.14]  Rendering frame 122 ... 
+[10:30:42.53]  Frame 122 OK - 6.3s  |  avg 30.4s/frame  |  114/242 done 
+[10:30:42.53]  Batch 114 complete. 114/242 done. Avg 30.4s/frame. Est ~1h4m left. Cooling 15s. 
+[10:30:42.53]  Cooldown complete. Resuming. 
+[10:30:57.23]  Rendering frame 123 ... 
+[10:31:03.49]  Frame 123 OK - 6.2s  |  avg 30.1s/frame  |  115/242 done 
+[10:31:03.49]  Batch 115 complete. 115/242 done. Avg 30.1s/frame. Est ~1h3m left. Cooling 15s. 
+[10:31:03.49]  Cooldown complete. Resuming. 
+[10:31:18.18]  Rendering frame 124 ... 
+[10:31:24.43]  Frame 124 OK - 6.2s  |  avg 29.9s/frame  |  116/242 done 
+[10:31:24.43]  Batch 116 complete. 116/242 done. Avg 29.9s/frame. Est ~1h2m left. Cooling 15s. 
+[10:31:24.43]  Cooldown complete. Resuming. 
+[10:31:39.22]  Rendering frame 125 ... 
+[10:31:45.43]  Frame 125 OK - 6.1s  |  avg 29.7s/frame  |  117/242 done 
+[10:31:45.43]  Batch 117 complete. 117/242 done. Avg 29.7s/frame. Est ~1h2m left. Cooling 15s. 
+[10:31:45.43]  Cooldown complete. Resuming. 
+[10:32:00.20]  Rendering frame 126 ... 
+[10:32:06.45]  Frame 126 OK - 6.2s  |  avg 29.5s/frame  |  118/242 done 
+[10:32:06.45]  Batch 118 complete. 118/242 done. Avg 29.5s/frame. Est ~1h1m left. Cooling 15s. 
+[10:32:06.45]  Cooldown complete. Resuming. 
+[10:32:21.22]  Rendering frame 127 ... 
+[10:32:27.45]  Frame 127 OK - 6.2s  |  avg 29.3s/frame  |  119/242 done 
+[10:32:27.45]  Batch 119 complete. 119/242 done. Avg 29.3s/frame. Est ~1h0m left. Cooling 15s. 
+[10:32:27.45]  Cooldown complete. Resuming. 
+[10:32:42.14]  Rendering frame 128 ... 
+[10:32:48.35]  Frame 128 OK - 6.2s  |  avg 29.1s/frame  |  120/242 done 
+[10:32:48.35]  Batch 120 complete. 120/242 done. Avg 29.1s/frame. Est ~0h59m left. Cooling 15s. 
+[10:32:48.35]  Cooldown complete. Resuming. 
+[10:33:03.18]  Rendering frame 129 ... 
+[10:33:09.40]  Frame 129 OK - 6.2s  |  avg 29.0s/frame  |  121/242 done 
+[10:33:09.40]  Batch 121 complete. 121/242 done. Avg 29.0s/frame. Est ~0h58m left. Cooling 15s. 
+[10:33:09.40]  Cooldown complete. Resuming. 
+[10:33:24.18]  Rendering frame 130 ... 
+[10:33:30.41]  Frame 130 OK - 6.2s  |  avg 28.8s/frame  |  122/242 done 
+[10:33:30.41]  Batch 122 complete. 122/242 done. Avg 28.8s/frame. Est ~0h57m left. Cooling 15s. 
+[10:33:30.41]  Cooldown complete. Resuming. 
+[10:33:45.22]  Rendering frame 131 ... 
+[10:33:51.46]  Frame 131 OK - 6.2s  |  avg 28.6s/frame  |  123/242 done 
+[10:33:51.46]  Batch 123 complete. 123/242 done. Avg 28.6s/frame. Est ~0h56m left. Cooling 15s. 
+[10:33:51.46]  Cooldown complete. Resuming. 
+[10:34:06.14]  Rendering frame 132 ... 
+[10:34:12.37]  Frame 132 OK - 6.2s  |  avg 28.4s/frame  |  124/242 done 
+[10:34:12.37]  Batch 124 complete. 124/242 done. Avg 28.4s/frame. Est ~0h55m left. Cooling 15s. 
+[10:34:12.37]  Cooldown complete. Resuming. 
+[10:34:27.16]  Rendering frame 133 ... 
+[10:34:33.44]  Frame 133 OK - 6.2s  |  avg 28.2s/frame  |  125/242 done 
+[10:34:33.44]  Batch 125 complete. 125/242 done. Avg 28.2s/frame. Est ~0h55m left. Cooling 15s. 
+[10:34:33.44]  Cooldown complete. Resuming. 
+[10:34:48.13]  Rendering frame 134 ... 
+[10:34:54.34]  Frame 134 OK - 6.2s  |  avg 28.1s/frame  |  126/242 done 
+[10:34:54.35]  Batch 126 complete. 126/242 done. Avg 28.1s/frame. Est ~0h54m left. Cooling 15s. 
+[10:34:54.35]  Cooldown complete. Resuming. 
+[10:35:09.23]  Rendering frame 135 ... 
+[10:35:15.45]  Frame 135 OK - 6.2s  |  avg 27.9s/frame  |  127/242 done 
+[10:35:15.45]  Batch 127 complete. 127/242 done. Avg 27.9s/frame. Est ~0h53m left. Cooling 15s. 
+[10:35:15.45]  Cooldown complete. Resuming. 
+[10:35:30.22]  Rendering frame 136 ... 
+[10:35:36.49]  Frame 136 OK - 6.2s  |  avg 27.7s/frame  |  128/242 done 
+[10:35:36.49]  Batch 128 complete. 128/242 done. Avg 27.7s/frame. Est ~0h52m left. Cooling 15s. 
+[10:35:36.49]  Cooldown complete. Resuming. 
+[10:35:51.19]  Rendering frame 137 ... 
+[10:35:57.39]  Frame 137 OK - 6.2s  |  avg 27.5s/frame  |  129/242 done 
+[10:35:57.40]  Batch 129 complete. 129/242 done. Avg 27.5s/frame. Est ~0h51m left. Cooling 15s. 
+[10:35:57.40]  Cooldown complete. Resuming. 
+[10:36:12.20]  Rendering frame 138 ... 
+[10:36:18.38]  Frame 138 OK - 6.2s  |  avg 27.4s/frame  |  130/242 done 
+[10:36:18.38]  Batch 130 complete. 130/242 done. Avg 27.4s/frame. Est ~0h51m left. Cooling 15s. 
+[10:36:18.38]  Cooldown complete. Resuming. 
+[10:36:33.15]  Rendering frame 139 ... 
+[10:36:39.45]  Frame 139 OK - 6.3s  |  avg 27.2s/frame  |  131/242 done 
+[10:36:39.45]  Batch 131 complete. 131/242 done. Avg 27.2s/frame. Est ~0h50m left. Cooling 15s. 
+[10:36:39.45]  Cooldown complete. Resuming. 
+[10:36:54.14]  Rendering frame 140 ... 
+[10:37:00.36]  Frame 140 OK - 6.2s  |  avg 27.1s/frame  |  132/242 done 
+[10:37:00.36]  Batch 132 complete. 132/242 done. Avg 27.1s/frame. Est ~0h49m left. Cooling 15s. 
+[10:37:00.36]  Cooldown complete. Resuming. 
+[10:37:15.20]  Rendering frame 141 ... 
+[10:37:21.39]  Frame 141 OK - 6.1s  |  avg 26.9s/frame  |  133/242 done 
+[10:37:21.39]  Batch 133 complete. 133/242 done. Avg 26.9s/frame. Est ~0h48m left. Cooling 15s. 
+[10:37:21.39]  Cooldown complete. Resuming. 
+[10:37:36.18]  Rendering frame 142 ... 
+[10:37:42.45]  Frame 142 OK - 6.2s  |  avg 26.7s/frame  |  134/242 done 
+[10:37:42.45]  Batch 134 complete. 134/242 done. Avg 26.7s/frame. Est ~0h48m left. Cooling 15s. 
+[10:37:42.45]  Cooldown complete. Resuming. 
+[10:37:57.16]  Rendering frame 143 ... 
+[10:38:03.36]  Frame 143 OK - 6.2s  |  avg 26.6s/frame  |  135/242 done 
+[10:38:03.37]  Batch 135 complete. 135/242 done. Avg 26.6s/frame. Est ~0h47m left. Cooling 15s. 
+[10:38:03.37]  Cooldown complete. Resuming. 
+[10:38:18.15]  Rendering frame 144 ... 
+[10:38:24.37]  Frame 144 OK - 6.2s  |  avg 26.4s/frame  |  136/242 done 
+[10:38:24.37]  Batch 136 complete. 136/242 done. Avg 26.4s/frame. Est ~0h46m left. Cooling 15s. 
+[10:38:24.37]  Cooldown complete. Resuming. 
+[10:38:39.17]  Rendering frame 145 ... 
+[10:38:45.42]  Frame 145 OK - 6.2s  |  avg 26.3s/frame  |  137/242 done 
+[10:38:45.42]  Batch 137 complete. 137/242 done. Avg 26.3s/frame. Est ~0h46m left. Cooling 15s. 
+[10:38:45.42]  Cooldown complete. Resuming. 
+[10:39:00.21]  Rendering frame 146 ... 
+[10:39:06.40]  Frame 146 OK - 6.1s  |  avg 26.1s/frame  |  138/242 done 
+[10:39:06.41]  Batch 138 complete. 138/242 done. Avg 26.1s/frame. Est ~0h45m left. Cooling 15s. 
+[10:39:06.41]  Cooldown complete. Resuming. 
+[10:39:21.20]  Rendering frame 147 ... 
+[10:39:27.41]  Frame 147 OK - 6.2s  |  avg 26.0s/frame  |  139/242 done 
+[10:39:27.42]  Batch 139 complete. 139/242 done. Avg 26.0s/frame. Est ~0h44m left. Cooling 15s. 
+[10:39:27.42]  Cooldown complete. Resuming. 
+[10:39:42.22]  Rendering frame 148 ... 
+[10:39:48.40]  Frame 148 OK - 6.1s  |  avg 25.9s/frame  |  140/242 done 
+[10:39:48.40]  Batch 140 complete. 140/242 done. Avg 25.9s/frame. Est ~0h44m left. Cooling 15s. 
+[10:39:48.40]  Cooldown complete. Resuming. 
+[10:40:03.21]  Rendering frame 149 ... 
+[10:40:09.52]  Frame 149 OK - 6.3s  |  avg 25.7s/frame  |  141/242 done 
+[10:40:09.52]  Batch 141 complete. 141/242 done. Avg 25.7s/frame. Est ~0h43m left. Cooling 15s. 
+[10:40:09.52]  Cooldown complete. Resuming. 
+[10:40:24.17]  Rendering frame 150 ... 
+[10:40:30.37]  Frame 150 OK - 6.1s  |  avg 25.6s/frame  |  142/242 done 
+[10:40:30.37]  Batch 142 complete. 142/242 done. Avg 25.6s/frame. Est ~0h42m left. Cooling 15s. 
+[10:40:30.37]  Cooldown complete. Resuming. 
+[10:40:45.17]  Rendering frame 151 ... 
+[10:40:51.34]  Frame 151 OK - 6.1s  |  avg 25.4s/frame  |  143/242 done 
+[10:40:51.35]  Batch 143 complete. 143/242 done. Avg 25.4s/frame. Est ~0h42m left. Cooling 15s. 
+[10:40:51.35]  Cooldown complete. Resuming. 
+[10:41:06.21]  Rendering frame 152 ... 
+[10:41:12.38]  Frame 152 OK - 6.1s  |  avg 25.3s/frame  |  144/242 done 
+[10:41:12.38]  Batch 144 complete. 144/242 done. Avg 25.3s/frame. Est ~0h41m left. Cooling 15s. 
+[10:41:12.38]  Cooldown complete. Resuming. 
+[10:41:27.20]  Rendering frame 153 ... 
+[10:41:33.40]  Frame 153 OK - 6.1s  |  avg 25.2s/frame  |  145/242 done 
+[10:41:33.40]  Batch 145 complete. 145/242 done. Avg 25.2s/frame. Est ~0h40m left. Cooling 15s. 
+[10:41:33.40]  Cooldown complete. Resuming. 
+[10:41:48.20]  Rendering frame 154 ... 
+[10:41:54.43]  Frame 154 OK - 6.2s  |  avg 25.1s/frame  |  146/242 done 
+[10:41:54.43]  Batch 146 complete. 146/242 done. Avg 25.1s/frame. Est ~0h40m left. Cooling 15s. 
+[10:41:54.43]  Cooldown complete. Resuming. 
+[10:42:09.16]  Rendering frame 155 ... 
+[10:42:15.32]  Frame 155 OK - 6.1s  |  avg 24.9s/frame  |  147/242 done 
+[10:42:15.32]  Batch 147 complete. 147/242 done. Avg 24.9s/frame. Est ~0h39m left. Cooling 15s. 
+[10:42:15.32]  Cooldown complete. Resuming. 
+[10:42:30.22]  Rendering frame 156 ... 
+[10:42:36.38]  Frame 156 OK - 6.1s  |  avg 24.8s/frame  |  148/242 done 
+[10:42:36.38]  Batch 148 complete. 148/242 done. Avg 24.8s/frame. Est ~0h38m left. Cooling 15s. 
+[10:42:36.38]  Cooldown complete. Resuming. 
+[10:42:51.19]  Rendering frame 157 ... 
+[10:42:57.36]  Frame 157 OK - 6.1s  |  avg 24.7s/frame  |  149/242 done 
+[10:42:57.36]  Batch 149 complete. 149/242 done. Avg 24.7s/frame. Est ~0h38m left. Cooling 15s. 
+[10:42:57.36]  Cooldown complete. Resuming. 
+[10:43:12.18]  Rendering frame 158 ... 
+[10:43:18.44]  Frame 158 OK - 6.2s  |  avg 24.5s/frame  |  150/242 done 
+[10:43:18.45]  Batch 150 complete. 150/242 done. Avg 24.5s/frame. Est ~0h37m left. Cooling 15s. 
+[10:43:18.45]  Cooldown complete. Resuming. 
+[10:43:33.13]  Rendering frame 159 ... 
+[10:43:39.27]  Frame 159 OK - 6.1s  |  avg 24.4s/frame  |  151/242 done 
+[10:43:39.27]  Batch 151 complete. 151/242 done. Avg 24.4s/frame. Est ~0h37m left. Cooling 15s. 
+[10:43:39.27]  Cooldown complete. Resuming. 
+[10:43:54.22]  Rendering frame 160 ... 
+[10:44:00.32]  Frame 160 OK - 6.1s  |  avg 24.3s/frame  |  152/242 done 
+[10:44:00.32]  Batch 152 complete. 152/242 done. Avg 24.3s/frame. Est ~0h36m left. Cooling 15s. 
+[10:44:00.32]  Cooldown complete. Resuming. 
+[10:44:15.23]  Rendering frame 161 ... 
+[10:44:21.39]  Frame 161 OK - 6.1s  |  avg 24.2s/frame  |  153/242 done 
+[10:44:21.40]  Batch 153 complete. 153/242 done. Avg 24.2s/frame. Est ~0h35m left. Cooling 15s. 
+[10:44:21.40]  Cooldown complete. Resuming. 
+[10:44:36.20]  Rendering frame 162 ... 
+[10:44:42.39]  Frame 162 OK - 6.1s  |  avg 24.1s/frame  |  154/242 done 
+[10:44:42.39]  Batch 154 complete. 154/242 done. Avg 24.1s/frame. Est ~0h35m left. Cooling 15s. 
+[10:44:42.39]  Cooldown complete. Resuming. 
+[10:44:57.19]  Rendering frame 163 ... 
+[10:45:03.31]  Frame 163 OK - 6.1s  |  avg 24.0s/frame  |  155/242 done 
+[10:45:03.31]  Batch 155 complete. 155/242 done. Avg 24.0s/frame. Est ~0h34m left. Cooling 15s. 
+[10:45:03.31]  Cooldown complete. Resuming. 
+[10:45:18.14]  Rendering frame 164 ... 
+[10:45:24.22]  Frame 164 OK - 6.0s  |  avg 23.8s/frame  |  156/242 done 
+[10:45:24.22]  Batch 156 complete. 156/242 done. Avg 23.8s/frame. Est ~0h34m left. Cooling 15s. 
+[10:45:24.22]  Cooldown complete. Resuming. 
+[10:45:39.16]  Rendering frame 165 ... 
+[10:45:45.45]  Frame 165 OK - 6.2s  |  avg 23.7s/frame  |  157/242 done 
+[10:45:45.46]  Batch 157 complete. 157/242 done. Avg 23.7s/frame. Est ~0h33m left. Cooling 15s. 
+[10:45:45.46]  Cooldown complete. Resuming. 
+[10:46:00.12]  Rendering frame 166 ... 
+[10:46:06.42]  Frame 166 OK - 6.3s  |  avg 23.6s/frame  |  158/242 done 
+[10:46:06.42]  Batch 158 complete. 158/242 done. Avg 23.6s/frame. Est ~0h33m left. Cooling 15s. 
+[10:46:06.42]  Cooldown complete. Resuming. 
+[10:46:21.22]  Rendering frame 167 ... 
+[10:46:27.49]  Frame 167 OK - 6.2s  |  avg 23.5s/frame  |  159/242 done 
+[10:46:27.49]  Batch 159 complete. 159/242 done. Avg 23.5s/frame. Est ~0h32m left. Cooling 15s. 
+[10:46:27.49]  Cooldown complete. Resuming. 
+[10:46:42.22]  Rendering frame 168 ... 
+[10:46:48.52]  Frame 168 OK - 6.2s  |  avg 23.4s/frame  |  160/242 done 
+[10:46:48.52]  Batch 160 complete. 160/242 done. Avg 23.4s/frame. Est ~0h32m left. Cooling 15s. 
+[10:46:48.52]  Cooldown complete. Resuming. 
+[10:47:03.17]  Rendering frame 169 ... 
+[10:47:09.49]  Frame 169 OK - 6.3s  |  avg 23.3s/frame  |  161/242 done 
+[10:47:09.49]  Batch 161 complete. 161/242 done. Avg 23.3s/frame. Est ~0h31m left. Cooling 15s. 
+[10:47:09.49]  Cooldown complete. Resuming. 
+[10:47:24.19]  Rendering frame 170 ... 
+[10:47:30.46]  Frame 170 OK - 6.2s  |  avg 23.2s/frame  |  162/242 done 
+[10:47:30.46]  Batch 162 complete. 162/242 done. Avg 23.2s/frame. Est ~0h30m left. Cooling 15s. 
+[10:47:30.46]  Cooldown complete. Resuming. 
+[10:47:45.14]  Rendering frame 171 ... 
+[10:47:51.36]  Frame 171 OK - 6.2s  |  avg 23.1s/frame  |  163/242 done 
+[10:47:51.36]  Batch 163 complete. 163/242 done. Avg 23.1s/frame. Est ~0h30m left. Cooling 15s. 
+[10:47:51.36]  Cooldown complete. Resuming. 
+[10:48:06.19]  Rendering frame 172 ... 
+[10:48:12.44]  Frame 172 OK - 6.2s  |  avg 23.0s/frame  |  164/242 done 
+[10:48:12.44]  Batch 164 complete. 164/242 done. Avg 23.0s/frame. Est ~0h29m left. Cooling 15s. 
+[10:48:12.44]  Cooldown complete. Resuming. 
+[10:48:27.14]  Rendering frame 173 ... 
+[10:48:33.35]  Frame 173 OK - 6.2s  |  avg 22.9s/frame  |  165/242 done 
+[10:48:33.35]  Batch 165 complete. 165/242 done. Avg 22.9s/frame. Est ~0h29m left. Cooling 15s. 
+[10:48:33.35]  Cooldown complete. Resuming. 
+[10:48:48.17]  Rendering frame 174 ... 
+[10:48:54.42]  Frame 174 OK - 6.2s  |  avg 22.8s/frame  |  166/242 done 
+[10:48:54.42]  Batch 166 complete. 166/242 done. Avg 22.8s/frame. Est ~0h28m left. Cooling 15s. 
+[10:48:54.42]  Cooldown complete. Resuming. 
+[10:49:09.21]  Rendering frame 175 ... 
+[10:49:15.35]  Frame 175 OK - 6.1s  |  avg 22.7s/frame  |  167/242 done 
+[10:49:15.35]  Batch 167 complete. 167/242 done. Avg 22.7s/frame. Est ~0h28m left. Cooling 15s. 
+[10:49:15.35]  Cooldown complete. Resuming. 
+[10:49:30.13]  Rendering frame 176 ... 
+[10:49:36.32]  Frame 176 OK - 6.1s  |  avg 22.6s/frame  |  168/242 done 
+[10:49:36.32]  Batch 168 complete. 168/242 done. Avg 22.6s/frame. Est ~0h27m left. Cooling 15s. 
+[10:49:36.32]  Cooldown complete. Resuming. 
+[10:49:51.11]  Rendering frame 177 ... 
+[10:49:57.23]  Frame 177 OK - 6.1s  |  avg 22.5s/frame  |  169/242 done 
+[10:49:57.23]  Batch 169 complete. 169/242 done. Avg 22.5s/frame. Est ~0h27m left. Cooling 15s. 
+[10:49:57.23]  Cooldown complete. Resuming. 
+[10:50:12.13]  Rendering frame 178 ... 
+[10:50:18.33]  Frame 178 OK - 6.2s  |  avg 22.4s/frame  |  170/242 done 
+[10:50:18.33]  Batch 170 complete. 170/242 done. Avg 22.4s/frame. Est ~0h26m left. Cooling 15s. 
+[10:50:18.33]  Cooldown complete. Resuming. 
+[10:50:33.25]  Rendering frame 179 ... 
+[10:50:39.41]  Frame 179 OK - 6.1s  |  avg 22.3s/frame  |  171/242 done 
+[10:50:39.42]  Batch 171 complete. 171/242 done. Avg 22.3s/frame. Est ~0h26m left. Cooling 15s. 
+[10:50:39.42]  Cooldown complete. Resuming. 
+[10:50:54.18]  Rendering frame 180 ... 
+[10:51:00.32]  Frame 180 OK - 6.1s  |  avg 22.2s/frame  |  172/242 done 
+[10:51:00.32]  Batch 172 complete. 172/242 done. Avg 22.2s/frame. Est ~0h25m left. Cooling 15s. 
+[10:51:00.32]  Cooldown complete. Resuming. 
+[10:51:15.14]  Rendering frame 181 ... 
+[10:51:21.30]  Frame 181 OK - 6.1s  |  avg 22.1s/frame  |  173/242 done 
+[10:51:21.30]  Batch 173 complete. 173/242 done. Avg 22.1s/frame. Est ~0h25m left. Cooling 15s. 
+[10:51:21.30]  Cooldown complete. Resuming. 
+[10:51:36.18]  Rendering frame 182 ... 
+[10:51:42.33]  Frame 182 OK - 6.1s  |  avg 22.0s/frame  |  174/242 done 
+[10:51:42.33]  Batch 174 complete. 174/242 done. Avg 22.0s/frame. Est ~0h24m left. Cooling 15s. 
+[10:51:42.33]  Cooldown complete. Resuming. 
+[10:51:57.14]  Rendering frame 183 ... 
+[10:52:03.28]  Frame 183 OK - 6.1s  |  avg 21.9s/frame  |  175/242 done 
+[10:52:03.29]  Batch 175 complete. 175/242 done. Avg 21.9s/frame. Est ~0h24m left. Cooling 15s. 
+[10:52:03.29]  Cooldown complete. Resuming. 
+[10:52:18.13]  Rendering frame 184 ... 
+[10:52:24.30]  Frame 184 OK - 6.1s  |  avg 21.8s/frame  |  176/242 done 
+[10:52:24.31]  Batch 176 complete. 176/242 done. Avg 21.8s/frame. Est ~0h24m left. Cooling 15s. 
+[10:52:24.31]  Cooldown complete. Resuming. 
+[10:52:39.20]  Rendering frame 185 ... 
+[10:52:45.45]  Frame 185 OK - 6.2s  |  avg 21.7s/frame  |  177/242 done 
+[10:52:45.45]  Batch 177 complete. 177/242 done. Avg 21.7s/frame. Est ~0h23m left. Cooling 15s. 
+[10:52:45.45]  Cooldown complete. Resuming. 
+[10:53:00.15]  Rendering frame 186 ... 
+[10:53:06.32]  Frame 186 OK - 6.1s  |  avg 21.7s/frame  |  178/242 done 
+[10:53:06.32]  Batch 178 complete. 178/242 done. Avg 21.7s/frame. Est ~0h23m left. Cooling 15s. 
+[10:53:06.32]  Cooldown complete. Resuming. 
+[10:53:21.23]  Rendering frame 187 ... 
+[10:53:27.38]  Frame 187 OK - 6.1s  |  avg 21.6s/frame  |  179/242 done 
+[10:53:27.38]  Batch 179 complete. 179/242 done. Avg 21.6s/frame. Est ~0h22m left. Cooling 15s. 
+[10:53:27.38]  Cooldown complete. Resuming. 
+[10:53:42.14]  Rendering frame 188 ... 
+[10:53:48.26]  Frame 188 OK - 6.1s  |  avg 21.5s/frame  |  180/242 done 
+[10:53:48.26]  Batch 180 complete. 180/242 done. Avg 21.5s/frame. Est ~0h22m left. Cooling 15s. 
+[10:53:48.26]  Cooldown complete. Resuming. 
+[10:54:03.19]  Rendering frame 189 ... 
+[10:54:09.37]  Frame 189 OK - 6.1s  |  avg 21.4s/frame  |  181/242 done 
+[10:54:09.37]  Batch 181 complete. 181/242 done. Avg 21.4s/frame. Est ~0h21m left. Cooling 15s. 
+[10:54:09.37]  Cooldown complete. Resuming. 
+[10:54:24.19]  Rendering frame 190 ... 
+[10:54:30.33]  Frame 190 OK - 6.1s  |  avg 21.3s/frame  |  182/242 done 
+[10:54:30.33]  Batch 182 complete. 182/242 done. Avg 21.3s/frame. Est ~0h21m left. Cooling 15s. 
+[10:54:30.33]  Cooldown complete. Resuming. 
+[10:54:45.13]  Rendering frame 191 ... 
+[10:54:51.27]  Frame 191 OK - 6.1s  |  avg 21.2s/frame  |  183/242 done 
+[10:54:51.27]  Batch 183 complete. 183/242 done. Avg 21.2s/frame. Est ~0h20m left. Cooling 15s. 
+[10:54:51.27]  Cooldown complete. Resuming. 
+[10:55:06.21]  Rendering frame 192 ... 
+[10:55:12.29]  Frame 192 OK - 6.0s  |  avg 21.1s/frame  |  184/242 done 
+[10:55:12.29]  Batch 184 complete. 184/242 done. Avg 21.1s/frame. Est ~0h20m left. Cooling 15s. 
+[10:55:12.29]  Cooldown complete. Resuming. 
+[10:55:27.21]  Rendering frame 193 ... 
+[10:55:33.30]  Frame 193 OK - 6.0s  |  avg 21.1s/frame  |  185/242 done 
+[10:55:33.30]  Batch 185 complete. 185/242 done. Avg 21.1s/frame. Est ~0h20m left. Cooling 15s. 
+[10:55:33.30]  Cooldown complete. Resuming. 
+[10:55:48.23]  Rendering frame 194 ... 
+[10:55:54.28]  Frame 194 OK - 6.0s  |  avg 21.0s/frame  |  186/242 done 
+[10:55:54.28]  Batch 186 complete. 186/242 done. Avg 21.0s/frame. Est ~0h19m left. Cooling 15s. 
+[10:55:54.28]  Cooldown complete. Resuming. 
+[10:56:09.18]  Rendering frame 195 ... 
+[10:56:15.21]  Frame 195 OK - 6.0s  |  avg 20.9s/frame  |  187/242 done 
+[10:56:15.21]  Batch 187 complete. 187/242 done. Avg 20.9s/frame. Est ~0h19m left. Cooling 15s. 
+[10:56:15.21]  Cooldown complete. Resuming. 
+[10:56:30.23]  Rendering frame 196 ... 
+[10:56:36.23]  Frame 196 OK - 6.0s  |  avg 20.8s/frame  |  188/242 done 
+[10:56:36.23]  Batch 188 complete. 188/242 done. Avg 20.8s/frame. Est ~0h18m left. Cooling 15s. 
+[10:56:36.23]  Cooldown complete. Resuming. 
+[10:56:51.13]  Rendering frame 197 ... 
+[10:56:57.10]  Frame 197 OK - 5.9s  |  avg 20.7s/frame  |  189/242 done 
+[10:56:57.10]  Batch 189 complete. 189/242 done. Avg 20.7s/frame. Est ~0h18m left. Cooling 15s. 
+[10:56:57.10]  Cooldown complete. Resuming. 
+[10:57:12.21]  Rendering frame 198 ... 
+[10:57:18.16]  Frame 198 OK - 5.9s  |  avg 20.7s/frame  |  190/242 done 
+[10:57:18.16]  Batch 190 complete. 190/242 done. Avg 20.7s/frame. Est ~0h17m left. Cooling 15s. 
+[10:57:18.16]  Cooldown complete. Resuming. 
+[10:57:33.18]  Rendering frame 199 ... 
+[10:57:39.10]  Frame 199 OK - 5.9s  |  avg 20.6s/frame  |  191/242 done 
+[10:57:39.10]  Batch 191 complete. 191/242 done. Avg 20.6s/frame. Est ~0h17m left. Cooling 15s. 
+[10:57:39.10]  Cooldown complete. Resuming. 
+[10:57:54.15]  Rendering frame 200 ... 
+[10:58:00.03]  Frame 200 OK - 5.8s  |  avg 20.5s/frame  |  192/242 done 
+[10:58:00.04]  Batch 192 complete. 192/242 done. Avg 20.5s/frame. Est ~0h17m left. Cooling 15s. 
+[10:58:00.04]  Cooldown complete. Resuming. 
+[10:58:15.18]  Rendering frame 201 ... 
+[10:58:21.04]  Frame 201 OK - 5.8s  |  avg 20.4s/frame  |  193/242 done 
+[10:58:21.04]  Batch 193 complete. 193/242 done. Avg 20.4s/frame. Est ~0h16m left. Cooling 15s. 
+[10:58:21.04]  Cooldown complete. Resuming. 
+[10:58:36.16]  Rendering frame 202 ... 
+[10:58:42.01]  Frame 202 OK - 5.8s  |  avg 20.4s/frame  |  194/242 done 
+[10:58:42.01]  Batch 194 complete. 194/242 done. Avg 20.4s/frame. Est ~0h16m left. Cooling 15s. 
+[10:58:42.01]  Cooldown complete. Resuming. 
+[10:58:57.17]  Rendering frame 203 ... 
+[10:59:03.03]  Frame 203 OK - 5.8s  |  avg 20.3s/frame  |  195/242 done 
+[10:59:03.04]  Batch 195 complete. 195/242 done. Avg 20.3s/frame. Est ~0h15m left. Cooling 15s. 
+[10:59:03.04]  Cooldown complete. Resuming. 
+[10:59:18.16]  Rendering frame 204 ... 
+[10:59:23.99]  Frame 204 OK - 5.8s  |  avg 20.2s/frame  |  196/242 done 
+[10:59:23.99]  Batch 196 complete. 196/242 done. Avg 20.2s/frame. Est ~0h15m left. Cooling 15s. 
+[10:59:23.99]  Cooldown complete. Resuming. 
+[10:59:39.14]  Rendering frame 205 ... 
+[10:59:44.96]  Frame 205 OK - 5.8s  |  avg 20.1s/frame  |  197/242 done 
+[10:59:44.96]  Batch 197 complete. 197/242 done. Avg 20.1s/frame. Est ~0h15m left. Cooling 15s. 
+[10:59:44.96]  Cooldown complete. Resuming. 
+[10:59:59.19]  Rendering frame 206 ... 
+[11:00:04.96]  Frame 206 OK - 5.7s  |  avg 20.1s/frame  |  198/242 done 
+[11:00:04.96]  Batch 198 complete. 198/242 done. Avg 20.1s/frame. Est ~0h14m left. Cooling 15s. 
+[11:00:04.96]  Cooldown complete. Resuming. 
+[11:00:19.13]  Rendering frame 207 ... 
+[11:00:24.89]  Frame 207 OK - 5.7s  |  avg 20.0s/frame  |  199/242 done 
+[11:00:24.89]  Batch 199 complete. 199/242 done. Avg 20.0s/frame. Est ~0h14m left. Cooling 15s. 
+[11:00:24.89]  Cooldown complete. Resuming. 
+[11:00:39.14]  Rendering frame 208 ... 
+[11:00:44.98]  Frame 208 OK - 5.8s  |  avg 19.9s/frame  |  200/242 done 
+[11:00:44.98]  Batch 200 complete. 200/242 done. Avg 19.9s/frame. Est ~0h13m left. Cooling 15s. 
+[11:00:44.98]  Cooldown complete. Resuming. 
+[11:01:00.22]  Rendering frame 209 ... 
+[11:01:05.98]  Frame 209 OK - 5.7s  |  avg 19.9s/frame  |  201/242 done 
+[11:01:05.98]  Batch 201 complete. 201/242 done. Avg 19.9s/frame. Est ~0h13m left. Cooling 15s. 
+[11:01:05.98]  Cooldown complete. Resuming. 
+[11:01:20.22]  Rendering frame 210 ... 
+[11:01:25.97]  Frame 210 OK - 5.7s  |  avg 19.8s/frame  |  202/242 done 
+[11:01:25.97]  Batch 202 complete. 202/242 done. Avg 19.8s/frame. Est ~0h13m left. Cooling 15s. 
+[11:01:25.97]  Cooldown complete. Resuming. 
+[11:01:41.15]  Rendering frame 211 ... 
+[11:01:46.94]  Frame 211 OK - 5.8s  |  avg 19.7s/frame  |  203/242 done 
+[11:01:46.94]  Batch 203 complete. 203/242 done. Avg 19.7s/frame. Est ~0h12m left. Cooling 15s. 
+[11:01:46.94]  Cooldown complete. Resuming. 
+[11:02:01.16]  Rendering frame 212 ... 
+[11:02:06.87]  Frame 212 OK - 5.7s  |  avg 19.6s/frame  |  204/242 done 
+[11:02:06.87]  Batch 204 complete. 204/242 done. Avg 19.6s/frame. Est ~0h12m left. Cooling 15s. 
+[11:02:06.87]  Cooldown complete. Resuming. 
+[11:02:21.12]  Rendering frame 213 ... 
+[11:02:26.90]  Frame 213 OK - 5.7s  |  avg 19.6s/frame  |  205/242 done 
+[11:02:26.90]  Batch 205 complete. 205/242 done. Avg 19.6s/frame. Est ~0h12m left. Cooling 15s. 
+[11:02:26.90]  Cooldown complete. Resuming. 
+[11:02:41.21]  Rendering frame 214 ... 
+[11:02:46.96]  Frame 214 OK - 5.7s  |  avg 19.5s/frame  |  206/242 done 
+[11:02:46.96]  Batch 206 complete. 206/242 done. Avg 19.5s/frame. Est ~0h11m left. Cooling 15s. 
+[11:02:46.96]  Cooldown complete. Resuming. 
+[11:03:01.16]  Rendering frame 215 ... 
+[11:03:06.91]  Frame 215 OK - 5.7s  |  avg 19.4s/frame  |  207/242 done 
+[11:03:06.91]  Batch 207 complete. 207/242 done. Avg 19.4s/frame. Est ~0h11m left. Cooling 15s. 
+[11:03:06.91]  Cooldown complete. Resuming. 
+[11:03:21.15]  Rendering frame 216 ... 
+[11:03:26.90]  Frame 216 OK - 5.7s  |  avg 19.4s/frame  |  208/242 done 
+[11:03:26.90]  Batch 208 complete. 208/242 done. Avg 19.4s/frame. Est ~0h11m left. Cooling 15s. 
+[11:03:26.90]  Cooldown complete. Resuming. 
+[11:03:41.16]  Rendering frame 217 ... 
+[11:03:46.87]  Frame 217 OK - 5.6s  |  avg 19.3s/frame  |  209/242 done 
+[11:03:46.87]  Batch 209 complete. 209/242 done. Avg 19.3s/frame. Est ~0h10m left. Cooling 15s. 
+[11:03:46.87]  Cooldown complete. Resuming. 
+[11:04:01.18]  Rendering frame 218 ... 
+[11:04:06.91]  Frame 218 OK - 5.7s  |  avg 19.2s/frame  |  210/242 done 
+[11:04:06.91]  Batch 210 complete. 210/242 done. Avg 19.2s/frame. Est ~0h10m left. Cooling 15s. 
+[11:04:06.91]  Cooldown complete. Resuming. 
+[11:04:21.14]  Rendering frame 219 ... 
+[11:04:26.86]  Frame 219 OK - 5.7s  |  avg 19.2s/frame  |  211/242 done 
+[11:04:26.86]  Batch 211 complete. 211/242 done. Avg 19.2s/frame. Est ~0h9m left. Cooling 15s. 
+[11:04:26.86]  Cooldown complete. Resuming. 
+[11:04:41.20]  Rendering frame 220 ... 
+[11:04:46.96]  Frame 220 OK - 5.7s  |  avg 19.1s/frame  |  212/242 done 
+[11:04:46.96]  Batch 212 complete. 212/242 done. Avg 19.1s/frame. Est ~0h9m left. Cooling 15s. 
+[11:04:46.96]  Cooldown complete. Resuming. 
+[11:05:01.20]  Rendering frame 221 ... 
+[11:05:06.99]  Frame 221 OK - 5.7s  |  avg 19.1s/frame  |  213/242 done 
+[11:05:06.99]  Batch 213 complete. 213/242 done. Avg 19.1s/frame. Est ~0h9m left. Cooling 15s. 
+[11:05:06.99]  Cooldown complete. Resuming. 
+[11:05:22.23]  Rendering frame 222 ... 
+[11:05:27.93]  Frame 222 OK - 5.7s  |  avg 19.0s/frame  |  214/242 done 
+[11:05:27.93]  Batch 214 complete. 214/242 done. Avg 19.0s/frame. Est ~0h8m left. Cooling 15s. 
+[11:05:27.93]  Cooldown complete. Resuming. 
+[11:05:42.16]  Rendering frame 223 ... 
+[11:05:47.85]  Frame 223 OK - 5.6s  |  avg 18.9s/frame  |  215/242 done 
+[11:05:47.85]  Batch 215 complete. 215/242 done. Avg 18.9s/frame. Est ~0h8m left. Cooling 15s. 
+[11:05:47.85]  Cooldown complete. Resuming. 
+[11:06:02.21]  Rendering frame 224 ... 
+[11:06:07.89]  Frame 224 OK - 5.6s  |  avg 18.9s/frame  |  216/242 done 
+[11:06:07.89]  Batch 216 complete. 216/242 done. Avg 18.9s/frame. Est ~0h8m left. Cooling 15s. 
+[11:06:07.89]  Cooldown complete. Resuming. 
+[11:06:22.14]  Rendering frame 225 ... 
+[11:06:27.86]  Frame 225 OK - 5.7s  |  avg 18.8s/frame  |  217/242 done 
+[11:06:27.86]  Batch 217 complete. 217/242 done. Avg 18.8s/frame. Est ~0h7m left. Cooling 15s. 
+[11:06:27.86]  Cooldown complete. Resuming. 
+[11:06:42.18]  Rendering frame 226 ... 
+[11:06:47.97]  Frame 226 OK - 5.7s  |  avg 18.7s/frame  |  218/242 done 
+[11:06:47.99]  Batch 218 complete. 218/242 done. Avg 18.7s/frame. Est ~0h7m left. Cooling 15s. 
+[11:06:47.99]  Cooldown complete. Resuming. 
+[11:07:02.21]  Rendering frame 227 ... 
+[11:07:07.94]  Frame 227 OK - 5.7s  |  avg 18.7s/frame  |  219/242 done 
+[11:07:07.94]  Batch 219 complete. 219/242 done. Avg 18.7s/frame. Est ~0h7m left. Cooling 15s. 
+[11:07:07.94]  Cooldown complete. Resuming. 
+[11:07:22.13]  Rendering frame 228 ... 
+[11:07:27.86]  Frame 228 OK - 5.7s  |  avg 18.6s/frame  |  220/242 done 
+[11:07:27.86]  Batch 220 complete. 220/242 done. Avg 18.6s/frame. Est ~0h6m left. Cooling 15s. 
+[11:07:27.86]  Cooldown complete. Resuming. 
+[11:07:42.22]  Rendering frame 229 ... 
+[11:07:47.93]  Frame 229 OK - 5.7s  |  avg 18.6s/frame  |  221/242 done 
+[11:07:47.93]  Batch 221 complete. 221/242 done. Avg 18.6s/frame. Est ~0h6m left. Cooling 15s. 
+[11:07:47.93]  Cooldown complete. Resuming. 
+[11:08:02.13]  Rendering frame 230 ... 
+[11:08:07.83]  Frame 230 OK - 5.6s  |  avg 18.5s/frame  |  222/242 done 
+[11:08:07.83]  Batch 222 complete. 222/242 done. Avg 18.5s/frame. Est ~0h6m left. Cooling 15s. 
+[11:08:07.83]  Cooldown complete. Resuming. 
+[11:08:22.12]  Rendering frame 231 ... 
+[11:08:27.89]  Frame 231 OK - 5.7s  |  avg 18.5s/frame  |  223/242 done 
+[11:08:27.89]  Batch 223 complete. 223/242 done. Avg 18.5s/frame. Est ~0h5m left. Cooling 15s. 
+[11:08:27.89]  Cooldown complete. Resuming. 
+[11:08:42.14]  Rendering frame 232 ... 
+[11:08:47.85]  Frame 232 OK - 5.7s  |  avg 18.4s/frame  |  224/242 done 
+[11:08:47.85]  Batch 224 complete. 224/242 done. Avg 18.4s/frame. Est ~0h5m left. Cooling 15s. 
+[11:08:47.85]  Cooldown complete. Resuming. 
+[11:09:02.20]  Rendering frame 233 ... 
+[11:09:07.94]  Frame 233 OK - 5.7s  |  avg 18.3s/frame  |  225/242 done 
+[11:09:07.95]  Batch 225 complete. 225/242 done. Avg 18.3s/frame. Est ~0h5m left. Cooling 15s. 
+[11:09:07.95]  Cooldown complete. Resuming. 
+[11:09:22.16]  Rendering frame 234 ... 
+[11:09:27.88]  Frame 234 OK - 5.7s  |  avg 18.3s/frame  |  226/242 done 
+[11:09:27.88]  Batch 226 complete. 226/242 done. Avg 18.3s/frame. Est ~0h4m left. Cooling 15s. 
+[11:09:27.88]  Cooldown complete. Resuming. 
+[11:09:42.20]  Rendering frame 235 ... 
+[11:09:47.90]  Frame 235 OK - 5.6s  |  avg 18.2s/frame  |  227/242 done 
+[11:09:47.92]  Batch 227 complete. 227/242 done. Avg 18.2s/frame. Est ~0h4m left. Cooling 15s. 
+[11:09:47.92]  Cooldown complete. Resuming. 
+[11:10:02.15]  Rendering frame 236 ... 
+[11:10:07.86]  Frame 236 OK - 5.7s  |  avg 18.2s/frame  |  228/242 done 
+[11:10:07.86]  Batch 228 complete. 228/242 done. Avg 18.2s/frame. Est ~0h4m left. Cooling 15s. 
+[11:10:07.86]  Cooldown complete. Resuming. 
+[11:10:22.17]  Rendering frame 237 ... 
+[11:10:27.87]  Frame 237 OK - 5.6s  |  avg 18.1s/frame  |  229/242 done 
+[11:10:27.87]  Batch 229 complete. 229/242 done. Avg 18.1s/frame. Est ~0h3m left. Cooling 15s. 
+[11:10:27.87]  Cooldown complete. Resuming. 
+[11:10:42.21]  Rendering frame 238 ... 
+[11:10:47.96]  Frame 238 OK - 5.7s  |  avg 18.1s/frame  |  230/242 done 
+[11:10:47.96]  Batch 230 complete. 230/242 done. Avg 18.1s/frame. Est ~0h3m left. Cooling 15s. 
+[11:10:47.96]  Cooldown complete. Resuming. 
+[11:11:02.18]  Rendering frame 239 ... 
+[11:11:07.89]  Frame 239 OK - 5.7s  |  avg 18.0s/frame  |  231/242 done 
+[11:11:07.89]  Batch 231 complete. 231/242 done. Avg 18.0s/frame. Est ~0h3m left. Cooling 15s. 
+[11:11:07.89]  Cooldown complete. Resuming. 
+[11:11:22.18]  Rendering frame 240 ... 
+[11:11:27.93]  Frame 240 OK - 5.7s  |  avg 18.0s/frame  |  232/242 done 
+[11:11:27.93]  Batch 232 complete. 232/242 done. Avg 18.0s/frame. Est ~0h3m left. Cooling 15s. 
+[11:11:27.93]  Cooldown complete. Resuming. 
+[11:11:42.17]  Rendering frame 241 ... 
+[11:11:47.91]  Frame 241 OK - 5.7s  |  avg 17.9s/frame  |  233/242 done 
+[11:11:47.91]  Batch 233 complete. 233/242 done. Avg 17.9s/frame. Est ~0h2m left. Cooling 15s. 
+[11:11:47.91]  Cooldown complete. Resuming. 
+[11:12:02.16]  Rendering frame 242 ... 
+[11:12:07.85]  Frame 242 OK - 5.7s  |  avg 17.9s/frame  |  234/242 done 
+[11:12:07.85]  Batch 234 complete. 234/242 done. Avg 17.9s/frame. Est ~0h2m left. Cooling 15s. 
+[11:12:07.85]  Cooldown complete. Resuming. 
+[11:12:22.22]  Rendering frame 243 ... 
+[11:12:27.98]  Frame 243 OK - 5.7s  |  avg 17.8s/frame  |  235/242 done 
+[11:12:27.98]  Batch 235 complete. 235/242 done. Avg 17.8s/frame. Est ~0h2m left. Cooling 15s. 
+[11:12:27.98]  Cooldown complete. Resuming. 
+[11:12:42.18]  Rendering frame 244 ... 
+[11:12:47.90]  Frame 244 OK - 5.7s  |  avg 17.7s/frame  |  236/242 done 
+[11:12:47.90]  Batch 236 complete. 236/242 done. Avg 17.7s/frame. Est ~0h1m left. Cooling 15s. 
+[11:12:47.90]  Cooldown complete. Resuming. 
+[11:13:02.14]  Rendering frame 245 ... 
+[11:13:07.85]  Frame 245 OK - 5.7s  |  avg 17.7s/frame  |  237/242 done 
+[11:13:07.85]  Batch 237 complete. 237/242 done. Avg 17.7s/frame. Est ~0h1m left. Cooling 15s. 
+[11:13:07.85]  Cooldown complete. Resuming. 
+[11:13:22.20]  Rendering frame 246 ... 
+[11:13:27.91]  Frame 246 OK - 5.7s  |  avg 17.6s/frame  |  238/242 done 
+[11:13:27.91]  Batch 238 complete. 238/242 done. Avg 17.6s/frame. Est ~0h1m left. Cooling 15s. 
+[11:13:27.91]  Cooldown complete. Resuming. 
+[11:13:42.16]  Rendering frame 247 ... 
+[11:13:47.86]  Frame 247 OK - 5.7s  |  avg 17.6s/frame  |  239/242 done 
+[11:13:47.86]  Batch 239 complete. 239/242 done. Avg 17.6s/frame. Est ~0h0m left. Cooling 15s. 
+[11:13:47.86]  Cooldown complete. Resuming. 
+[11:14:02.18]  Rendering frame 248 ... 
+[11:14:07.91]  Frame 248 OK - 5.7s  |  avg 17.5s/frame  |  240/242 done 
+[11:14:07.91]  Batch 240 complete. 240/242 done. Avg 17.5s/frame. Est ~0h0m left. Cooling 15s. 
+[11:14:07.91]  Cooldown complete. Resuming. 
+[11:14:22.16]  Rendering frame 249 ... 
+[11:14:27.88]  Frame 249 OK - 5.7s  |  avg 17.5s/frame  |  241/242 done 
+[11:14:27.89]  Batch 241 complete. 241/242 done. Avg 17.5s/frame. Est ~0h0m left. Cooling 15s. 
+[11:14:27.89]  Cooldown complete. Resuming. 
+[11:14:42.11]  Rendering frame 250 ... 
+[11:14:47.83]  Frame 250 OK - 5.7s  |  avg 17.4s/frame  |  242/242 done 
+[11:14:47.85]  RENDER COMPLETE - 242 frames done. Avg 17.4s/frame. Total render time 1h10m34s. 
+================================================================ 
+ 

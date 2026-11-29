@@ -8,9 +8,10 @@ setlocal enabledelayedexpansion
 ::
 ::  SH_02 v04: SH_02_Tweezers_to_logic_v04.blend, scene "Scene", frames 1-250.
 ::  Output (forced with -o):
-::    08_renders\Final_draft\sh_02_v04\SH_02_v04_####.exr
+::    08_renders\Final_draft\sh_02_v04_100pct\SH_02_v04_####.exr
 ::  Samples, resolution and EXR settings come from the .blend
-::  (64 samples max, no time limit, 1920x1080, 32-bit EXR). Renders on the GPU with OptiX.
+::  (64 samples max, no time limit, 1920x1080, 32-bit EXR),
+::  except RES_PCT and SAMPLES set below (Nov 26: 100 pct, 32 samples). Renders on the GPU with OptiX.
 ::  Blender starts with --factory-startup so add-ons don't load; render_gpu_setup.py
 ::  (same folder) turns OptiX back on.
 ::  RESUME=1 skips frames that are already rendered, so you can stop the
@@ -63,7 +64,8 @@ set "SCENE=Scene"
 ::  Example:  START_FRAME=1  /  END_FRAME=250  renders frames 1-250
 :: ================================================================
 
-set /a START_FRAME=1
+:: Nov 26 morning: 100 pct / 32 samples from frame 9 into sh_02_v04_100pct (user). 1-8 at 75 pct are in sh_02_v04_75pct
+set /a START_FRAME=9
 set /a END_FRAME=250
 
 
@@ -79,8 +81,9 @@ set /a END_FRAME=250
 ::                 Increase to 180-300 if your GPU runs very hot.
 :: ================================================================
 
-set /a BATCH_SIZE=4
-set /a COOLDOWN_SEC=60
+:: SH_02 v04: a rest after every frame (user, Nov 26; 45 s at 64 samples, 15 s since the 32-sample render)
+set /a BATCH_SIZE=1
+set /a COOLDOWN_SEC=15
 
 :: ================================================================
 ::  FRAME LIST (second pass / re-renders)                <-- EDIT THIS
@@ -99,7 +102,10 @@ set /a RESUME=1
 
 :: Output folder (passed to Blender with -o). Resume only skips REAL renders: an EXR counts
 :: as rendered only if its header has Cycles' "RenderTime" stamp (playblasts don't).
-set "OUT_PREFIX=%~dp0..\..\08_renders\Final_draft\sh_02_v04\SH_02_v04_"
+set "OUT_PREFIX=%~dp0..\..\08_renders\Final_draft\sh_02_v04_100pct\SH_02_v04_"
+:: Overrides passed to render_gpu_setup.py (the .blend itself keeps 100 pct / 64 samples)
+set "RES_PCT=100"
+set "SAMPLES=32"
 
 
 :: ================================================================
@@ -274,7 +280,7 @@ title [Rendering] Frame %CURRENT% / %END_FRAME%  ^|  Avg: !AVG_S!.!AVG_D!s/frame
 echo [%time%]  Rendering frame %CURRENT% / %END_FRAME% ...
 echo [%time%]  Rendering frame %CURRENT% ... >> "%LOG_FILE%"
 
-"%BLENDER_EXE%" -b --factory-startup "%BLEND_FILE%" -S "%SCENE%" --python "%~dp0render_gpu_setup.py" -o "%OUT_PREFIX%####" -f %CURRENT% -- --cycles-device OPTIX
+"%BLENDER_EXE%" -b --factory-startup "%BLEND_FILE%" -S "%SCENE%" --python "%~dp0render_gpu_setup.py" -o "%OUT_PREFIX%####" -f %CURRENT% -- --cycles-device OPTIX --res-pct %RES_PCT% --samples %SAMPLES%
 
 set "FRAME_FAILED="
 if errorlevel 1 set "FRAME_FAILED=1"
