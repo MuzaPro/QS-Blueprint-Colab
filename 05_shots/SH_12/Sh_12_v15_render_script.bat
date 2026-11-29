@@ -68,7 +68,7 @@ set "BLEND_NAME=sh_12_The_Turn_and_the_Reveal_15.blend"
 ::  Example:  START_FRAME=1  /  END_FRAME=250  renders frames 1-250
 :: ================================================================
 
-set /a START_FRAME=1
+set /a START_FRAME=413
 set /a END_FRAME=462
 
 
