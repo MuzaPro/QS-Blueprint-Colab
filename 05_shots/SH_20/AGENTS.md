@@ -24,12 +24,13 @@ The plane is in the hologram material **from frame 1**. The camera is locked so 
 | Scene frames | What happens |
 |---|---|
 | 1–36 | Camera locked: the card fills 1920×1080 exactly (the SH_18 dissolve uses 1–16) |
-| 36–88 | Fast zoom-out (`lens_offset` 93.02 → −11.91, camera shift → 0) to the frontal room view |
-| 70–106 | `fold` 0 → 1: the hologram dissolves top-down (feathered shader wipe, see below), **starting before the zoom-out ends** (user, v09). The rays and glow fade as the front reaches the bottom. The frontal room view (~88–110) shows the last of it |
-| 106–120 | Bottom RSG slides back in (`RSG_Bottom_Rail`, local Y +0.45) |
-| 120–134 | Server door closes (`Fridge Door` empty, parent of `Rack-DOOR-LINKING`) |
-| 105–240 | The user's orbit (`Root` rotation z). From 115 come the crane dolly (`Crane_Arm` scale) and the room's fake dolly zoom (`Plane` geometry nodes `Scale` 1.77 → 1, `Floor` keys 169–239). All the user's keys are shifted +44, at the original speed. User, v09: the move doesn't have to wait for the door; v08's wait was too long |
-| 240–307 | End hold with the user's slow lens drift (`lens_offset` −11.91 → −15.05, linear, at the original's real-time speed) |
+| 36–100 | Zoom-out from the card lock, blending into the user's original zoom (see "Camera v10") |
+| 60–96 | `fold` 0 → 1: the hologram dissolves top-down (feathered shader wipe, see below), starting before the zoom-out ends (user, v09) |
+| 96–110 | Bottom RSG slides back in (`RSG_Bottom_Rail`, local Y +0.45) |
+| 110–162 | **Server door shuts gently (v10b, user: "like an elegant device", practically the film's product shot).** `Fridge Door` rotation Z 2.453 → 0, two keys with FREE flat handles: ease-in 0.35 × span, ease-out 0.55 × span. A soft start, fastest around 126–138, then a long soft-close settle with no bounce. Was 110–124 (14 f) in v10 |
+| 81–216 | The user's orbit, crane dolly and room fake dolly zoom, +20 frames, with the original `lens_offset` curve and its linear drift to the end |
+
+The table is the v10/v10b timing. The v08/v09 tables are superseded.
 
 Retiming in v08 moved keys only (fold 150/190, rail 195/225, door 37/72), so the curve shapes are unchanged.
 
@@ -66,6 +67,8 @@ Per-frame motion (`motion.py`-style tables, F = lens + lens_offset = subject siz
 - **Timing:** fold 60–96, slide 96–110, door 110–124. Overhead cables near-black as in v09.
 - **Approved by the user (Nov 28): "nailed it".** v10 is the final SH_20 version.
 - **Final render:** `Sh20_v10_render_script.bat`. FHD 100 %, 256 samples, max 60 s per frame, resume on. The cool-down is 30 s after every 3 frames: the user changed it from every frame after 48 frames, via a new `FRAMES_PER_BATCH` setting added to the script (0 = use `RENDER_WINDOW_SEC` instead). The template's "Frames done" counter only counts the current session; the remaining-time estimate is correct. EXR from the .blend's settings, output `Render/sh_20_v10/sh_20_v10_####.exr`. Started Nov 28, 18:13, in a Terminal tab.
+
+**v10b door (Nov 28, `sh20_v10b_door_patch.py`, in place in `sh_20_10.blend`):** after the full final render, the user asked for a slower, gentler door. Only the door curve changed (110–124 → 110–162). Motion blur is off, so only frames 111–161 differ. The old frames were deleted once the user approved the new door. The same .bat was re-run unchanged, and resume re-rendered only the missing 111–161. The pre-patch .blend is `sh_20_10.blend1`.
 
 **Test renders are now EXR (user: no PNG/MP4, grades in DaVinci):** `Sh20_v10_draft_render.bat` (SH_12 safe template). 50 %, 32 samples, 20 s per frame, the .blend's EXR settings (32-bit float, DWAB, linear ACEScg). Output `Render/sh_20_v10_draft/`.
 
