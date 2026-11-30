@@ -17,9 +17,12 @@ setlocal enabledelayedexpansion
 ::  should never trigger. Times include Blender loading the file for each frame.
 ::  EXR settings from the .blend (32-bit float, DWAB). Working colour space Linear Rec.709: set the
 ::  clip's input colour space to Linear Rec.709 in DaVinci.
-::  Output: Render\sh_09_v06\sh_09_v06_####.exr. Made from SH_8's Sh08_v13_render_script.bat
+::  NOISE FIX (user's go-ahead, Nov 29, ~23:50): adaptive-sampling noise threshold 0.01 (the .blend has
+::  0.05, which left dark defocused shadows undersampled and OIDN turned them into black scribbles).
+::  The first 74 frames at 0.05 stay in Render\sh_09_v06\ for reference; this run writes a new folder.
+::  Output: Render\sh_09_v06b\sh_09_v06b_####.exr. Made from SH_8's Sh08_v13_render_script.bat
 ::  (safe-render template). The user's own v05 script (watchdog, 150%%) is Sh09_v05_render_script.bat.
-::  Sh09_v06_queue_after_SH08.bat starts this script once SH_8 v13 has finished.
+::  Started by hand on Nov 29 (~23:50). SH_18\Sh_18_v15_queue_after_SH09.bat waits for its frame 575.
 ::
 ::  HOW TO USE THIS TEMPLATE
 ::  -------------------------------------------------------
@@ -90,6 +93,8 @@ set "SAMPLES=256"
 set "RES_PCT=100"
 :: TIME_LIMIT - max seconds of rendering per frame (Cycles time limit); empty = the .blend's
 set "TIME_LIMIT=75"
+:: THRESHOLD - adaptive-sampling noise threshold (lower = cleaner, slower); empty = the .blend's (0.05)
+set "THRESHOLD=0.01"
 
 :: ================================================================
 ::  FRAME LIST (second pass / re-renders)                <-- EDIT THIS
@@ -108,7 +113,7 @@ set /a RESUME=1
 :: Output folder (passed to Blender with -o). Same folder as the .blend's own path, so
 :: renders overwrite viewport playblasts. Resume only skips REAL renders: an EXR counts
 :: as rendered only if its header has Cycles' "RenderTime" stamp (playblasts don't).
-set "OUT_PREFIX=%~dp0Render\sh_09_v06\sh_09_v06_"
+set "OUT_PREFIX=%~dp0Render\sh_09_v06b\sh_09_v06b_"
 
 
 :: ================================================================
@@ -203,7 +208,7 @@ echo  SESSION STARTED: %date%  %time%                               >> "%LOG_FIL
 echo  Blender:    %BLENDER_EXE%                                     >> "%LOG_FILE%"
 echo  Blend file: %BLEND_FILE%                                      >> "%LOG_FILE%"
 echo  Frames:     %START_FRAME% to %END_FRAME%                      >> "%LOG_FILE%"
-echo  Render window: %RENDER_WINDOW_SEC%s  ^|  Cooldown: %COOLDOWN_SEC%s  ^|  Samples: %SAMPLES%  Res: %RES_PCT% ^(empty = .blend^) >> "%LOG_FILE%"
+echo  Render window: %RENDER_WINDOW_SEC%s  ^|  Cooldown: %COOLDOWN_SEC%s  ^|  Samples: %SAMPLES%  Res: %RES_PCT%  Threshold: %THRESHOLD% ^(empty = .blend^) >> "%LOG_FILE%"
 echo ================================================================ >> "%LOG_FILE%"
 
 
@@ -251,6 +256,7 @@ set "PYX=import bpy;s=bpy.context.scene"
 if defined SAMPLES set "PYX=!PYX!;s.cycles.samples=%SAMPLES%"
 if defined RES_PCT set "PYX=!PYX!;s.render.resolution_percentage=%RES_PCT%"
 if defined TIME_LIMIT set "PYX=!PYX!;s.cycles.time_limit=%TIME_LIMIT%"
+if defined THRESHOLD set "PYX=!PYX!;s.cycles.adaptive_threshold=%THRESHOLD%"
 set /a FRAMES_DONE=0
 set /a TOTAL_CS=0
 set /a AVG_S=0

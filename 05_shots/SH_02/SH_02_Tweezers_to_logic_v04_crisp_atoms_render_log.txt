@@ -1,0 +1,31 @@
+ 
+================================================================ 
+ SESSION STARTED: Mon 11/30/2026  10:08:47.34                               
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe                                     
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_02\SH_02_Tweezers_to_logic_v04_crisp_atoms.blend                                      
+ Frames:     1 to 250                      
+ Batch size: 1  |  Cooldown: 15s       
+================================================================ 
+[10:08:47.39]  Rendering frame 1 ... 
+[10:08:52.01]  Frame 1 OK - 4.6s  |  avg 4.6s/frame  |  1/250 done 
+[10:08:52.02]  Batch 1 complete. 1/250 done. Avg 4.6s/frame. Est ~0h19m left. Cooling 15s. 
+[10:08:52.02]  Cooldown complete. Resuming. 
+[10:09:07.19]  Rendering frame 2 ... 
+[10:09:16.28]  Frame 2 OK - 9.0s  |  avg 6.8s/frame  |  2/250 done 
+[10:09:16.28]  Batch 2 complete. 2/250 done. Avg 6.8s/frame. Est ~0h28m left. Cooling 15s. 
+[10:09:16.28]  Cooldown complete. Resuming. 
+[10:09:31.13]  Rendering frame 3 ... 
+[10:09:40.36]  Frame 3 OK - 9.2s  |  avg 7.6s/frame  |  3/250 done 
+[10:09:40.36]  Batch 3 complete. 3/250 done. Avg 7.6s/frame. Est ~0h31m left. Cooling 15s. 
+[10:09:40.36]  Cooldown complete. Resuming. 
+[10:09:55.17]  Rendering frame 4 ... 
+[10:10:04.53]  Frame 4 OK - 9.3s  |  avg 8.0s/frame  |  4/250 done 
+[10:10:04.54]  Batch 4 complete. 4/250 done. Avg 8.0s/frame. Est ~0h33m left. Cooling 15s. 
+[10:10:04.54]  Cooldown complete. Resuming. 
+[10:10:19.21]  Rendering frame 5 ... 
+[10:10:28.40]  Frame 5 OK - 9.1s  |  avg 8.2s/frame  |  5/250 done 
+[10:10:28.41]  Batch 5 complete. 5/250 done. Avg 8.2s/frame. Est ~0h33m left. Cooling 15s. 
+[10:10:28.41]  Cooldown complete. Resuming. 
+[10:10:43.16]  Rendering frame 6 ... 
+[10:10:56.00]  Frame 6 OK - 12.8s  |  avg 9.0s/frame  |  6/250 done 
+[10:10:56.00]  Batch 6 complete. 6/250 done. Avg 9.0s/frame. Est ~0h36m left. Cooling 15s. 

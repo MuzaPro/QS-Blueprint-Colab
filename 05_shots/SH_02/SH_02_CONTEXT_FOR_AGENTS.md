@@ -56,6 +56,19 @@ Built by `sh02_v04_build.py` (v03: `sh02_v03_build.py`) from v02. **Don't re-run
 - Render: `render_SH_02_v04.bat` (rests 45 s after every frame, user's choice Nov 26, because of GPU heat; 1–250, to `08_renders/Final_draft/sh_02_v04/`; same logic as SH_15's script). `../overnight-render-nov25.bat` runs it, then SH_15 v22. `render_SH_02.bat` still renders v02.
 - **Open (user, Nov 26, sleeping on it):** "maybe a faint circle will be good to keep, something in between". Test: `SH_02_Tweezers_to_logic_v04_faint_circle_TEST.blend` (`circ` in its build script; 0.14 faint, 0.30 soft, 0.62 strong). It writes to its own output folder. Client comparison page: `08_renders/client_review/QS_atom_styles_nov25/index.html` (self-contained).
 
+## v03 draft render (Nov 30, supersedes the crisp-atoms variant below)
+
+The user then showed a reference frame for the look they want: it is **v03's look** (tight ring around a glowing core, deep red beams, lighter haze), not v04 with crisp atoms. So v03 is rendered unchanged: `render_SH_02_v03.bat` → `08_renders/Final_draft/sh_02_v03_draft/SH_02_v03_####.exr`, 50 %, 16 samples, frames 1–250, 15 s rest after every 5 frames (`BATCH_SIZE=5`, user; draft first). The v04 crisp-atoms draft was stopped after 6 frames; its file and bat are kept.
+
+**FHD render (Nov 30, user: "looks perfect"):** `render_SH_02_v03_FHD.bat` → `08_renders/Final_draft/sh_02_v03_FHD/SH_02_v03_####.exr`, frames 1–250, 100 %, **16 samples on purpose: the user likes the noise in this shot ("it adds charm")**. Don't raise the samples. GPU budget: 90 s render window, then 30 s cool-down (made from SH_8's v15 time-window script, plus `--factory-startup` and `render_gpu_setup.py`). Resume on.
+
+## v04 crisp atoms (Nov 30)
+
+The user asked to render SH_02 "with the atoms looking in the crisp version", and chose **v04 + crisp atoms** over v03's whole clean look. This overrides the Nov 25 "crisp only for the diagram" note for this variant; v04 itself is unchanged.
+
+- File: `SH_02_Tweezers_to_logic_v04_crisp_atoms.blend`, made by `sh02_v04_crisp_atoms_build.py` from v04. Only change: in material `sh02_atom`, the Value node reading `SH02_CTRL["quantum"]` (`Value.001`) loses its driver and is set to 0, so the trapped atoms are dot and circle from frame 1. `quantum` still drives the background atoms (`untrapped_atom`), which fade out at 86–114 as in v04. Haze, bloom, grain, bokeh, tweezers: v04's. Error flares stay cloud-like (the flare `pulse` term is separate from `quantum`).
+- Render: `render_SH_02_v04_crisp_atoms.bat` → `08_renders/Final_draft/sh_02_v04_crisp_atoms_draft/` (EXR). Draft first (user): 50 %, 16 samples, frames 1–250, 15 s rest per frame, started Nov 30. Test stills took 8–13 s a frame. For a full pass, change `RES_PCT`, `SAMPLES` and the output folder in the bat.
+
 ---
 
 # v02
