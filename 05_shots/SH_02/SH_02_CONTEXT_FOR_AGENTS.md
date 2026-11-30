@@ -13,6 +13,25 @@
 - The camera rises, new grids appear, and we end on "WHAT WE HAVE" (approved idea).
 - Next shot (the chasm) is planned as a **2D card** again: the earlier 3D version needed a camera moving backwards. The card after it (11, matter-only limits) is 2D too and needs no clever transition.
 
+## The chasm card that follows (12c, Nov 30)
+
+The card goes into the final delivery. Narration: [02_script/Final_narration_beats_1-2.md](../../02_script/Final_narration_beats_1-2.md) ("That's the quantum chasm … It takes unrestricted connectivity").
+
+- **User's direction:** entirely flat and logical (dots = qubits, platform not specified). The chasm is **crossed by numbers plus connectivity**. Words and numbers are welcome but must stay clearly secondary. The old card's arcs felt "strange", its conveyor made qubits appear mid-screen, and its right side didn't read as millions of qubits. The 3D animators' version is out, but its clear **THE QUANTUM CHASM** label is liked.
+- **v2 prototype:** `04_assets/props/12c Card v2 · Bridging the chasm, count + connectivity.html` (canvas, 350 frames at 25 fps; timings in `T` at the top; `?f=N&export=1` shows one frame), plus `…_preview.mp4`. The left grid stays pixel-matched to SH_02's last frame and is present from frame 0.
+  1. The "need" block stays bounded and **subdivides in place** three times, ×4 each time. Children stay grouped around their parent (`Q = 0.8`), so it becomes a grid of clusters, not a grey texture. A small Overpass Mono counter runs ≈1,000 → 1,000,000+.
+  2. "More than raw qubit counts": a nearest-neighbour bridge grows into the gap, slows and stalls, with SH_02's red error rings at its tip.
+  3. "Unrestricted connectivity": long, shallow straight links span the gap inside the bridge's band of rows (a truss). The bridge then completes, and the far block lights up from where it lands.
+  - Links are white, not cyan, because the card is platform-neutral *(agent's choice, unconfirmed)*.
+- **User on v2:** the numbers are good. The subdividing block was "alright", but **drop the subdividing concept**. The connectivity was "horrible": the lines were scary, and they **connected different scales** (a big qubit to the centre of a cluster of tiny ones), "which is insane". **No errors in this card**: SH_02 has already established them.
+- **v3 prototype:** `04_assets/props/12c Card v3 · Bridging the chasm, tiles + paired links.html` (+ `_preview.mp4`). It uses **one scale for everything that connects: the tile**, an 8 × 6 copy of the "have" grid.
+  1. The big grid (SH_02's last frame) shrinks into one tile at the left cliff edge (2.5–3.5 s).
+  2. The "need" block fills with 11 × 12 copies of that tile, outward from the landing corner and faster and faster, while the counter runs.
+  3. Neighbour-by-neighbour growth of tiles into the gap slows and stalls (no errors).
+  4. Connectivity: the remaining bridge tiles appear **anywhere** in the gap. Each one lights up together with a distant partner tile (a soft brightening plus a thin rounded outline). **No line or pulse travels between them** (entanglement is a correlation, not a signal). The first pairs come one at a time, then speed up.
+  5. Short links join neighbouring tiles. The bridge meets the block, the block lights up and gains its own links, and calm paired highlights continue.
+  - Awaiting the user's review.
+
 ## v03 and v04
 
 Built by `sh02_v04_build.py` (v03: `sh02_v03_build.py`) from v02. **Don't re-run it once the user has edited v04 by hand.** Everything is in `Scene` (1–250), collection `SH02_v04`. `Scene.001` is still in the file but unused.

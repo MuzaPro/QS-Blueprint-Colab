@@ -72,4 +72,14 @@ A dot (nucleus), a ball of points (the S-orbital cloud) and a circle (the edge o
 - **More like a cloud:** lower `atom_ring`, raise `atom_cloud_size`.
 - After a change, re-render **124–597**.
 
+## The opening dive (v23)
+
+Frame 50 is now exactly SH_12's frame 460 (where the edit cuts), and the camera pushes in from there to v22's close-up at 72. Cut SH_12 at **460** and start SH_15 at **50**.
+
+- The dive has **one key per frame from 50 to 71** on the camera rig (`Armature`: PIVOT rotation, CAM_offset location, CAM location) and on the lens of `Camera.001` (50 → 85 mm). Frame 72 and everything after it are v22's own animation, untouched.
+- To change its feel, don't drag those keys: change `EASE_POWER` in `sh15_v23_dive_match_build.py` (3 = starts at SH_12's speed; higher = harder start, lower = softer) and rebuild from v22. If the edit cuts SH_12 at 462 instead, swap in the 462 camera that's written below `SH12_CAM` in the script.
+- For 50–55 the camera sees a wider view than before. Four things that weren't meant to be seen yet are hidden from render for those frames only: `Card_16_v2`, `Card_16_v2_BG`, `LaserTweezers` and the atom `Icosphere.001`.
+- The dive has a little depth of field at the start, to match SH_12, focused on the empty `SH15_dive_focus`. It fades out by 62.
+- After a change, re-render **50–71**.
+
 The technical details are in [AGENTS.md](AGENTS.md).

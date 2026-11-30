@@ -1,6 +1,6 @@
 # SH_15: notes for agents
 
-Last updated: 2026-11-25 (v22). For the film's story and science, read the [project guide](../../AGENTS.md) first. Read this before touching any SH_15 .blend or script. **Keep it updated**: when you change the scene, add what you did, why, and how to undo or re-tune it.
+Last updated: 2026-11-30 (v23). For the film's story and science, read the [project guide](../../AGENTS.md) first. Read this before touching any SH_15 .blend or script. **Keep it updated**: when you change the scene, add what you did, why, and how to undo or re-tune it.
 
 Statements marked *(inferred)* are agent readings of the file. The user hasn't confirmed them.
 
@@ -31,7 +31,10 @@ Statements marked *(inferred)* are agent readings of the file. The user hasn't c
 
 | File | What it is |
 |---|---|
-| `sh_15_positioning_and_first_cluster_tile_22.blend` | **Current** (look awaiting the user's approval). v21 + new hero atom |
+| `sh_15_positioning_and_first_cluster_tile_23.blend` | **Current** (awaiting review). v22 + the opening dive matched to SH_12 v15 frame 460 (see "Opening dive") |
+| `sh15_v23_dive_match_build.py`, `sh15_v23_build_log.txt` | Builds v23 from v22 (never writes v22; `--force` to overwrite v23, `--dry` to only solve). Don't re-run it over a hand-edited v23 |
+| `Render/sh_15_v23_cut_preview_sh12-440-460_sh15-50-80.mp4` | Half-size cut preview: SH_12 v15 draft frames 440–460, then v23 50–80 (32 samples, raw, no grade) |
+| `sh_15_positioning_and_first_cluster_tile_22.blend` | v21 + new hero atom |
 | `sh_15_positioning_and_first_cluster_tile_21.blend` | v20 + resonance in the photonic mode, cards 13 and 14 split and re-timed |
 | `sh_15_positioning_and_first_cluster_tile_20.blend` | v19 + studio lighting for the single-cell part (look approved by the user) |
 | `sh_15_positioning_and_first_cluster_tile_19.blend` | v18 + new laser tweezers and fade |
@@ -160,6 +163,26 @@ Not driven: `Card_13_v2`, `Card_14_v2` (both formerly `Card_13-14_v2`) and `Card
 - Only the hero changes. The cluster's four atoms (`Icosphere.003`–`.006`) and `atoms-geo-nodes` keep the old `atom` material; they're only a few pixels wide.
 - **Checked (40 % size):** 60, 120, 598, 640 and 780 match v21 (max 3 of 255). Inside the photonic mode (276–578) the atom is hidden by the white core, as before; the small differences there are sampling noise, smaller than changing the render seed. Safe re-render range: **124–597**.
 
+## Opening dive (v23)
+
+**Request (user, Nov 30):** smooth the transition from SH_12 (v15) into SH_15 by modifying SH_15's dive so that distance and angle match SH_12's zoom; extending the dive by a few frames was allowed.
+
+**Where the cut is:** the user's reference `05_shots/SH_12/ref/sh_12_transition-last-frame.jpg` is SH_12 v15 frame **460**, not 462 (correlation 0.998 against the v15 draft EXRs); `sh_15_transition_first_frame.jpg` is v22 frame 50 (v22 held 50–56). SH_12's camera accelerates into its end (apparent size ×1.2, ×1.41, ×2.1 per frame for 459→462), so 460 and 462 differ a lot (54 vs 18 units from the hero cell).
+
+**How it matches:** SH_12's dive pentet (`Unit_Linked.019` under `Unit_Anim`, origin (99.1, −67.7, 26.834)) has the same layout as SH_15's five `unit-cell-Linked` (hero at local (2.6, 0), others at (5, 6/10/14/18), same `unit_cell_v7` asset at scale 1). The SH_12 camera at 460 is moved by −origin, and the SH_15 rig is solved (Gauss–Newton on the rig's own forward kinematics, checked against Blender to 2e-6) for PIVOT rotation x/y, CAM_offset x/z and CAM y. The offsets are needed because SH_12 doesn't aim exactly at SH_15's pivot (2.6, 0, 0.963). Result at 50: position error 3e-6, angle error 0.
+
+**Rig facts:** `Camera.001` is parented to bone `CAM` of `Armature` (PIVOT → CAM_offset → CAM). The camera always looks along the PIVOT's axis; distance to the pivot = 10.451 (CAM bone head) + `CAM` location y.
+
+**The move:** v22's hold (50–56) and 16-frame dive (56–72) are replaced by one dive 50–72, **baked one key per frame** (LINEAR) on the five channels and on the lens (`Camera.001` data, 50 → 85 mm). Every channel follows ease = 1 − (1 − t)³ (`EASE_POWER`); distance and lens are interpolated in log space, so the apparent zoom changes by an even, decelerating factor: ×1.42 on the first frame (SH_12's own next step is ×1.41), down to ×1.002 at 71. Before baking, each curve is split at 72 by de Casteljau (all its keys set to FREE handles at their existing positions), so **frames ≥ 72 are unchanged**: checked, max camera difference 3e-6 over 72–850.
+
+**Depth of field:** SH_12 ends with DOF on its `TrackTo` at f/0.05. `Camera.001` now focuses on the new empty `SH15_dive_focus` (the same point relative to the hero cell, (2.57, 0.074, 0.57)); `dof.aperture_fstop` is keyed per frame to hold SH_12's blur as the camera closes in (N ∝ lens² / distance²) times a fade (1 − t)² that reaches zero at 62; `dof.use_dof` is on from 50 and off from 63, as in v22.
+
+**Hidden at the start:** the wider view in 50–55 sees things v22's close framing never showed: `Card_16_v2` and `Card_16_v2_BG` (a dark panel behind the cells), `LaserTweezers` (copper streak) and the hero atom `Icosphere.001` waiting to fly in. Each has `hide_render` keyed on at 50 and back to its v22 value at 56 (constant). They're off screen by 54. `hide_viewport` isn't touched.
+
+**Not matched (outside the camera):** SH_12's pentet is lit brighter (white glass and waveguides) than SH_15's darker glass, and SH_12's background is a touch purple in the reference. The cut still changes brightness there.
+
+**Re-render:** frames **50–71** only.
+
 ## Photonic mode and its resonance (v21)
 
 **How a mode is built:** `PhotonMode*` is a cylinder turned into a volume by geometry nodes (`Geometry Nodes.003`: Mesh to Volume, lobes cut by a Wave texture). The material scatters light from the point light at the focus (`PhotonMode_Light*`), so the inner lobes are 4–300 times brighter than display white. Only the outer parts of the lobes can show a change.
@@ -193,6 +216,7 @@ Not driven: `Card_13_v2`, `Card_14_v2` (both formerly `Card_13-14_v2`) and `Card
 
 ## Change log
 
+- **2026-11-30, v23:** opening dive matched to SH_12 v15 frame 460, the edit's cut point (see "Opening dive"). Built by `sh15_v23_dive_match_build.py` from v22; frames ≥ 72 unchanged. No render script yet; `Sh_15_v22_render_script.bat` still points at v22.
 - **2026-11-25, v22 render:** on the user's request, set v22 to 128 samples, 90 s limit, 1920×1080 and output `//Render\sh_15_v22\sh_15_v22_`, edited in place. Nothing else was changed. `sh15_v22_atom_build.py` doesn't set these, so re-running it would lose them. Added `Sh_15_v22_render_script.bat` and started the full render, 50–850.
 - **2026-11-25, v22:** new hero atom: nucleus, S-orbital cloud and circle (see above). User feedback: "a very (simple) but interesting idea - to make the atom highly resemble its 2D representation"; they want to introduce the same atom in SH_02 first, so that SH_15 is easier to digest.
 - **2026-11-25, v21 card 14:** the user duplicated the card; its clip now starts 40 frames later, with its own image datablock (edited in place, still v21). It also no longer goes blank at 425.

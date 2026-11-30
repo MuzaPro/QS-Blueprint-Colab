@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>12c v2 · Bridging the chasm, count + connectivity</title>
+<!--
+  Card 12c, v2 prototype (Nov 30). Flat 2D, logical language only (dots = qubits).
+  Story: what we have (left grid, pixel-matched to SH_02's last frame) | THE QUANTUM CHASM | what we need.
+  1. The "need" block subdivides in place, 4x per step, while a small counter runs 1,000 -> 1,000,000+.
+     Nothing enters from mid-screen and nothing runs off the frame: the block stays bounded and gets denser.
+  2. "More than raw qubit counts": a bridge of qubits with nearest-neighbour links only grows into the gap
+     and stalls (it slows down asymptotically; a few red error rings, SH_02's vocabulary, appear at the tip).
+  3. "Unrestricted connectivity": straight hairline links shoot across the gap, the bridge completes,
+     and the far block lights up from where the bridge lands.
+  Words and numbers are deliberately secondary (small Overpass Mono, ~45 % white).
+  All timings are in T below, in seconds at 25 fps. ?f=123 shows one frame; ?export=1 hides the controls;
+  window.renderFrame(f) draws frame f (for a frame-accurate export).
+-->
+<style>
+@font-face{font-family:"QS Overpass";src:url("../brand/Overpass/static/Overpass-Light.ttf");font-weight:300}
+@font-face{font-family:"QS Overpass";src:url("../brand/Overpass/static/Overpass-Regular.ttf");font-weight:400}
+@font-face{font-family:"QS Mono";src:url("../brand/Overpass_Mono/static/OverpassMono-Regular.ttf");font-weight:400}
+html,body{margin:0;background:#000;height:100%;overflow:hidden;font-family:"QS Mono",monospace;color:#999}
+#c{position:absolute;left:0;top:0;transform-origin:0 0}
+#ui{position:fixed;left:0;right:0;bottom:0;height:36px;display:flex;gap:12px;align-items:center;padding:0 14px;background:#0b0b0b;border-top:1px solid #222;font-size:12px}
+#ui input[type=range]{flex:1}
+#ui button{background:#151515;color:#ccc;border:1px solid #333;padding:4px 10px;font:inherit;cursor:pointer}
+#fr{min-width:120px;text-align:right}
+body.export #ui{display:none}
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div id="ui"><button id="pp">Pause</button><input id="scrub" type="range" min="0" max="349" step="1" value="0"><span id="fr">0</span></div>
+<script>
+const FPS = 25, NFRAMES = 350;
+
+// ---- timing (seconds). Retime to the narration here. -------------------------------------------
+const T = {
+  terrain: 0.1,          // ground and cliffs draw on
+  have: 1.0, need: 1.4,  // labels
+  needIn: 1.2,           // "need" block fades in (same grid as "have")
+  chasm: 2.0,            // ruler + THE QUANTUM CHASM ("That's the quantum chasm")
+  count: 3.0,            // the small qubit counts appear ("...what we have and what we need")
+  split0: 3.8, splitStep: 1.0, levels: 3,   // block subdivides 4x per step (into clusters) -> counter 10^3 -> 10^6
+  bridge: 7.0, stallTau: 0.7, stallCols: 13, // "more than raw qubit counts": bridge grows, then stalls
+  errors: [8.0, 8.35, 8.7],                 // red error rings near the stalled tip
+  links: 9.3, linkSpan: 1.4,                // "It takes unrestricted connectivity"
+  finish: 10.15, finishCol: 0.045,          // bridge completes once the links are there
+  lit: 11.0,                                // far block lights up from where the bridge lands
+  out: 13.3                                 // fade out
+};
+
+// ---- geometry (matches SH_02's last frame and the old 12c card) --------------------------------
+const SP = 30, X0 = 120, GROUND = 690;
+const X = (c) => X0 + c * SP, Y = (r) => GROUND - 40 - r * SP;   // bottom row y = 650
+const HAVE_C = 8, ROWS = 6, B0 = 8, B1 = 36;
+const LE = X(B0) - 15, RE = X(B1) + 15;                          // cliff edges 345 | 1215
+const BX = RE, BY = 155, BW = 600, BH = 510;                      // "need" block; level-0 dots = X(37..56), rows 650..170
+const NB = B1 - B0 + 1;                                           // bridge columns (29)
+
+const cl = (x) => Math.max(0, Math.min(1, x));
+const e3 = (x) => 1 - Math.pow(1 - cl(x), 3);
+const eio = (x) => { x = cl(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const hash = (n) => { const s = Math.sin(n * 12.9898) * 43758.5453; return s - Math.floor(s); };
+
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+
+// ---- pre-rendered levels of the "need" block ---------------------------------------------------
+// Each qubit splits into 4 that stay grouped around their parent (Q < 1), so the block becomes
+// a grid of clusters (like SH_02's patches) instead of a uniform grey texture.
+const Q = 0.8;
+const LV = [];
+const LV_R = [2.5, 1.7, 1.15, 0.8], LV_A = [1, 0.95, 0.85, 0.75];
+let pts = [];
+for (let j = 0; j < BH / SP; j++) for (let i = 0; i < BW / SP; i++) pts.push([(i + 0.5) * SP, (j + 0.5) * SP]);
+for (let k = 0; k <= T.levels; k++) {
+  const s = SP / Math.pow(2, k), oc = document.createElement('canvas');
+  oc.width = BW; oc.height = BH;
+  const o = oc.getContext('2d'); o.fillStyle = '#FFFFFF';
+  const r = LV_R[k];
+  pts.forEach(([x, y], n) => {
+    o.globalAlpha = LV_A[k] * (0.8 + 0.2 * hash(n * 7.31 + k * 101));
+    if (r >= 1.1) { o.beginPath(); o.arc(x, y, r, 0, 6.2832); o.fill(); }
+    else o.fillRect(x - r, y - r, 2 * r, 2 * r);
+  });
+  LV.push({ c: oc, s, off: Q * s / 4 });
+  const d = Q * s / 4, nx = [];
+  pts.forEach(([x, y]) => { nx.push([x - d, y - d], [x + d, y - d], [x - d, y + d], [x + d, y + d]); });
+  pts = nx;
+}
+const tmp = document.createElement('canvas'); tmp.width = BW; tmp.height = BH;
+const tctx = tmp.getContext('2d');
+
+function drawField(g, t) {
+  // draws the subdividing block into context g (already offset to BX,BY)
+  const u = (t - T.split0) / T.splitStep;
+  if (u <= 0) { g.drawImage(LV[0].c, 0, 0); return; }
+  if (u >= T.levels) { g.drawImage(LV[T.levels].c, 0, 0); return; }
+  const k = Math.floor(u), f = u - k;
+  const o = eio(f / 0.75) * LV[k].off, x = cl((f - 0.55) / 0.4), a0 = g.globalAlpha;
+  const dup = cl(f / 0.12);
+  g.globalAlpha = a0 * (1 - x);
+  g.drawImage(LV[k].c, -o, -o);
+  g.globalAlpha = a0 * (1 - x) * dup;
+  g.drawImage(LV[k].c, o, -o); g.drawImage(LV[k].c, -o, o); g.drawImage(LV[k].c, o, o);
+  g.globalAlpha = a0 * x;
+  g.drawImage(LV[k + 1].c, 0, 0);
+  g.globalAlpha = a0;
+}
+
+// ---- bridge columns ------------------------------------------------------------------------------
+function colT(c) {
+  if (c < HAVE_C) return -1e9;
+  const b = c - B0;
+  if (b < T.stallCols) {
+    const q = (b + 0.5) / T.stallCols;
+    const ts = T.bridge - T.stallTau * Math.log(1 - q);
+    return b >= 9 ? Math.min(ts, T.finish + (b - T.stallCols) * T.finishCol) : ts;
+  }
+  return T.finish + (b - T.stallCols) * T.finishCol;
+}
+const LOCK = colT(B1) + 0.08;
+const ERR = [[18, 4], [20, 1], [19, 3]]; // [column, row] of the error rings
+
+// ---- long-range links ----------------------------------------------------------------------------
+const LINKS = [];
+(function buildLinks() {
+  // Long, shallow links that stay inside the bridge's band of rows, so together they read as the
+  // span of a truss bridge. Every endpoint is a qubit: a bridge dot, or the centre of a far cluster.
+  const N = 30;
+  for (let i = 0; i < N; i++) {
+    const h = (k) => hash(i * 17.17 + k * 3.71 + 5);
+    const cs = Math.floor(h(1) * (B0 + 12)), rs = Math.floor(h(2) * ROWS);
+    const ct = Math.min(52, cs + 12 + Math.floor(h(3) * 28));
+    const rt = Math.max(0, Math.min(ROWS - 1, rs + Math.round((h(4) - 0.5) * 4.4)));
+    let t0 = T.links + (i / N) * T.linkSpan + h(6) * 0.1;
+    if (ct <= B1) t0 = Math.max(t0, colT(ct) + 0.05);
+    LINKS.push({ x1: X(cs), y1: Y(rs), x2: X(ct), y2: Y(rt), t0, idle: false });
+  }
+  // a quiet, ongoing re-wiring once the bridge stands: connectivity is alive, not a one-off
+  for (let i = 0; i < 14; i++) {
+    const h = (k) => hash(i * 29.3 + k * 7.9 + 77);
+    const cs = Math.floor(h(1) * 37), rs = Math.floor(h(2) * ROWS);
+    const ct = 38 + Math.floor(h(3) * 17), rt = Math.floor(h(4) * 9);
+    const t0 = T.lit + 0.2 + i * 0.16 + h(6) * 0.1;
+    LINKS.push({ x1: X(cs), y1: Y(rs), x2: X(ct), y2: Y(rt), t0, idle: true });
+  }
+})();
+
+// ---- text ----------------------------------------------------------------------------------------
+function label(text, x, y, a, opts) {
+  if (a <= 0.001) return;
+  ctx.save();
+  ctx.globalAlpha *= a;
+  ctx.font = opts.font; ctx.letterSpacing = opts.ls + 'px';
+  ctx.fillStyle = opts.col || '#FFFFFF'; ctx.textBaseline = 'top'; ctx.textAlign = opts.align || 'left';
+  ctx.fillText(text, x, y + 8 * (1 - a));
+  ctx.restore();
+}
+const fmt = (n) => n.toLocaleString('en-US');
+function niceCount(p) {
+  if (p >= 1) return '1,000,000+';
+  const n = Math.pow(10, 3 + 3 * p), d = Math.floor(Math.log10(n)), q = Math.pow(10, d - 1);
+  return '≈ ' + fmt(Math.round(n / q) * q);
+}
+
+// ---- frame ---------------------------------------------------------------------------------------
+function box(x, y, w, h, a, fill) { if (a <= 0 || w <= 0 || h <= 0) return; ctx.globalAlpha = a; ctx.fillStyle = fill || '#FFFFFF'; ctx.fillRect(x, y, w, h); }
+
+function draw(t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.globalAlpha = 1; ctx.fillStyle = '#000'; ctx.fillRect(0, 0, 1920, 1080);
+  const master = 1 - cl((t - T.out) / 0.5);
+  if (master <= 0) return;
+  ctx.save();
+  const M = (a) => a * master;
+
+  // terrain
+  const tg = e3((t - T.terrain) / 0.8);
+  box(96, GROUND, (LE - 96) * tg, 1.5, M(0.7));
+  box(RE + (1824 - RE) * (1 - tg), GROUND, (1824 - RE) * tg, 1.5, M(0.7));
+  const cg = e3((t - T.terrain - 0.5) / 0.8);
+  const fall = ctx.createLinearGradient(0, GROUND, 0, GROUND + 300);
+  fall.addColorStop(0, 'rgba(255,255,255,0.7)'); fall.addColorStop(1, 'rgba(255,255,255,0)');
+  box(LE - 0.75, GROUND, 1.5, 300 * cg, M(1), fall);
+  box(RE - 0.75, GROUND, 1.5, 300 * cg, M(1), fall);
+  [36, 80, 136].forEach((dy, i) => {
+    const a = (0.2 - i * 0.055) * cg;
+    box(96, GROUND + dy, LE - 96 - dy * 0.3, 1, M(a));
+    box(RE + dy * 0.3, GROUND + dy, 1824 - RE - dy * 0.3, 1, M(a));
+  });
+
+  // the chasm: ruler + name (secondary)
+  const rA = e3((t - T.chasm) / 0.6), crossed = e3((t - LOCK) / 0.8);
+  const rw = (RE - LE - 48) * rA, rx = (LE + RE) / 2 - rw / 2, ry = GROUND + 62;
+  box(rx, ry, rw, 1, M(0.5 * rA * (1 - 0.5 * crossed)));
+  box(rx, ry - 6, 1, 13, M(0.5 * rA * (1 - 0.5 * crossed)));
+  box(rx + rw - 1, ry - 6, 1, 13, M(0.5 * rA * (1 - 0.5 * crossed)));
+  ctx.globalAlpha = master;
+  label('THE QUANTUM CHASM', (LE + RE) / 2 + 2, ry + 18, e3((t - T.chasm - 0.25) / 0.6) * (1 - 0.35 * crossed),
+    { font: '400 14px "QS Mono"', ls: 4, col: 'rgba(255,255,255,0.5)', align: 'center' });
+
+  // "need" block
+  const needA = e3((t - T.needIn) / 0.6);
+  if (needA > 0) {
+    ctx.save(); ctx.translate(BX, BY);
+    ctx.globalAlpha = M(needA * 0.42);
+    drawField(ctx, t);
+    // lit pass: a soft wave from where the bridge lands
+    const lw = (t - T.lit) / 1.4;
+    if (lw > 0) {
+      tctx.globalCompositeOperation = 'source-over'; tctx.globalAlpha = 1;
+      tctx.clearRect(0, 0, BW, BH);
+      drawField(tctx, t);
+      const R = 60 + e3(lw) * 900, cx = 0, cy = Y(2.5) - BY;
+      const gr = tctx.createRadialGradient(cx, cy, Math.max(0, R - 260), cx, cy, R);
+      gr.addColorStop(0, 'rgba(0,0,0,1)'); gr.addColorStop(1, 'rgba(0,0,0,0)');
+      tctx.globalCompositeOperation = 'destination-in'; tctx.fillStyle = gr; tctx.fillRect(0, 0, BW, BH);
+      ctx.globalAlpha = M(0.55);
+      ctx.drawImage(tmp, 0, 0);
+    }
+    ctx.restore();
+  }
+
+  // nearest-neighbour links of the grid and the bridge
+  const exists = (c) => c <= B1 && t >= colT(c);
+  for (let c = 0; c <= B1; c++) {
+    if (!exists(c)) continue;
+    const age = t - colT(c), a = 0.22 * e3(age / 0.3);
+    for (let r = 0; r < ROWS; r++) {
+      if (r < ROWS - 1) box(X(c) - 0.5, Y(r + 1), 1, SP, M(a));
+      if (c > 0 && exists(c - 1)) box(X(c - 1), Y(r) - 0.5, SP * e3(age / 0.25), 1, M(a));
+    }
+  }
+  if (t >= LOCK) { const a = 0.22 * e3((t - LOCK) / 0.3); for (let r = 0; r < ROWS; r++) box(X(B1), Y(r) - 0.5, (RE - X(B1)) + 6, 1, M(a)); }
+
+  // long-range links: straight hairlines, bright while drawing, then quiet
+  ctx.lineCap = 'round';
+  for (const L of LINKS) {
+    const age = t - L.t0; if (age <= 0) continue;
+    const fr = e3(age / 0.45);
+    let a = age < 0.4 ? 0.6 : 0.6 - 0.46 * e3((age - 0.4) / 0.9);
+    if (L.idle) a *= 0.8 * (1 - e3((age - 1.0) / 0.9));
+    if (a <= 0.003) continue;
+    const xe = L.x1 + (L.x2 - L.x1) * fr, ye = L.y1 + (L.y2 - L.y1) * fr;
+    ctx.globalAlpha = M(a); ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(L.x1, L.y1); ctx.lineTo(xe, ye); ctx.stroke();
+    if (fr < 1) { ctx.globalAlpha = M(0.9); ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.arc(xe, ye, 1.6, 0, 6.2832); ctx.fill(); }
+    else if (age < 0.75) { ctx.globalAlpha = M(0.7 * (1 - (age - 0.45) / 0.3)); ctx.beginPath(); ctx.arc(L.x2, L.y2, 2.2, 0, 6.2832); ctx.fill(); }
+  }
+
+  // qubits of the grid and the bridge
+  const fragile = 1 - e3((t - T.links) / 0.6);
+  for (let c = 0; c <= B1; c++) {
+    if (!exists(c)) continue;
+    const age = t - colT(c), p = cl(age / 0.18);
+    const dim = (c >= B0 + 9 && c < B0 + T.stallCols) ? 1 - 0.45 * fragile : 1;
+    for (let r = 0; r < ROWS; r++) {
+      ctx.globalAlpha = M(p * dim); ctx.fillStyle = '#FFFFFF';
+      ctx.beginPath(); ctx.arc(X(c), Y(r), 2.5 * (0.5 + 0.5 * p), 0, 6.2832); ctx.fill();
+    }
+  }
+
+  // errors at the stalled tip (SH_02's red rings); gone once connectivity arrives
+  ERR.forEach(([c, r], i) => {
+    const a = e3((t - T.errors[i]) / 0.25) * (1 - e3((t - T.links - 0.15 * i) / 0.5));
+    if (a <= 0 || !exists(c)) return;
+    const pop = 1 + 0.35 * (1 - e3((t - T.errors[i]) / 0.4));
+    ctx.globalAlpha = M(0.85 * a); ctx.strokeStyle = '#FF4A4A'; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.arc(X(c), Y(r), 7 * pop, 0, 6.2832); ctx.stroke();
+  });
+
+  // labels (primary) and counts (secondary)
+  ctx.globalAlpha = master;
+  const lHave = e3((t - T.have) / 0.5), lNeed = e3((t - T.need) / 0.5);
+  label('WHAT WE HAVE', 117, 738, lHave, { font: '300 20px "QS Overpass"', ls: 5, col: 'rgba(255,255,255,0.85)' });
+  label('WHAT WE NEED', 1803, 738, lNeed, { font: '300 20px "QS Overpass"', ls: 5, col: 'rgba(255,255,255,0.85)', align: 'right' });
+  const cA = e3((t - T.count) / 0.5);
+  label('≈ 1,000 QUBITS', 117, 774, cA, { font: '400 14px "QS Mono"', ls: 3, col: 'rgba(255,255,255,0.5)' });
+  const sp = cl((t - T.split0) / (T.levels * T.splitStep));
+  label(niceCount(eio(sp)) + ' QUBITS', 1803, 774, cA, { font: '400 14px "QS Mono"', ls: 3, col: 'rgba(255,255,255,0.5)', align: 'right' });
+
+  ctx.restore();
+}
+
+// ---- player --------------------------------------------------------------------------------------
+const qs = new URLSearchParams(location.search);
+if (qs.get('export') === '1') document.body.classList.add('export');
+const scrub = document.getElementById('scrub'), fr = document.getElementById('fr'), pp = document.getElementById('pp');
+let frame = 0, playing = !qs.has('f'), t0 = performance.now();
+if (qs.has('f')) frame = +qs.get('f');
+function show(f) { frame = f; draw(f / FPS); scrub.value = f; fr.textContent = 'frame ' + f + '  ' + (f / FPS).toFixed(2) + ' s'; }
+window.renderFrame = (f) => { playing = false; show(f); };
+function fit() {
+  const ui = document.body.classList.contains('export') ? 0 : 36;
+  const s = Math.min(innerWidth / 1920, (innerHeight - ui) / 1080);
+  cv.style.transform = 'scale(' + s + ')';
+}
+addEventListener('resize', fit); fit();
+pp.onclick = () => { playing = !playing; pp.textContent = playing ? 'Pause' : 'Play'; t0 = performance.now() - frame / FPS * 1000; };
+scrub.oninput = () => { playing = false; pp.textContent = 'Play'; show(+scrub.value); };
+cv.onclick = () => pp.onclick();
+function loop(now) {
+  requestAnimationFrame(loop);
+  if (!playing) return;
+  const f = Math.floor(((now - t0) / 1000) * FPS) % NFRAMES;
+  if (f !== frame || f === 0) show(f);
+}
+document.fonts.ready.then(() => Promise.all([
+  document.fonts.load('300 20px "QS Overpass"'), document.fonts.load('400 14px "QS Mono"')
+])).finally(() => { pp.textContent = playing ? 'Pause' : 'Play'; show(frame); requestAnimationFrame(loop); });
+</script>
+</body></html>

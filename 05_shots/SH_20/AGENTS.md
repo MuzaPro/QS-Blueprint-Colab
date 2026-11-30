@@ -70,6 +70,12 @@ Per-frame motion (`motion.py`-style tables, F = lens + lens_offset = subject siz
 
 **v10b door (Nov 28, `sh20_v10b_door_patch.py`, in place in `sh_20_10.blend`):** after the full final render, the user asked for a slower, gentler door. Only the door curve changed (110–124 → 110–162). Motion blur is off, so only frames 111–161 differ. The old frames were deleted once the user approved the new door. The same .bat was re-run unchanged, and resume re-rendered only the missing 111–161. The pre-patch .blend is `sh_20_10.blend1`.
 
+**v10c/v10d card swap (Nov 30, user, in place in `sh_20_10.blend`):** the hologram now plays **`04_assets/textures/architecture-card-updates-extended.mp4`** (102 frames, 1920×1080, no jumps), **using its last 95 frames** (user): card frame 8 = scene frame 1, card 102 = scene 95. Image node: `frame_start -6`, **not cyclic**. Script `sh20_v10d_card_extended.py`. Both image nodes were repointed (`Holo_Architecture` and the kept `architecture-flat` material).
+- **Why:** v10c (`sh20_v10c_card_swap.py`) first swapped in `architecture-top-view-polished-card.mp4` (74 frames) with the old cyclic offset (card 50 = scene 1). That clip doesn't loop (its last frame is very different from its first), so it jumped at scene frame 26 (1 s). The hologram is visible for 95 frames, so a clip shorter than that can't fill it without a jump or a freeze.
+- **Trap:** the card's match to SH_18's last frame (the 1–16 dissolve) hasn't been checked with the new clip.
+- Pre-swap backup: `sh_20_10_before_card_swap.blend` (the `.blend1` is still the pre-v10b file).
+- **Render:** the hologram is visible on frames 1–95 (`fold` reaches 1 at 96), so only those are re-rendered with `Sh20_v10c_card_render.bat`. Same settings as the v10 final (FHD, 256 samples, 60 s per frame, EXR) but 90 s render windows with 30 s cool-downs. Output `Render/sh_20_v10c/sh_20_v10c_####.exr`; in the edit these replace v10 frames 1–95, and v10 frames 96–307 stay. The first pass (with the jump) was deleted; the re-render started Nov 30, ~18:35, in a Terminal tab.
+
 **Test renders are now EXR (user: no PNG/MP4, grades in DaVinci):** `Sh20_v10_draft_render.bat` (SH_12 safe template). 50 %, 32 samples, 20 s per frame, the .blend's EXR settings (32-bit float, DWAB, linear ACEScg). Output `Render/sh_20_v10_draft/`.
 
 ## Camera (v07, retimed v08c)

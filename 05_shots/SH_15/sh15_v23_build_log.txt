@@ -1,0 +1,53 @@
+00:01.328  blend            | Read blend: "C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_15\sh_15_positioning_and_first_cluster_tile_22.blend"
+00:01.343  reports          | Read library: 'C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\04_assets\props\unit_cell_v7.blend', '//..\..\04_assets\props\unit_cell_v7.blend', parent '<direct>'
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:35:40)
+FK check frame 50: max diff 1.91e-06
+FK check frame 60: max diff 0.00e+00
+FK check frame 72: max diff 4.77e-07
+FK check frame 300: max diff 4.77e-07
+target cam location (44.0113, -29.2174, 18.6598) euler (1.2526, -0.0, 0.9877)
+solve: PIVOT rot x 1.25256 y 0.14071 | CAM_offset x -1.59014 z -0.95818 | CAM y 43.19839
+  position error 1.91e-06, axis error 5.96e-08
+  solved cam euler (1.2526, -0.0, 0.9877) target (1.2526, -0.0, 0.9877)
+frame 50: position error 2.70e-06, angle error 0.0000 deg, lens 50.000, fstop 0.050, dof True
+frames >= 72: worst camera change vs v22 3.34e-06
+frame  dist  lens  size(x F0)  step  fstop
+  50  53.876  50.00   1.000     0.050
+  51  40.633  53.58   1.421  1.421    0.120
+  52  31.450  57.05   1.955  1.376    0.275
+  53  24.949  60.39   2.608  1.334    0.605
+  54  20.259  63.56   3.381  1.296    1.286
+  55  16.817  66.54   4.263  1.261    2.671
+  56  14.254  69.31   5.239  1.229    5.490
+  57  12.319  71.84   6.284  1.199   11.372
+  58  10.844  74.14   7.367  1.172   24.422
+  59   9.709  76.19   8.456  1.148   57.197
+  60   8.831  77.99   9.516  1.125  162.992
+  61   8.150  79.54  10.516  1.105  796.271
+  62   7.623  80.87  11.430  1.087 1000.000
+  63   7.218  81.97  12.237  1.071    0.000
+  64   6.909  82.86  12.923  1.056    0.000
+  65   6.677  83.56  13.485  1.043    0.000
+  66   6.508  84.09  13.922  1.032    0.000
+  67   6.390  84.47  14.244  1.023    0.000
+  68   6.312  84.73  14.464  1.015    0.000
+  69   6.265  84.89  14.599  1.009    0.000
+  70   6.241  84.97  14.669  1.005    0.000
+  71   6.232  85.00  14.695  1.002    0.000
+  72   6.231  85.00  14.699  1.000    0.000
+  73   6.235  85.00  14.690  0.999    0.000
+  74   6.238  85.00  14.682  0.999    0.000
+pose.bones["PIVOT"].rotation_euler[0]: 1.25256 at 50 -> 1.41142 at 72
+pose.bones["PIVOT"].rotation_euler[1]: 0.14071 at 50 -> 0.19890 at 72
+pose.bones["CAM_offset"].location[0]: -1.59014 at 50 -> 0.00000 at 72
+pose.bones["CAM_offset"].location[2]: -0.95818 at 50 -> -0.00022 at 72
+pose.bones["CAM"].location[1]: 43.19839 at 50 -> -4.35637 at 72
+Card_16_v2: hide_render on 50-55, then False (keys [(50.0, 1.0), (56.0, 0.0)])
+Card_16_v2_BG: hide_render on 50-55, then False (keys [(50.0, 1.0), (56.0, 0.0)])
+LaserTweezers: hide_render on 50-55, then False (keys [(1.0, 0.0), (50.0, 1.0), (56.0, 0.0), (186.0, 1.0)])
+Icosphere.001: hide_render on 50-55, then False (keys [(50.0, 1.0), (56.0, 0.0)])
+SH_12 apparent size steps: 459->460 ~1.2, 460->461 1.41, 461->462 2.11
+Info: Saved as "sh_15_positioning_and_first_cluster_tile_23.blend"
+saved C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\05_shots\SH_15\sh_15_positioning_and_first_cluster_tile_23.blend
+
+Blender quit

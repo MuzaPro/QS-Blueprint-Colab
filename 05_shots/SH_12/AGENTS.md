@@ -152,6 +152,7 @@ v11 frame *f* is v13 frame *f* + 149 (`OFFSET`), so v11 1–313 lands on 150–4
 - **Don't replace v11's camera move (user, Nov 26).** v12 swapped it for a Hermite dive that matched SH_15 frame 50 exactly, and the user said it ruined the transition: the swift original move and its blur already sell the cut. Removing the rest of the chip from the background isn't important, so v13 has no chip drop either.
 - Marker `CAM_main` at frame 1 binds `Camera` before v11's shifted `F_00` marker at 149.
 - **v14: closer at the end (user).** v11's move keeps going to v11 frame 316 (465 here), past the shot's end. The keys of `Armature.001Action` (the camera rig `CAM`) and `CameraAction` after v11 193 are time-compressed by `END_PUSH` = 1 v11 frame, so the same path is reached slightly sooner and 462 shows v11's 314 pose: a close, shallow-focus view of a cavity. 1 frame is the useful limit: by v11's 315 pose the camera has already flown past the pentet.
+- **The edit cuts SH_12 at 460 (Nov 30)**: the user's `ref/sh_12_transition-last-frame.jpg` is frame 460. SH_15 v23's frame 50 is that exact camera pose relative to the pentet, and SH_15 continues the push-in from there (see SH_15's notes, "Opening dive"). If SH_12's camera or the pentet's position changes, or the cut moves, SH_15 v23 has to be rebuilt with the new pose.
 - Motion blur is **off** in v11's scene settings (and so in v13); the blur the user mentions may come from the edit or grade *(inferred)*. Don't turn it on without asking.
 
 ## Colour (brand guide)
