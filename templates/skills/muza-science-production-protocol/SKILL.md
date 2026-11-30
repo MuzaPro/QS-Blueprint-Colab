@@ -93,6 +93,7 @@ Standard film layout (keep it; create missing folders only when needed):
 - **Always name the file.** Every summary after touching a .blend opens with its full path and whether it was saved, only read, or rendered from:
   > **Blend file: `05_shots/SH_12/sh_12_The_Turn_and_the_Reveal_15.blend` (saved, new version)**
 - **Git:** .blend and video through LFS; EXR and .blend1 ignored. Commit only when asked.
+- **Everything on `main`, no branches.** Commit straight to `main` and push it there; don't create branches unless the user asks. Branch names read like shot versions and mislead (a stray `sh12-v12` branch was taken for the SH_12 version). If a repo turns out to be on another branch, say so in plain words and offer to move the work to `main`. Explain git terms briefly when they come up.
 
 ## 4. The user's creative decisions
 

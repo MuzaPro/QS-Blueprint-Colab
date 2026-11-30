@@ -83,6 +83,7 @@ From `04_assets/brand/Quantum Source Quick Brand Guide 8-11-2023.pdf`, page 8 (P
 |---|---|
 | `02_script/` | Approved script |
 | `04_assets/` | Brand, props, environments, textures, reusable node setups (`tools/`), paper figures (`figures/`) |
+| `04_assets/props/community_release/` | Free CC0 versions of the superconducting and neutral-atom computers for Blendswap/BlenderKit (Nov 30). Read its [AGENTS.md](04_assets/props/community_release/AGENTS.md) |
 | `05_shots/SH_*/` | One folder per shot: .blend versions, scripts, notes, often a local `Render/` |
 | `06_audio/` | Narration and pacing tracks |
 | `08_renders/` | Final drafts, stills, previews, `rendering_guide/` |
