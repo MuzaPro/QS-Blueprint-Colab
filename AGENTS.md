@@ -39,7 +39,7 @@ Enough to judge whether an image is truthful. Sources, most authoritative first:
 
 | Idea | What it is | What it means on screen |
 |---|---|---|
-| Photon = flying qubit | Carries information and connectivity. Dual-rail: one photon in one of two paths | One at a time, never a continuous beam. Fragile: its main failure is simply being lost |
+| Photon = flying qubit | Carries information and connectivity. Dual-rail: one photon in one of two paths | One at a time, never a continuous beam. Fragile: its main failure is simply being lost. **One place at a time** (user, Dec 1): it is either travelling in a waveguide or inside a cell's photonic mode, never both; a lit mode and a travelling photon on screen together read as two photons |
 | Atom = stationary qubit | A single rubidium-87 atom held in the cavity. Reset and reused | Stays put. Recycled, not consumed |
 | Unit cell | Atom plus cavity. Generates photons, entangles them and prepares/measures the atom, at different moments | One kind of node doing several jobs |
 | Entangling gate | A photon–atom CZ gate. The photon goes in, meets the atom and comes back out (single-sided cavity) | The photon **enters the cavity in the shape of the photonic mode** (user). SH_15 shows exactly this. Photons aren't entangled by meeting each other at a beam splitter; that's the competitors' route |
@@ -87,6 +87,7 @@ From `04_assets/brand/Quantum Source Quick Brand Guide 8-11-2023.pdf`, page 8 (P
 | `05_shots/SH_*/` | One folder per shot: .blend versions, scripts, notes, often a local `Render/` |
 | `06_audio/` | Narration and pacing tracks |
 | `08_renders/` | Final drafts, stills, previews, `rendering_guide/` |
+| `08_renders/deliverables/website_pentet_loop/` | Looping website animation (Dec 1): the pentet makes the simplest cluster (one photon, four atoms) with Card 16 above, in the slide stills' look. Read its [AGENTS.md](08_renders/deliverables/website_pentet_loop/AGENTS.md) |
 | `11_reference/` | Research papers, CTO references, competitor references |
 
 - **Blender 5.2** (`C:\Program Files\Blender Foundation\Blender 5.2\blender.exe`), Cycles on GPU (OptiX, RTX 3080). Some older guides still mention 5.0.
