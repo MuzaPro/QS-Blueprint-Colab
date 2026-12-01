@@ -38,6 +38,7 @@ The photon **emerges from the atom in the generator cell** (the left cell, separ
 | `web_pentet_loop_v01_build.py` | Built v01 from `pentet_stills.blend`. **Don't re-run it**: it would overwrite the user's camera |
 | `assets/unit_cell_v7.blend` | Copy of `04_assets/props/unit_cell_v7.blend`, linked (cavity glass, mirror). The folder is self-contained |
 | `assets/Card_16_v2.mp4` | Copy of the After Effects card (`04_assets/props/2D-Overlays_FrameK/03_Render/Card_16/`), 2400×880, 257 frames |
+| `web_loop_v02_draft_render.bat` + `render_setup.py` | **Draft render** (user, Dec 1): v02, frames 1–280, 50 % (960×540), 32 samples, 20 s limit, studio GPU rule (90 s window, 30 s cool-down), resume on, factory startup. Output `Render/web_loop_v02_draft/web_loop_v02_draft_####.exr` (EXR half DWAB, ACEScg). Log: `website_pentet_loop_v02_render_log.txt`. One-frame test (129): 5.3 s/frame including Blender start, resume skip confirmed. Started 14:26 on Dec 1 in a terminal tab; about 35 min with cool-downs |
 | `Render/web_loop_v02/` | Output path set in v02 (`web_loop_v02_####.exr`). `Render/frame93-photon-in-cavity-and-waveguide.exr` is the user's v01 frame showing the two-photon problem |
 
 ## Hand edits found
