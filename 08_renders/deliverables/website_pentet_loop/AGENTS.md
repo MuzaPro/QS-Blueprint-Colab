@@ -1,6 +1,6 @@
 # Website pentet loop: notes for agents
 
-Last updated: 2026-12-01 (v02 + visibility patch). Read the [project guide](../../../AGENTS.md) first. Keep this file updated: what changed, why, how to undo or re-tune it.
+Last updated: 2026-12-01 (beauty v01). Read the [project guide](../../../AGENTS.md) first. Keep this file updated: what changed, why, how to undo or re-tune it.
 
 Statements marked *(inferred)* are agent readings the user hasn't confirmed.
 
@@ -31,15 +31,47 @@ The photon **emerges from the atom in the generator cell** (the left cell, separ
 
 | File | What |
 |---|---|
-| `website_pentet_loop_v02.blend` | **Current** (awaiting review) |
+| `website_pentet_loop_v02.blend` | **Current, approved** (user on the draft: "looks perfect!"). Note: the file itself now holds draft settings (32 samples, 50 %); the FHD .bat overrides them (100 %, 256 samples) |
 | `web_pentet_loop_v02_build.py` | Builds v02 from the user's hand-edited v01 (never writes v01). `-- --force` to rebuild. Timings and placement are parameters at the top. **Don't re-run it over a hand-edited v02** |
 | `web_pentet_loop_v02_patch_mode_visibility.py` | Patches v02 in place (user: no v03 for it): keys each mode volume's camera visibility so it is only seen while lit. **If v02 is ever rebuilt, run this patch after the build** |
 | `website_pentet_loop_v01.blend` | v01 **with the user's hand edits** (camera moved, samples 128). Keep as reference |
 | `web_pentet_loop_v01_build.py` | Built v01 from `pentet_stills.blend`. **Don't re-run it**: it would overwrite the user's camera |
 | `assets/unit_cell_v7.blend` | Copy of `04_assets/props/unit_cell_v7.blend`, linked (cavity glass, mirror). The folder is self-contained |
 | `assets/Card_16_v2.mp4` | Copy of the After Effects card (`04_assets/props/2D-Overlays_FrameK/03_Render/Card_16/`), 2400×880, 257 frames |
-| `web_loop_v02_draft_render.bat` + `render_setup.py` | **Draft render** (user, Dec 1): v02, frames 1–280, 50 % (960×540), 32 samples, 20 s limit, studio GPU rule (90 s window, 30 s cool-down), resume on, factory startup. Output `Render/web_loop_v02_draft/web_loop_v02_draft_####.exr` (EXR half DWAB, ACEScg). Log: `website_pentet_loop_v02_render_log.txt`. One-frame test (129): 5.3 s/frame including Blender start, resume skip confirmed. Started 14:26 on Dec 1 in a terminal tab; about 35 min with cool-downs |
+| `web_loop_v02_draft_render.bat` + `render_setup.py` | **Draft render** (user, Dec 1): v02, frames 1–280, 50 % (960×540), 32 samples, 20 s limit, studio GPU rule (90 s window, 30 s cool-down), resume on, factory startup. Output `Render/web_loop_v02_draft/web_loop_v02_draft_####.exr` (EXR half DWAB, ACEScg). Log: `website_pentet_loop_v02_render_log.txt`. One-frame test (129): 5.3 s/frame including Blender start, resume skip confirmed. Started 14:26 on Dec 1 in a terminal tab; about 35 min with cool-downs. **Finished 15:16: 280/280, avg 8.1 s/frame, 37 min** |
+| `web_loop_v02_FHD_render.bat` + `render_frame_watchdog.ps1` | **Final FHD render** (user, Dec 1: "slow and safe … 45 seconds render time followed by 60 seconds cooldown … we shouldn't treat the workstation like a render farm"). v02, frames 1–280, 100 % (1920×1080), **256 samples** (user, Dec 1: "at least 256 samples for the final"; **frames 1–14 were rendered at 128 and kept**, user: no need to re-render them), 38 s time limit so a frame fits the window, **45 s window, 60 s cool-down** (stricter than the studio 90/30), watchdog on (300 s, 3 tries), resume on, factory startup. Output `Render/web_loop_v02_FHD/web_loop_v02_FHD_####.exr` (EXR half DWAB, ACEScg). Same log file. One-frame tests (129): 10.9 s at 128, 15.1 s at 256 (the 128 test frame was moved to `Render/web_loop_v02_FHD_128spp_test/`), resume skip confirmed. Started 15:33 at 128; stopped after frame 14 and restarted at 256 (~15:45) in terminal tab "web loop v02 FHD 256 render"; 2 frames per window, about 3.5 h with cool-downs |
+| `Render/state4.webp` | **Site still** (user, Dec 1): from the user's graded `Render/colored_state-4-for-webm.jpg`, WebP quality 85 (as `CONTENT_GUIDE.md` asks), 1920×1080, 27 KB, made with Blender's image writer (no cwebp on this PC). The user made the WebM |
 | `Render/web_loop_v02/` | Output path set in v02 (`web_loop_v02_####.exr`). `Render/frame93-photon-in-cavity-and-waveguide.exr` is the user's v01 frame showing the two-photon problem |
+
+## Instagram vertical version (user, Dec 1)
+
+The user asked for a vertical version for Instagram, with the focus moving along the pentet "to make the blur more natural": **a few people didn't understand the blur isn't a render defect**. Answers (Dec 1): **9:16 Reel, 1080×1920**; **focus follows the photon**; **card above, pentet below**; **keep the blur amount** (f/0.02 unchanged, only the focus point moves).
+
+| File | What |
+|---|---|
+| `website_pentet_loop_vertical_v01.blend` | Vertical v01, built from v02 (v02 untouched) |
+| `web_pentet_loop_vertical_v01_build.py` | Builds it: runs the v02 build logic on a copy of v02 with a vertical frame, then keys focus, card depth and mode visibility. Parameters at the top. `-- --force` to rebuild; don't re-run over hand edits |
+| `web_loop_vertical_v01_render.bat` | Final render: 1080×1920, 256 samples, 38 s cap, 45 s window / 60 s cool-down, watchdog, resume. Output `Render/web_loop_vertical_v01/web_loop_vertical_v01_####.exr` (ACEScg). Log `website_pentet_loop_vertical_v01_render_log.txt`. Test frame 129: 14.0 s, resume skip confirmed. Started Dec 1, 19:00; **finished 21:38, 280/280, avg 13.8 s/frame** |
+
+- **Framing:** camera position, rotation, lens 800 mm and f-stop are the user's. Only the sensor (horizontal fit, 23 mm) and the lens shift change: the generator→UC4 midpoint (3.8, 9, 1.1) sits at frame (0.5, 0.27). The pentet is ~0.88× its size in the website frame. Content stays inside Reels' safe zone (roughly y 0.18–0.87).
+- **Card:** centred at (0.5, 0.60), 1.725 frame widths wide (the ring row spans 0.8 of the width). The call-out pieces start above their cells (closer together than the card's rings) and glide out into the row, as in v02.
+- **Focus follows the photon** (`Web_focus` keyed, eased holds): home (5, 9) 1–84 → generator 98–110 → UC1 127–137 → UC2 144–153 → UC3 160–169 → UC4 177–200 → home 272–280 (loop seam matches). The racks happen while the photon travels in the guides.
+- **Card rides the focus distance:** the card is keyed every frame along the camera rays (location and scale about the camera, ±0.8 %), so it stays at the focus distance and always sharp, with the same size on screen; pieces and leaders are its children, so the leaders still land on the cells.
+- Mode volumes' camera visibility keyed as in the v02 patch (included in the build).
+- Checked: half-size 32-sample stills at 1, 70, 104, 132, 182, 230 (focus on the lit cell, leaders on the cells, card sharp). **Not checked:** a playblast of the focus racks in motion.
+- **Open point** *(inferred)*: the lit floor in front of the chip is the brightest area in the lower fifth; it sits behind Instagram's caption area. Could be darkened in grade or in the scene if the user wants.
+
+## Beauty version, 16:9 without the card (user, Dec 1)
+
+"A beauty version of the horizontal composition (16:9) without the logic card. Don't change the composition, it's kinda cool that it's all in the right third mostly, but please apply the focus shift that follows the photon, it was good." The vertical version was approved ("perfect").
+
+| File | What |
+|---|---|
+| `website_pentet_loop_beauty_v01.blend` | Built from v02 (v02 untouched): `Card_16_v2` and the `web_callouts` collection hidden (not deleted); `Web_focus` keyed with the vertical version's focus keys. Camera, photon, modes and lights are v02's |
+| `web_pentet_loop_beauty_v01_build.py` | Builds it. `-- --force` to rebuild; don't re-run over hand edits |
+| `web_loop_beauty_v01_render.bat` | Final render: 1920×1080, 256 samples, 38 s cap, 45 s window / 60 s cool-down, watchdog, resume. Output `Render/web_loop_beauty_v01/web_loop_beauty_v01_####.exr` (ACEScg). Log `website_pentet_loop_beauty_v01_render_log.txt`. Test frame 129: 14.0 s, resume skip confirmed. Started Dec 1, 23:55, in terminal tab "beauty v01 render"; about 3.5 h |
+
+Checked: half-size 32-sample stills at 70, 132, 182 (no card or call-outs, focus on the lit cell).
 
 ## Hand edits found
 
@@ -115,6 +147,10 @@ Half/full-size Cycles tests (64 samples, raw PNG, ungraded): 50, 75 (call-outs a
 
 ## Change log
 
+- **2026-12-01, beauty v01:** 16:9 without the card, v02 composition, focus follows the photon. Final render started.
+- **2026-12-01, Instagram vertical v01:** 9:16 version from v02; focus follows the photon; card rides the focus distance. Final render started.
+- **2026-12-01, site still:** `state4.webp` made from the user's graded JPG; the user rendered the WebM.
+- **2026-12-01, v02 final:** draft approved ("looks perfect!"). FHD final render started with the user's 45 s / 60 s GPU rhythm; raised to 256 samples after frame 14 (1–14 stay at 128, user).
 - **2026-12-01, v02 patch (in place):** mode volumes' camera visibility keyed, because at glow 0 they still showed faintly grey (user). User on v02: "looks good".
 - **2026-12-01, v02:** from the user's v01 (their camera and samples kept). One photon at a time with strict hand-offs, timed to the card's photon dot. Card re-faced to the new camera. Call-outs split into four pieces with dashed leaders to the real cells, which glide into the card's row; the card holds twice (63, 68). Loop 1–280.
 - **2026-12-01, v01:** built from `pentet_stills.blend` with the user's answers above. User then moved the camera and set 128 samples by hand.

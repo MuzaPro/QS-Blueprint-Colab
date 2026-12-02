@@ -1,0 +1,19 @@
+ 
+================================================================ 
+ SESSION STARTED: Wed 12/02/2026  10:50:02.55 
+ Blender:    C:\Program Files\Blender Foundation\Blender 5.2\blender.exe 
+ Blend file: C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\08_renders\deliverables\closing_slide_still\closing_slide_still_v05.blend 
+ Output:     C:\Users\mrgav\Documents\GitHub\QS-Blueprint-Colab\08_renders\deliverables\closing_slide_still\Render\closing_still_v05_####.exr 
+ Frames:     1 to 2  |  List:  
+ Overrides:  samples=256 res=100 limit=38 device=OPTIX (empty = .blend) 
+ Cool-down:  every 0 frames / 45s window, rest 60s  |  Watchdog: 1  Factory: 1 
+================================================================ 
+[10:50:02.60]  Rendering frame 1 ... 
+[10:50:31.17]  Frame 1 OK - 28.5s  |  avg 28.5s/frame  |  1/2 done (0 skipped) 
+[10:50:31.17]  Batch 1 complete. 1/2 done. Avg 28.5s/frame. Est ~0h0m left. Cooling 60s. 
+[10:51:32.54]  Cool-down complete. Resuming. 
+[10:51:32.55]  Rendering frame 2 ... 
+[10:52:00.89]  Frame 2 OK - 28.3s  |  avg 28.4s/frame  |  2/2 done (0 skipped) 
+[10:52:00.90]  RENDER COMPLETE - 2 rendered, 0 skipped. Avg 28.4s/frame. Total render time 0h0m56s. 
+================================================================ 
+ 
