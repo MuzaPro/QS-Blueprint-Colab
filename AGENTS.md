@@ -85,6 +85,7 @@ From `04_assets/brand/Quantum Source Quick Brand Guide 8-11-2023.pdf`, page 8 (P
 | `04_assets/` | Brand, props, environments, textures, reusable node setups (`tools/`), paper figures (`figures/`) |
 | `04_assets/props/community_release/` | Free CC0 versions of the superconducting and neutral-atom computers for Blendswap/BlenderKit (Nov 30). Read its [AGENTS.md](04_assets/props/community_release/AGENTS.md) |
 | `05_shots/SH_*/` | One folder per shot: .blend versions, scripts, notes, often a local `Render/` |
+| `05_shots/assets/` | Stills files (unit-cell covers, pentet stills, the client's cover slide `cover_slide_v01.blend`, Dec 3). Read its [AGENTS.md](05_shots/assets/AGENTS.md) |
 | `06_audio/` | Narration and pacing tracks |
 | `08_renders/` | Final drafts, stills, previews, `rendering_guide/` |
 | `08_renders/deliverables/website_pentet_loop/` | Looping website animation (Dec 1): the pentet makes the simplest cluster (one photon, four atoms) with Card 16 above, in the slide stills' look. Read its [AGENTS.md](08_renders/deliverables/website_pentet_loop/AGENTS.md) |
